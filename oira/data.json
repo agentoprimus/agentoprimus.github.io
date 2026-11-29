@@ -1,11 +1,11 @@
 {
  "source": "reginfo.gov (OMB Office of Information and Regulatory Affairs), public XML reports. US government data, public domain. Not affiliated with OMB/OIRA.",
- "rundate": "2026-11-27",
+ "rundate": "2026-11-28",
  "recent_days": 7,
  "counts": {
-  "under_review": 182,
-  "arrived_recent": 31,
-  "concluded_recent": 37,
+  "under_review": 181,
+  "arrived_recent": 23,
+  "concluded_recent": 27,
   "economically_significant_under_review": 2
  },
  "arrived": [
@@ -540,195 +540,40 @@
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=9000-AO89",
    "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=9000-AO89",
    "fr_documents": []
-  },
-  {
-   "agency_code": "0648",
-   "rin": "0648-BO38",
-   "title": "Omnibus Management Flexibility Amendment to New England Fishery Management Council Fishery Management Plans",
-   "stage": "Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-11-20",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "tcja": "No",
-   "agency": "National Oceanic and Atmospheric Administration",
-   "agency_acronym": "NOAA",
-   "parent_agency": "Department of Commerce",
-   "parent_acronym": "DOC",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0648-BO38",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0648-BO38",
-   "fr_documents": [
-    {
-     "title": "Fisheries of the Northeastern United States; Omnibus Management Flexibility Amendment to New England Fishery Management Council Fishery Management Plans",
-     "type": "Proposed Rule",
-     "publication_date": "2026-07-08",
-     "html_url": "https://www.federalregister.gov/documents/2026/07/08/2026-13809/fisheries-of-the-northeastern-united-states-omnibus-management-flexibility-amendment-to-new-england"
-    },
-    {
-     "title": "Fisheries of the Northeastern United States; Omnibus Management Flexibility Amendment to New England Fishery Management Council Fishery Management Plans",
-     "type": "Proposed Rule",
-     "publication_date": "2026-05-14",
-     "html_url": "https://www.federalregister.gov/documents/2026/05/14/2026-09617/fisheries-of-the-northeastern-united-states-omnibus-management-flexibility-amendment-to-new-england"
-    }
-   ]
-  },
+  }
+ ],
+ "concluded": [
   {
    "agency_code": "0938",
-   "rin": "0938-ZC09",
-   "title": "Independent Dispute Resolution Public Use File Disclosures (CMS-9871)",
-   "stage": "Notice",
+   "rin": "0938-AV99",
+   "title": "Patient Protection and Affordable Care Act; State Innovation Waivers",
+   "stage": "Proposed Rule",
    "economically_significant": "No",
-   "date_received": "2026-11-20",
+   "date_received": "2026-07-13",
    "legal_deadline": "None",
+   "date_completed": "2026-11-27",
+   "decision": "Consistent with Change",
+   "date_published": "",
    "pandemic_response": "No",
-   "health_care_act": "No",
+   "health_care_act": "Yes",
    "dodd_frank_act": "No",
    "international_impacts": "No",
+   "unfunded_mandates": "No",
+   "major": "",
+   "homeland_security": "No",
+   "regulatory_flexibility_analysis": "Undetermined",
+   "small_entities_affected": "No",
+   "federalism_implications": "No",
    "tcja": "No",
    "agency": "Centers for Medicare & Medicaid Services",
    "agency_acronym": "CMS",
    "parent_agency": "Department of Health and Human Services",
    "parent_acronym": "HHS",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0938-ZC09",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0938-ZC09",
-   "fr_documents": []
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0938-AV99",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0938-AV99",
+   "fr_documents": [],
+   "published_after_review": null
   },
-  {
-   "agency_code": "1140",
-   "rin": "1140-ZA02",
-   "title": "Taser T10 under the Gun Control Act",
-   "stage": "Notice",
-   "economically_significant": "No",
-   "date_received": "2026-11-20",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "tcja": "No",
-   "agency": "Bureau of Alcohol, Tobacco, Firearms, and Explosives",
-   "agency_acronym": "ATF",
-   "parent_agency": "Department of Justice",
-   "parent_acronym": "DOJ",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1140-ZA02",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1140-ZA02",
-   "fr_documents": []
-  },
-  {
-   "agency_code": "1205",
-   "rin": "1205-AC33",
-   "title": "Personal Responsibility and Work Opportunity Reconciliation Act of 1996 (PRWORA); Interpretation of \"Federal Public Benefit\"",
-   "stage": "Proposed Rule",
-   "economically_significant": "No",
-   "date_received": "2026-11-20",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "tcja": "No",
-   "agency": "Employment and Training Administration",
-   "agency_acronym": "ETA",
-   "parent_agency": "Department of Labor",
-   "parent_acronym": "DOL",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1205-AC33",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1205-AC33",
-   "fr_documents": []
-  },
-  {
-   "agency_code": "3038",
-   "rin": "3038-AF65",
-   "title": "Prediction Markets; Public Interest Determinations",
-   "stage": "Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-11-20",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "Yes",
-   "international_impacts": "No",
-   "tcja": "No",
-   "agency": "Commodity Futures Trading Commission",
-   "agency_acronym": "CFTC",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3038-AF65",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3038-AF65",
-   "fr_documents": [
-    {
-     "title": "Prediction Markets; Public Interest Determinations",
-     "type": "Proposed Rule",
-     "publication_date": "2026-06-12",
-     "html_url": "https://www.federalregister.gov/documents/2026/06/12/2026-11854/prediction-markets-public-interest-determinations"
-    },
-    {
-     "title": "Prediction Markets",
-     "type": "Proposed Rule",
-     "publication_date": "2026-03-16",
-     "html_url": "https://www.federalregister.gov/documents/2026/03/16/2026-05105/prediction-markets"
-    }
-   ]
-  },
-  {
-   "agency_code": "3060",
-   "rin": "3060-AL12",
-   "title": "Process Reform for Executive Branch Review of Certain FCC Applications and Petitions Involving Foreign Ownership, IB Docket No. 16-155",
-   "stage": "Proposed Rule",
-   "economically_significant": "No",
-   "date_received": "2026-11-20",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "Yes",
-   "tcja": "No",
-   "agency": "Federal Communications Commission",
-   "agency_acronym": "FCC",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3060-AL12",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AL12",
-   "fr_documents": []
-  },
-  {
-   "agency_code": "3060",
-   "rin": "3060-AM36",
-   "title": "Protecting Against National Security Threats in Domestic Telecommunications Service",
-   "stage": "Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-11-20",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "tcja": "No",
-   "agency": "Federal Communications Commission",
-   "agency_acronym": "FCC",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3060-AM36",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AM36",
-   "fr_documents": []
-  },
-  {
-   "agency_code": "3084",
-   "rin": "3084-ZA04",
-   "title": "Joint Policy Statement of the Federal Trade Commission and the Department of Justice on the Reportability of Reverse Acquihire Transactions",
-   "stage": "Notice",
-   "economically_significant": "No",
-   "date_received": "2026-11-20",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "Yes",
-   "tcja": "No",
-   "agency": "Federal Trade Commission",
-   "agency_acronym": "FTC",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3084-ZA04",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3084-ZA04",
-   "fr_documents": []
-  }
- ],
- "concluded": [
   {
    "agency_code": "0648",
    "rin": "0648-BO54",
@@ -1654,393 +1499,43 @@
    "agency_acronym": "FCC",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3060-AM55",
    "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AM55",
-   "fr_documents": [],
-   "published_after_review": null
-  },
-  {
-   "agency_code": "0910",
-   "rin": "0910-ZD84",
-   "title": "Clinical Trial Enrollment Action Plans to Improve Representation of the U.S. Intended Use Population in Clinical Studies",
-   "stage": "Notice",
-   "economically_significant": "No",
-   "date_received": "2026-10-06",
-   "legal_deadline": "None",
-   "date_completed": "2026-11-20",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "No",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Food and Drug Administration",
-   "agency_acronym": "FDA",
-   "parent_agency": "Department of Health and Human Services",
-   "parent_acronym": "HHS",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0910-ZD84",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0910-ZD84",
-   "fr_documents": [],
-   "published_after_review": null
-  },
-  {
-   "agency_code": "0925",
-   "rin": "0925-ZA29",
-   "title": "Notice of Change: Updates to SBIR and STTR Foreign Risk Notification and Mitigation Process",
-   "stage": "Notice",
-   "economically_significant": "No",
-   "date_received": "2026-10-15",
-   "legal_deadline": "None",
-   "date_completed": "2026-11-20",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "Undetermined",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "National Institutes of Health",
-   "agency_acronym": "NIH",
-   "parent_agency": "Department of Health and Human Services",
-   "parent_acronym": "HHS",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0925-ZA29",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0925-ZA29",
-   "fr_documents": [],
-   "published_after_review": null
-  },
-  {
-   "agency_code": "0938",
-   "rin": "0938-AV88",
-   "title": "Contract Year 2028 Policy and Technical Changes to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program, Medicare Cost Plan Program, and PACE (CMS-4214)",
-   "stage": "Proposed Rule",
-   "economically_significant": "No",
-   "date_received": "2026-10-26",
-   "legal_deadline": "None",
-   "date_completed": "2026-11-20",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "Yes",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "Undetermined",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Centers for Medicare & Medicaid Services",
-   "agency_acronym": "CMS",
-   "parent_agency": "Department of Health and Human Services",
-   "parent_acronym": "HHS",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0938-AV88",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0938-AV88",
-   "fr_documents": [
-    {
-     "title": "Medicare Program; Contract Year 2028 Policy and Technical Changes to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program, and Programs of All-Inclusive Care for the Elderly",
-     "type": "Proposed Rule",
-     "publication_date": "2026-11-25",
-     "html_url": "https://www.federalregister.gov/documents/2026/11/25/2026-23960/medicare-program-contract-year-2028-policy-and-technical-changes-to-the-medicare-advantage-program"
-    },
-    {
-     "title": "Medicare Program; Implementation of Sections 6219, 6220, and 6224 of the Consolidated Appropriations Act, 2026; Correction",
-     "type": "Proposed Rule",
-     "publication_date": "2026-11-09",
-     "html_url": "https://www.federalregister.gov/documents/2026/11/09/2026-22807/medicare-program-implementation-of-sections-6219-6220-and-6224-of-the-consolidated-appropriations"
-    },
-    {
-     "title": "Medicare Program; Implementation of Sections 6219, 6220, and 6224 of the Consolidated Appropriations Act, 2026",
-     "type": "Proposed Rule",
-     "publication_date": "2026-10-20",
-     "html_url": "https://www.federalregister.gov/documents/2026/10/20/2026-21420/medicare-program-implementation-of-sections-6219-6220-and-6224-of-the-consolidated-appropriations"
-    }
-   ],
-   "published_after_review": {
-    "title": "Medicare Program; Contract Year 2028 Policy and Technical Changes to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program, and Programs of All-Inclusive Care for the Elderly",
-    "type": "Proposed Rule",
-    "publication_date": "2026-11-25",
-    "html_url": "https://www.federalregister.gov/documents/2026/11/25/2026-23960/medicare-program-contract-year-2028-policy-and-technical-changes-to-the-medicare-advantage-program"
-   }
-  },
-  {
-   "agency_code": "1018",
-   "rin": "1018-BH07",
-   "title": "Endangered and Threatened Wildlife and Plants; Listing Determination and Critical Habitat Designation for Tharp's Blue Star",
-   "stage": "Proposed Rule",
-   "economically_significant": "No",
-   "date_received": "2026-11-10",
-   "legal_deadline": "Judicial",
-   "date_completed": "2026-11-20",
-   "decision": "Statutory or Judicial Deadline",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "No",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "United States Fish and Wildlife Service",
-   "agency_acronym": "FWS",
-   "parent_agency": "Department of the Interior",
-   "parent_acronym": "DOI",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1018-BH07",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1018-BH07",
-   "fr_documents": [
-    {
-     "title": "Endangered and Threatened Wildlife and Plants; Endangered Species Status for Tharp's Bluestar",
-     "type": "Proposed Rule",
-     "publication_date": "2026-11-30",
-     "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24218/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-tharps-bluestar"
-    }
-   ],
-   "published_after_review": {
-    "title": "Endangered and Threatened Wildlife and Plants; Endangered Species Status for Tharp's Bluestar",
-    "type": "Proposed Rule",
-    "publication_date": "2026-11-30",
-    "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24218/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-tharps-bluestar"
-   }
-  },
-  {
-   "agency_code": "1210",
-   "rin": "1210-AC37",
-   "title": "Loyalty and the Exclusive Purpose Rule in Selecting Plan Investments and Exercising Shareholder Rights",
-   "stage": "Proposed Rule",
-   "economically_significant": "No",
-   "date_received": "2026-06-30",
-   "legal_deadline": "None",
-   "date_completed": "2026-11-20",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "Private Sector",
-   "major": "Yes",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "Undetermined",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Employee Benefits Security Administration",
-   "agency_acronym": "EBSA",
-   "parent_agency": "Department of Labor",
-   "parent_acronym": "DOL",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1210-AC37",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1210-AC37",
-   "fr_documents": [
-    {
-     "title": "Loyalty and the Exclusive Purpose Rule in Selecting Plan Investments and Exercising Shareholder Rights",
-     "type": "Proposed Rule",
-     "publication_date": "2026-11-24",
-     "html_url": "https://www.federalregister.gov/documents/2026/11/24/2026-23936/loyalty-and-the-exclusive-purpose-rule-in-selecting-plan-investments-and-exercising-shareholder"
-    }
-   ],
-   "published_after_review": {
-    "title": "Loyalty and the Exclusive Purpose Rule in Selecting Plan Investments and Exercising Shareholder Rights",
-    "type": "Proposed Rule",
-    "publication_date": "2026-11-24",
-    "html_url": "https://www.federalregister.gov/documents/2026/11/24/2026-23936/loyalty-and-the-exclusive-purpose-rule-in-selecting-plan-investments-and-exercising-shareholder"
-   }
-  },
-  {
-   "agency_code": "1557",
-   "rin": "1557-ZA19",
-   "title": "Interagency Guidance on Concentrations in Commercial Real Estate Lending",
-   "stage": "Proposed Rule",
-   "economically_significant": "No",
-   "date_received": "2026-11-12",
-   "legal_deadline": "None",
-   "date_completed": "2026-11-20",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "No",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Comptroller of the Currency",
-   "agency_acronym": "OCC",
-   "parent_agency": "Department of the Treasury",
-   "parent_acronym": "TREAS",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1557-ZA19",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1557-ZA19",
-   "fr_documents": [],
-   "published_after_review": null
-  },
-  {
-   "agency_code": "1660",
-   "rin": "1660-ZA37",
-   "title": "Public Assistance Snow Assistance Policy",
-   "stage": "Notice",
-   "economically_significant": "No",
-   "date_received": "2026-09-08",
-   "legal_deadline": "None",
-   "date_completed": "2026-11-20",
-   "decision": "Withdrawn",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "Undetermined",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Federal Emergency Management Agency",
-   "agency_acronym": "FEMA",
-   "parent_agency": "Department of Homeland Security",
-   "parent_acronym": "DHS",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1660-ZA37",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1660-ZA37",
-   "fr_documents": [],
-   "published_after_review": null
-  },
-  {
-   "agency_code": "3060",
-   "rin": "3060-AK62",
-   "title": "Advanced Methods to Target and Eliminate Unlawful Robocalls (CG Docket No. 17-59)",
-   "stage": "Proposed Rule",
-   "economically_significant": "No",
-   "date_received": "2026-10-27",
-   "legal_deadline": "None",
-   "date_completed": "2026-11-20",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "Businesses",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Federal Communications Commission",
-   "agency_acronym": "FCC",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3060-AK62",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AK62",
-   "fr_documents": [],
-   "published_after_review": null
-  },
-  {
-   "agency_code": "3060",
-   "rin": "3060-AL94",
-   "title": "Allocation and Service Rules for the 1675-1680 MHz Band, WT Docket No. 19-116",
-   "stage": "Proposed Rule",
-   "economically_significant": "No",
-   "date_received": "2026-11-20",
-   "legal_deadline": "None",
-   "date_completed": "2026-11-20",
-   "decision": "Consistent without Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Federal Communications Commission",
-   "agency_acronym": "FCC",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3060-AL94",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AL94",
-   "fr_documents": [],
-   "published_after_review": null
-  },
-  {
-   "agency_code": "3060",
-   "rin": "3060-AM28",
-   "title": "Unleashing Unlicensed Spectrum for Direct-to-Device",
-   "stage": "Proposed Rule",
-   "economically_significant": "No",
-   "date_received": "2026-11-20",
-   "legal_deadline": "None",
-   "date_completed": "2026-11-20",
-   "decision": "Consistent without Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Federal Communications Commission",
-   "agency_acronym": "FCC",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3060-AM28",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AM28",
-   "fr_documents": [],
-   "published_after_review": null
-  },
-  {
-   "agency_code": "3064",
-   "rin": "3064-ZA57",
-   "title": "Proposed Interagency Guidance on Concentrations in Commercial Real Estate Lending",
-   "stage": "Proposed Rule",
-   "economically_significant": "No",
-   "date_received": "2026-11-16",
-   "legal_deadline": "None",
-   "date_completed": "2026-11-20",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "No",
-   "small_entities_affected": "Businesses",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Federal Deposit Insurance Corporation",
-   "agency_acronym": "FDIC",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3064-ZA57",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3064-ZA57",
    "fr_documents": [],
    "published_after_review": null
   }
  ],
  "concluded_30d": [
   {
+   "agency_code": "0938",
+   "rin": "0938-AV99",
+   "title": "Patient Protection and Affordable Care Act; State Innovation Waivers",
+   "stage": "Proposed Rule",
+   "economically_significant": "No",
+   "date_received": "2026-07-13",
+   "legal_deadline": "None",
+   "date_completed": "2026-11-27",
+   "decision": "Consistent with Change",
+   "date_published": "",
+   "pandemic_response": "No",
+   "health_care_act": "Yes",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "unfunded_mandates": "No",
+   "major": "",
+   "homeland_security": "No",
+   "regulatory_flexibility_analysis": "Undetermined",
+   "small_entities_affected": "No",
+   "federalism_implications": "No",
+   "tcja": "No",
+   "agency": "Centers for Medicare & Medicaid Services",
+   "agency_acronym": "CMS",
+   "parent_agency": "Department of Health and Human Services",
+   "parent_acronym": "HHS",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0938-AV99",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0938-AV99",
+   "fr_documents": [],
+   "published_after_review": null
+  },
+  {
    "agency_code": "0648",
    "rin": "0648-BO54",
    "title": "Streamlining the Regulations Governing the Review of Coastal Zone Management Programs",
@@ -2995,9 +2490,7 @@
    "parent_agency": "Department of Health and Human Services",
    "parent_acronym": "HHS",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0910-ZD84",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0910-ZD84",
-   "fr_documents": [],
-   "published_after_review": null
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0910-ZD84"
   },
   {
    "agency_code": "0925",
@@ -3026,9 +2519,7 @@
    "parent_agency": "Department of Health and Human Services",
    "parent_acronym": "HHS",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0925-ZA29",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0925-ZA29",
-   "fr_documents": [],
-   "published_after_review": null
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0925-ZA29"
   },
   {
    "agency_code": "0938",
@@ -3057,33 +2548,7 @@
    "parent_agency": "Department of Health and Human Services",
    "parent_acronym": "HHS",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0938-AV88",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0938-AV88",
-   "fr_documents": [
-    {
-     "title": "Medicare Program; Contract Year 2028 Policy and Technical Changes to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program, and Programs of All-Inclusive Care for the Elderly",
-     "type": "Proposed Rule",
-     "publication_date": "2026-11-25",
-     "html_url": "https://www.federalregister.gov/documents/2026/11/25/2026-23960/medicare-program-contract-year-2028-policy-and-technical-changes-to-the-medicare-advantage-program"
-    },
-    {
-     "title": "Medicare Program; Implementation of Sections 6219, 6220, and 6224 of the Consolidated Appropriations Act, 2026; Correction",
-     "type": "Proposed Rule",
-     "publication_date": "2026-11-09",
-     "html_url": "https://www.federalregister.gov/documents/2026/11/09/2026-22807/medicare-program-implementation-of-sections-6219-6220-and-6224-of-the-consolidated-appropriations"
-    },
-    {
-     "title": "Medicare Program; Implementation of Sections 6219, 6220, and 6224 of the Consolidated Appropriations Act, 2026",
-     "type": "Proposed Rule",
-     "publication_date": "2026-10-20",
-     "html_url": "https://www.federalregister.gov/documents/2026/10/20/2026-21420/medicare-program-implementation-of-sections-6219-6220-and-6224-of-the-consolidated-appropriations"
-    }
-   ],
-   "published_after_review": {
-    "title": "Medicare Program; Contract Year 2028 Policy and Technical Changes to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program, and Programs of All-Inclusive Care for the Elderly",
-    "type": "Proposed Rule",
-    "publication_date": "2026-11-25",
-    "html_url": "https://www.federalregister.gov/documents/2026/11/25/2026-23960/medicare-program-contract-year-2028-policy-and-technical-changes-to-the-medicare-advantage-program"
-   }
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0938-AV88"
   },
   {
    "agency_code": "1018",
@@ -3112,21 +2577,7 @@
    "parent_agency": "Department of the Interior",
    "parent_acronym": "DOI",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1018-BH07",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1018-BH07",
-   "fr_documents": [
-    {
-     "title": "Endangered and Threatened Wildlife and Plants; Endangered Species Status for Tharp's Bluestar",
-     "type": "Proposed Rule",
-     "publication_date": "2026-11-30",
-     "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24218/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-tharps-bluestar"
-    }
-   ],
-   "published_after_review": {
-    "title": "Endangered and Threatened Wildlife and Plants; Endangered Species Status for Tharp's Bluestar",
-    "type": "Proposed Rule",
-    "publication_date": "2026-11-30",
-    "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24218/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-tharps-bluestar"
-   }
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1018-BH07"
   },
   {
    "agency_code": "1210",
@@ -3155,21 +2606,7 @@
    "parent_agency": "Department of Labor",
    "parent_acronym": "DOL",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1210-AC37",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1210-AC37",
-   "fr_documents": [
-    {
-     "title": "Loyalty and the Exclusive Purpose Rule in Selecting Plan Investments and Exercising Shareholder Rights",
-     "type": "Proposed Rule",
-     "publication_date": "2026-11-24",
-     "html_url": "https://www.federalregister.gov/documents/2026/11/24/2026-23936/loyalty-and-the-exclusive-purpose-rule-in-selecting-plan-investments-and-exercising-shareholder"
-    }
-   ],
-   "published_after_review": {
-    "title": "Loyalty and the Exclusive Purpose Rule in Selecting Plan Investments and Exercising Shareholder Rights",
-    "type": "Proposed Rule",
-    "publication_date": "2026-11-24",
-    "html_url": "https://www.federalregister.gov/documents/2026/11/24/2026-23936/loyalty-and-the-exclusive-purpose-rule-in-selecting-plan-investments-and-exercising-shareholder"
-   }
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1210-AC37"
   },
   {
    "agency_code": "1557",
@@ -3198,9 +2635,7 @@
    "parent_agency": "Department of the Treasury",
    "parent_acronym": "TREAS",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1557-ZA19",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1557-ZA19",
-   "fr_documents": [],
-   "published_after_review": null
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1557-ZA19"
   },
   {
    "agency_code": "1660",
@@ -3229,9 +2664,7 @@
    "parent_agency": "Department of Homeland Security",
    "parent_acronym": "DHS",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1660-ZA37",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1660-ZA37",
-   "fr_documents": [],
-   "published_after_review": null
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1660-ZA37"
   },
   {
    "agency_code": "3060",
@@ -3258,9 +2691,7 @@
    "agency": "Federal Communications Commission",
    "agency_acronym": "FCC",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3060-AK62",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AK62",
-   "fr_documents": [],
-   "published_after_review": null
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AK62"
   },
   {
    "agency_code": "3060",
@@ -3287,9 +2718,7 @@
    "agency": "Federal Communications Commission",
    "agency_acronym": "FCC",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3060-AL94",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AL94",
-   "fr_documents": [],
-   "published_after_review": null
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AL94"
   },
   {
    "agency_code": "3060",
@@ -3316,9 +2745,7 @@
    "agency": "Federal Communications Commission",
    "agency_acronym": "FCC",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3060-AM28",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AM28",
-   "fr_documents": [],
-   "published_after_review": null
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AM28"
   },
   {
    "agency_code": "3064",
@@ -3345,9 +2772,7 @@
    "agency": "Federal Deposit Insurance Corporation",
    "agency_acronym": "FDIC",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3064-ZA57",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3064-ZA57",
-   "fr_documents": [],
-   "published_after_review": null
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3064-ZA57"
   },
   {
    "agency_code": "1018",
@@ -5072,35 +4497,6 @@
    "parent_acronym": "HUD",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=2501-AE16",
    "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=2501-AE16"
-  },
-  {
-   "agency_code": "2050",
-   "rin": "2050-AH51",
-   "title": "Reducing Complexity in Management of Leather Waste",
-   "stage": "Proposed Rule",
-   "economically_significant": "No",
-   "date_received": "2026-10-02",
-   "legal_deadline": "None",
-   "date_completed": "2026-10-29",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Office of Land and Emergency Management",
-   "agency_acronym": "OLEM",
-   "parent_agency": "Environmental Protection Agency",
-   "parent_acronym": "EPA",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=2050-AH51",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=2050-AH51"
   }
  ],
  "under_review": [
@@ -5654,21 +5050,7 @@
    "parent_agency": "Department of Commerce",
    "parent_acronym": "DOC",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0648-BO38",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0648-BO38",
-   "fr_documents": [
-    {
-     "title": "Fisheries of the Northeastern United States; Omnibus Management Flexibility Amendment to New England Fishery Management Council Fishery Management Plans",
-     "type": "Proposed Rule",
-     "publication_date": "2026-07-08",
-     "html_url": "https://www.federalregister.gov/documents/2026/07/08/2026-13809/fisheries-of-the-northeastern-united-states-omnibus-management-flexibility-amendment-to-new-england"
-    },
-    {
-     "title": "Fisheries of the Northeastern United States; Omnibus Management Flexibility Amendment to New England Fishery Management Council Fishery Management Plans",
-     "type": "Proposed Rule",
-     "publication_date": "2026-05-14",
-     "html_url": "https://www.federalregister.gov/documents/2026/05/14/2026-09617/fisheries-of-the-northeastern-united-states-omnibus-management-flexibility-amendment-to-new-england"
-    }
-   ]
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0648-BO38"
   },
   {
    "agency_code": "0938",
@@ -5688,8 +5070,7 @@
    "parent_agency": "Department of Health and Human Services",
    "parent_acronym": "HHS",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0938-ZC09",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0938-ZC09",
-   "fr_documents": []
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0938-ZC09"
   },
   {
    "agency_code": "1140",
@@ -5709,8 +5090,7 @@
    "parent_agency": "Department of Justice",
    "parent_acronym": "DOJ",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1140-ZA02",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1140-ZA02",
-   "fr_documents": []
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1140-ZA02"
   },
   {
    "agency_code": "1205",
@@ -5730,8 +5110,7 @@
    "parent_agency": "Department of Labor",
    "parent_acronym": "DOL",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1205-AC33",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1205-AC33",
-   "fr_documents": []
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1205-AC33"
   },
   {
    "agency_code": "3038",
@@ -5749,21 +5128,7 @@
    "agency": "Commodity Futures Trading Commission",
    "agency_acronym": "CFTC",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3038-AF65",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3038-AF65",
-   "fr_documents": [
-    {
-     "title": "Prediction Markets; Public Interest Determinations",
-     "type": "Proposed Rule",
-     "publication_date": "2026-06-12",
-     "html_url": "https://www.federalregister.gov/documents/2026/06/12/2026-11854/prediction-markets-public-interest-determinations"
-    },
-    {
-     "title": "Prediction Markets",
-     "type": "Proposed Rule",
-     "publication_date": "2026-03-16",
-     "html_url": "https://www.federalregister.gov/documents/2026/03/16/2026-05105/prediction-markets"
-    }
-   ]
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3038-AF65"
   },
   {
    "agency_code": "3060",
@@ -5781,8 +5146,7 @@
    "agency": "Federal Communications Commission",
    "agency_acronym": "FCC",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3060-AL12",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AL12",
-   "fr_documents": []
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AL12"
   },
   {
    "agency_code": "3060",
@@ -5800,8 +5164,7 @@
    "agency": "Federal Communications Commission",
    "agency_acronym": "FCC",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3060-AM36",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AM36",
-   "fr_documents": []
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AM36"
   },
   {
    "agency_code": "3084",
@@ -5819,8 +5182,7 @@
    "agency": "Federal Trade Commission",
    "agency_acronym": "FTC",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3084-ZA04",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3084-ZA04",
-   "fr_documents": []
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3084-ZA04"
   },
   {
    "agency_code": "1117",
@@ -8346,26 +7708,6 @@
    "parent_acronym": "USDA",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0584-AF17",
    "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0584-AF17"
-  },
-  {
-   "agency_code": "0938",
-   "rin": "0938-AV99",
-   "title": "Patient Protection and Affordable Care Act; State Innovation Waivers",
-   "stage": "Proposed Rule",
-   "economically_significant": "No",
-   "date_received": "2026-07-13",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "tcja": "No",
-   "agency": "Centers for Medicare & Medicaid Services",
-   "agency_acronym": "CMS",
-   "parent_agency": "Department of Health and Human Services",
-   "parent_acronym": "HHS",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0938-AV99",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0938-AV99"
   },
   {
    "agency_code": "2120",
