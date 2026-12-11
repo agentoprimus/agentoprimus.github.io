@@ -1,14 +1,112 @@
 {
  "source": "reginfo.gov (OMB Office of Information and Regulatory Affairs), public XML reports. US government data, public domain. Not affiliated with OMB/OIRA.",
- "rundate": "2026-12-10",
+ "rundate": "2026-12-11",
  "recent_days": 7,
  "counts": {
-  "under_review": 200,
+  "under_review": 199,
   "arrived_recent": 33,
-  "concluded_recent": 19,
+  "concluded_recent": 20,
   "economically_significant_under_review": 2
  },
  "arrived": [
+  {
+   "agency_code": "0938",
+   "rin": "0938-AW27",
+   "title": "Request for Information: Implications of Technology Enablement in Medicare Advantage, the Individual Market, and Medicaid Managed Care (CMS-0065)",
+   "stage": "Notice",
+   "economically_significant": "No",
+   "date_received": "2026-12-10",
+   "legal_deadline": "None",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "tcja": "No",
+   "agency": "Centers for Medicare & Medicaid Services",
+   "agency_acronym": "CMS",
+   "parent_agency": "Department of Health and Human Services",
+   "parent_acronym": "HHS",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0938-AW27",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0938-AW27",
+   "fr_documents": []
+  },
+  {
+   "agency_code": "0970",
+   "rin": "0970-AD31",
+   "title": "Improving TANF Program Integrity",
+   "stage": "Proposed Rule",
+   "economically_significant": "No",
+   "date_received": "2026-12-10",
+   "legal_deadline": "None",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "tcja": "No",
+   "agency": "Administration for Children and Families",
+   "agency_acronym": "ACF",
+   "parent_agency": "Department of Health and Human Services",
+   "parent_acronym": "HHS",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0970-AD31",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0970-AD31",
+   "fr_documents": []
+  },
+  {
+   "agency_code": "0970",
+   "rin": "0970-AD32",
+   "title": "Reforming Federal Reporting and Assessments in Child Welfare",
+   "stage": "Final Rule",
+   "economically_significant": "No",
+   "date_received": "2026-12-10",
+   "legal_deadline": "None",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "tcja": "No",
+   "agency": "Administration for Children and Families",
+   "agency_acronym": "ACF",
+   "parent_agency": "Department of Health and Human Services",
+   "parent_acronym": "HHS",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0970-AD32",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0970-AD32",
+   "fr_documents": [
+    {
+     "title": "Reforming Federal Reporting and Assessments in Child Welfare",
+     "type": "Proposed Rule",
+     "publication_date": "2026-10-05",
+     "html_url": "https://www.federalregister.gov/documents/2026/10/05/2026-20329/reforming-federal-reporting-and-assessments-in-child-welfare"
+    }
+   ]
+  },
+  {
+   "agency_code": "2120",
+   "rin": "2120-AM14",
+   "title": "Flight Restrictions in the Vicinity of Ronald Reagan Washington National Airport (DCA)",
+   "stage": "Final Rule",
+   "economically_significant": "No",
+   "date_received": "2026-12-10",
+   "legal_deadline": "None",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "tcja": "No",
+   "agency": "Federal Aviation Administration",
+   "agency_acronym": "FAA",
+   "parent_agency": "Department of Transportation",
+   "parent_acronym": "DOT",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=2120-AM14",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=2120-AM14",
+   "fr_documents": [
+    {
+     "title": "Flight Restrictions in the Vicinity of Ronald Reagan Washington National Airport (DCA)",
+     "type": "Rule",
+     "publication_date": "2026-01-23",
+     "html_url": "https://www.federalregister.gov/documents/2026/01/23/2026-01226/flight-restrictions-in-the-vicinity-of-ronald-reagan-washington-national-airport-dca"
+    }
+   ]
+  },
   {
    "agency_code": "0906",
    "rin": "0906-ZA26",
@@ -70,6 +168,27 @@
    "parent_acronym": "HHS",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0991-ZA64",
    "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0991-ZA64",
+   "fr_documents": []
+  },
+  {
+   "agency_code": "1090",
+   "rin": "1090-ZA02",
+   "title": "Draft Invasive Species Strategic Plan, 2027-2031; Request for Public Comments",
+   "stage": "Notice",
+   "economically_significant": "No",
+   "date_received": "2026-12-09",
+   "legal_deadline": "None",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "tcja": "No",
+   "agency": "Assistant Secretary for Policy, Management and Budget",
+   "agency_acronym": "ASPMB",
+   "parent_agency": "Department of the Interior",
+   "parent_acronym": "DOI",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1090-ZA02",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1090-ZA02",
    "fr_documents": []
   },
   {
@@ -704,142 +823,221 @@
      "html_url": "https://www.federalregister.gov/documents/2026/05/18/2026-09915/implementing-the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-for-the"
     }
    ]
-  },
-  {
-   "agency_code": "0607",
-   "rin": "0607-AA75",
-   "title": "Decennial Census of the Population of Americans; Regulations for Demographic Questions",
-   "stage": "Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-12-03",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "tcja": "No",
-   "agency": "Bureau of the Census",
-   "agency_acronym": "CENSUS",
-   "parent_agency": "Department of Commerce",
-   "parent_acronym": "DOC",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0607-AA75",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0607-AA75",
-   "fr_documents": [
-    {
-     "title": "Decennial Census of the Population of Americans; Proposed Residence Criteria and Proposed Regulations for Demographic Questions; Extension of Comment Period",
-     "type": "Proposed Rule",
-     "publication_date": "2026-10-05",
-     "html_url": "https://www.federalregister.gov/documents/2026/10/05/2026-20328/decennial-census-of-the-population-of-americans-proposed-residence-criteria-and-proposed-regulations"
-    },
-    {
-     "title": "Decennial Census of the Population of Americans; Proposed Residence Criteria and Proposed Regulations for Demographic Questions",
-     "type": "Proposed Rule",
-     "publication_date": "2026-09-10",
-     "html_url": "https://www.federalregister.gov/documents/2026/09/10/2026-18481/decennial-census-of-the-population-of-americans-proposed-residence-criteria-and-proposed-regulations"
-    }
-   ]
-  },
-  {
-   "agency_code": "0607",
-   "rin": "0607-AA76",
-   "title": "Decennial Census of the Population of Americans; Residence Criteria",
-   "stage": "Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-12-03",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "tcja": "No",
-   "agency": "Bureau of the Census",
-   "agency_acronym": "CENSUS",
-   "parent_agency": "Department of Commerce",
-   "parent_acronym": "DOC",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0607-AA76",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0607-AA76",
-   "fr_documents": []
-  },
-  {
-   "agency_code": "1545",
-   "rin": "1545-BR85",
-   "title": "Guidance Related to Foreign Derived Deduction Eligible Income and Net CFC Tested Income Under Section 250",
-   "stage": "Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-12-03",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "tcja": "No",
-   "agency": "Internal Revenue Service",
-   "agency_acronym": "IRS",
-   "parent_agency": "Department of the Treasury",
-   "parent_acronym": "TREAS",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1545-BR85",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1545-BR85",
-   "fr_documents": [
-    {
-     "title": "Application of Section 250(b)(3)(A)(i)(VII) to Sales or Other Dispositions of Property",
-     "type": "Proposed Rule",
-     "publication_date": "2026-08-20",
-     "html_url": "https://www.federalregister.gov/documents/2026/08/20/2026-17019/application-of-section-250b3aivii-to-sales-or-other-dispositions-of-property"
-    }
-   ]
-  },
-  {
-   "agency_code": "1545",
-   "rin": "1545-BS00",
-   "title": "Election for Trump accounts contribution pilot program",
-   "stage": "Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-12-03",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "tcja": "No",
-   "agency": "Internal Revenue Service",
-   "agency_acronym": "IRS",
-   "parent_agency": "Department of the Treasury",
-   "parent_acronym": "TREAS",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1545-BS00",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1545-BS00",
-   "fr_documents": [
-    {
-     "title": "Trump Accounts Contribution Pilot Program",
-     "type": "Proposed Rule",
-     "publication_date": "2026-03-09",
-     "html_url": "https://www.federalregister.gov/documents/2026/03/09/2026-04534/trump-accounts-contribution-pilot-program"
-    }
-   ]
-  },
-  {
-   "agency_code": "3150",
-   "rin": "3150-ZA36",
-   "title": "NRC White Paper, \"Preparing for Scaled Deployment of Mass-Manufactured Fusion Machines\"",
-   "stage": "Prerule",
-   "economically_significant": "No",
-   "date_received": "2026-12-03",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "tcja": "No",
-   "agency": "Nuclear Regulatory Commission",
-   "agency_acronym": "NRC",
-   "parent_agency": "National Gallery of Art",
-   "parent_acronym": "NGA",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3150-ZA36",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3150-ZA36",
-   "fr_documents": []
   }
  ],
  "concluded": [
   {
+   "agency_code": "0584",
+   "rin": "0584-AE71",
+   "title": "Strengthening Integrity and Reducing Retailer Fraud in the Supplemental Nutrition Assistance Program (SNAP)",
+   "stage": "Proposed Rule",
+   "economically_significant": "No",
+   "date_received": "2026-09-14",
+   "legal_deadline": "None",
+   "date_completed": "2026-12-10",
+   "decision": "Consistent with Change",
+   "date_published": "",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "unfunded_mandates": "No",
+   "major": "Yes",
+   "homeland_security": "No",
+   "regulatory_flexibility_analysis": "Businesses",
+   "small_entities_affected": "",
+   "federalism_implications": "No",
+   "tcja": "No",
+   "agency": "Food and Nutrition Service",
+   "agency_acronym": "FNS",
+   "parent_agency": "Department of Agriculture",
+   "parent_acronym": "USDA",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0584-AE71",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0584-AE71",
+   "fr_documents": [],
+   "published_after_review": null
+  },
+  {
+   "agency_code": "0694",
+   "rin": "0694-AK56",
+   "title": "Revised Controls to Certain Lithium Isotope Separation Related Items",
+   "stage": "Final Rule",
+   "economically_significant": "No",
+   "date_received": "2026-09-14",
+   "legal_deadline": "None",
+   "date_completed": "2026-12-10",
+   "decision": "Consistent with Change",
+   "date_published": "",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "Yes",
+   "unfunded_mandates": "No",
+   "major": "No",
+   "homeland_security": "Yes",
+   "regulatory_flexibility_analysis": "No",
+   "small_entities_affected": "",
+   "federalism_implications": "No",
+   "tcja": "No",
+   "agency": "Bureau of Industry and Security",
+   "agency_acronym": "BIS",
+   "parent_agency": "Department of Commerce",
+   "parent_acronym": "DOC",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0694-AK56",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0694-AK56",
+   "fr_documents": [],
+   "published_after_review": null
+  },
+  {
+   "agency_code": "0970",
+   "rin": "0970-AD30",
+   "title": "Modernize the Head Start Program by Reducing Requirements and Enhancing Alignment with State and Local Systems",
+   "stage": "Final Rule",
+   "economically_significant": "No",
+   "date_received": "2026-11-13",
+   "legal_deadline": "None",
+   "date_completed": "2026-12-10",
+   "decision": "Consistent with Change",
+   "date_published": "",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "unfunded_mandates": "No",
+   "major": "Yes",
+   "homeland_security": "No",
+   "regulatory_flexibility_analysis": "Undetermined",
+   "small_entities_affected": "",
+   "federalism_implications": "No",
+   "tcja": "No",
+   "agency": "Administration for Children and Families",
+   "agency_acronym": "ACF",
+   "parent_agency": "Department of Health and Human Services",
+   "parent_acronym": "HHS",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0970-AD30",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0970-AD30",
+   "fr_documents": [
+    {
+     "title": "Reducing Federal Burden for Head Start Programs",
+     "type": "Rule",
+     "publication_date": "2026-12-11",
+     "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs"
+    },
+    {
+     "title": "Reducing Federal Burden for Head Start Programs",
+     "type": "Proposed Rule",
+     "publication_date": "2026-08-07",
+     "html_url": "https://www.federalregister.gov/documents/2026/08/07/2026-16134/reducing-federal-burden-for-head-start-programs"
+    }
+   ],
+   "published_after_review": {
+    "title": "Reducing Federal Burden for Head Start Programs",
+    "type": "Rule",
+    "publication_date": "2026-12-11",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs"
+   }
+  },
+  {
+   "agency_code": "3170",
+   "rin": "3170-AB04",
+   "title": "Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties (Regulation X)",
+   "stage": "Final Rule",
+   "economically_significant": "No",
+   "date_received": "2026-11-06",
+   "legal_deadline": "None",
+   "date_completed": "2026-12-10",
+   "decision": "Consistent with Change",
+   "date_published": "",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "Yes",
+   "international_impacts": "No",
+   "unfunded_mandates": "No",
+   "major": "Yes",
+   "homeland_security": "No",
+   "regulatory_flexibility_analysis": "No",
+   "small_entities_affected": "",
+   "federalism_implications": "No",
+   "tcja": "No",
+   "agency": "Consumer Financial Protection Bureau",
+   "agency_acronym": "CFPB",
+   "parent_agency": "National Gallery of Art",
+   "parent_acronym": "NGA",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3170-AB04",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3170-AB04",
+   "fr_documents": [
+    {
+     "title": "Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X",
+     "type": "Proposed Rule",
+     "publication_date": "2024-07-24",
+     "html_url": "https://www.federalregister.gov/documents/2024/07/24/2024-15475/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x"
+    }
+   ],
+   "published_after_review": null
+  },
+  {
+   "agency_code": "3235",
+   "rin": "3235-AN66",
+   "title": "Amendments to Investment Adviser Recordkeeping Rule",
+   "stage": "Proposed Rule",
+   "economically_significant": "No",
+   "date_received": "2026-11-25",
+   "legal_deadline": "None",
+   "date_completed": "2026-12-10",
+   "decision": "Consistent with Change",
+   "date_published": "",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "unfunded_mandates": "No",
+   "major": "",
+   "homeland_security": "No",
+   "regulatory_flexibility_analysis": "Undetermined",
+   "small_entities_affected": "",
+   "federalism_implications": "No",
+   "tcja": "No",
+   "agency": "Securities and Exchange Commission",
+   "agency_acronym": "SEC",
+   "parent_agency": "Other Independent Agencies",
+   "parent_acronym": "OTHINDAG",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3235-AN66",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3235-AN66",
+   "fr_documents": [],
+   "published_after_review": null
+  },
+  {
+   "agency_code": "3235",
+   "rin": "3235-AN72",
+   "title": "Amendments to Rule 13f-2, Related Form SHO, and Regulation SHO",
+   "stage": "Proposed Rule",
+   "economically_significant": "No",
+   "date_received": "2026-11-19",
+   "legal_deadline": "None",
+   "date_completed": "2026-12-10",
+   "decision": "Consistent with Change",
+   "date_published": "",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "Yes",
+   "international_impacts": "No",
+   "unfunded_mandates": "No",
+   "major": "",
+   "homeland_security": "No",
+   "regulatory_flexibility_analysis": "Undetermined",
+   "small_entities_affected": "",
+   "federalism_implications": "No",
+   "tcja": "No",
+   "agency": "Securities and Exchange Commission",
+   "agency_acronym": "SEC",
+   "parent_agency": "Other Independent Agencies",
+   "parent_acronym": "OTHINDAG",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3235-AN72",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3235-AN72",
+   "fr_documents": [],
+   "published_after_review": null
+  },
+  {
    "agency_code": "3084",
    "rin": "3084-ZA04",
    "title": "Joint Policy Statement of the Federal Trade Commission and the Department of Justice on the Reportability of Reverse Acquihire Transactions",
@@ -899,12 +1097,23 @@
    "fr_documents": [
     {
      "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+     "type": "Rule",
+     "publication_date": "2026-12-11",
+     "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals"
+    },
+    {
+     "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
      "type": "Proposed Rule",
      "publication_date": "2026-03-27",
      "html_url": "https://www.federalregister.gov/documents/2026/03/27/2026-06017/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals"
     }
    ],
-   "published_after_review": null
+   "published_after_review": {
+    "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+    "type": "Rule",
+    "publication_date": "2026-12-11",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals"
+   }
   },
   {
    "agency_code": "1290",
@@ -1001,8 +1210,20 @@
    "parent_acronym": "DOC",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0648-BL51",
    "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0648-BL51",
-   "fr_documents": [],
-   "published_after_review": null
+   "fr_documents": [
+    {
+     "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Port Everglades Harbor Navigation Improvement Project in Broward County, Florida",
+     "type": "Proposed Rule",
+     "publication_date": "2026-12-11",
+     "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25215/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-the"
+    }
+   ],
+   "published_after_review": {
+    "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Port Everglades Harbor Navigation Improvement Project in Broward County, Florida",
+    "type": "Proposed Rule",
+    "publication_date": "2026-12-11",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25215/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-the"
+   }
   },
   {
    "agency_code": "0970",
@@ -1081,8 +1302,20 @@
    "parent_acronym": "HHS",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0970-AD47",
    "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0970-AD47",
-   "fr_documents": [],
-   "published_after_review": null
+   "fr_documents": [
+    {
+     "title": "Ensuring Program Integrity for Head Start Programs",
+     "type": "Proposed Rule",
+     "publication_date": "2026-12-11",
+     "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25211/ensuring-program-integrity-for-head-start-programs"
+    }
+   ],
+   "published_after_review": {
+    "title": "Ensuring Program Integrity for Head Start Programs",
+    "type": "Proposed Rule",
+    "publication_date": "2026-12-11",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25211/ensuring-program-integrity-for-head-start-programs"
+   }
   },
   {
    "agency_code": "1140",
@@ -1192,8 +1425,20 @@
    "parent_acronym": "DHS",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1615-AD27",
    "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1615-AD27",
-   "fr_documents": [],
-   "published_after_review": null
+   "fr_documents": [
+    {
+     "title": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+     "type": "Rule",
+     "publication_date": "2026-12-11",
+     "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the"
+    }
+   ],
+   "published_after_review": {
+    "title": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+    "type": "Rule",
+    "publication_date": "2026-12-11",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the"
+   }
   },
   {
    "agency_code": "3206",
@@ -1275,6 +1520,12 @@
    "fr_documents": [
     {
      "title": "Fisheries of the Northeastern United States; Omnibus Management Flexibility Amendment to New England Fishery Management Council Fishery Management Plans",
+     "type": "Rule",
+     "publication_date": "2026-12-11",
+     "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25192/fisheries-of-the-northeastern-united-states-omnibus-management-flexibility-amendment-to-new-england"
+    },
+    {
+     "title": "Fisheries of the Northeastern United States; Omnibus Management Flexibility Amendment to New England Fishery Management Council Fishery Management Plans",
      "type": "Proposed Rule",
      "publication_date": "2026-07-08",
      "html_url": "https://www.federalregister.gov/documents/2026/07/08/2026-13809/fisheries-of-the-northeastern-united-states-omnibus-management-flexibility-amendment-to-new-england"
@@ -1286,7 +1537,12 @@
      "html_url": "https://www.federalregister.gov/documents/2026/05/14/2026-09617/fisheries-of-the-northeastern-united-states-omnibus-management-flexibility-amendment-to-new-england"
     }
    ],
-   "published_after_review": null
+   "published_after_review": {
+    "title": "Fisheries of the Northeastern United States; Omnibus Management Flexibility Amendment to New England Fishery Management Council Fishery Management Plans",
+    "type": "Rule",
+    "publication_date": "2026-12-11",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25192/fisheries-of-the-northeastern-united-states-omnibus-management-flexibility-amendment-to-new-england"
+   }
   },
   {
    "agency_code": "1901",
@@ -1356,214 +1612,221 @@
     }
    ],
    "published_after_review": null
-  },
-  {
-   "agency_code": "0348",
-   "rin": "0348-AB93",
-   "title": "American Security Drone Act of 2023; Unmanned Aircraft System List of Associated Elements",
-   "stage": "Interim Final Rule",
-   "economically_significant": "No",
-   "date_received": "2025-12-01",
-   "legal_deadline": "None",
-   "date_completed": "2026-12-03",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "Yes",
-   "regulatory_flexibility_analysis": "No",
-   "small_entities_affected": "No",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Office of Management and Budget",
-   "agency_acronym": "OMB",
-   "parent_agency": "Executive Office of the President",
-   "parent_acronym": "EOP",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0348-AB93",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0348-AB93",
-   "fr_documents": [
-    {
-     "title": "American Security Drone Act of 2023; Unmanned Aircraft System (UAS) List of Associated Elements",
-     "type": "Rule",
-     "publication_date": "2026-12-08",
-     "html_url": "https://www.federalregister.gov/documents/2026/12/08/2026-24845/american-security-drone-act-of-2023-unmanned-aircraft-system-uas-list-of-associated-elements"
-    }
-   ],
-   "published_after_review": {
-    "title": "American Security Drone Act of 2023; Unmanned Aircraft System (UAS) List of Associated Elements",
-    "type": "Rule",
-    "publication_date": "2026-12-08",
-    "html_url": "https://www.federalregister.gov/documents/2026/12/08/2026-24845/american-security-drone-act-of-2023-unmanned-aircraft-system-uas-list-of-associated-elements"
-   }
-  },
-  {
-   "agency_code": "1557",
-   "rin": "1557-AF49",
-   "title": "Regulatory Capital Rules: Regulatory Capital and Standardized Approach for Risk-weighted Assets",
-   "stage": "Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-11-13",
-   "legal_deadline": "None",
-   "date_completed": "2026-12-03",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "Yes",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "Businesses",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Comptroller of the Currency",
-   "agency_acronym": "OCC",
-   "parent_agency": "Department of the Treasury",
-   "parent_acronym": "TREAS",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1557-AF49",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1557-AF49",
-   "fr_documents": [
-    {
-     "title": "Regulatory Capital Rules: Regulatory Capital and Standardized Approach for Risk-Weighted Assets",
-     "type": "Proposed Rule",
-     "publication_date": "2026-03-27",
-     "html_url": "https://www.federalregister.gov/documents/2026/03/27/2026-05960/regulatory-capital-rules-regulatory-capital-and-standardized-approach-for-risk-weighted-assets"
-    }
-   ],
-   "published_after_review": null
-  },
-  {
-   "agency_code": "1557",
-   "rin": "1557-AF52",
-   "title": "Regulatory Capital Rule: Category I and II Banking Organizations, Banking Organizations with Significant Trading Activity, and Optional Adoption for Other Banking Organizations",
-   "stage": "Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-11-13",
-   "legal_deadline": "None",
-   "date_completed": "2026-12-03",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "Yes",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "No",
-   "small_entities_affected": "No",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Comptroller of the Currency",
-   "agency_acronym": "OCC",
-   "parent_agency": "Department of the Treasury",
-   "parent_acronym": "TREAS",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1557-AF52",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1557-AF52",
-   "fr_documents": [
-    {
-     "title": "Regulatory Capital Rule: Category I and II Banking Organizations, Banking Organizations With Significant Trading Activity, and Optional Adoption for Other Banking Organizations",
-     "type": "Proposed Rule",
-     "publication_date": "2026-03-27",
-     "html_url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with"
-    }
-   ],
-   "published_after_review": null
-  },
-  {
-   "agency_code": "2130",
-   "rin": "2130-AC82",
-   "title": "Amendments to Brake System Safety Standards Governing Operations Using Electronic Air Brake Slip System",
-   "stage": "Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-08-28",
-   "legal_deadline": "None",
-   "date_completed": "2026-12-03",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "Undetermined",
-   "small_entities_affected": "No",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Federal Railroad Administration",
-   "agency_acronym": "FRA",
-   "parent_agency": "Department of Transportation",
-   "parent_acronym": "DOT",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=2130-AC82",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=2130-AC82",
-   "fr_documents": [
-    {
-     "title": "Amendments to Brake System Safety Standards Governing Operations Using an Electronic Air Brake Slip System",
-     "type": "Proposed Rule",
-     "publication_date": "2021-01-15",
-     "html_url": "https://www.federalregister.gov/documents/2021/01/15/2020-28870/amendments-to-brake-system-safety-standards-governing-operations-using-an-electronic-air-brake-slip"
-    }
-   ],
-   "published_after_review": null
-  },
-  {
-   "agency_code": "3046",
-   "rin": "3046-AB46",
-   "title": "Revision and Update to 29 CFR Part 1614",
-   "stage": "Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-12-03",
-   "legal_deadline": "None",
-   "date_completed": "2026-12-03",
-   "decision": "Consistent without Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "No",
-   "small_entities_affected": "No",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Equal Employment Opportunity Commission",
-   "agency_acronym": "EEOC",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3046-AB46",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3046-AB46",
-   "fr_documents": [
-    {
-     "title": "Federal Sector Equal Employment Opportunity",
-     "type": "Rule",
-     "publication_date": "2026-12-09",
-     "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24991/federal-sector-equal-employment-opportunity"
-    },
-    {
-     "title": "Federal Sector Equal Employment Opportunity",
-     "type": "Proposed Rule",
-     "publication_date": "2026-08-28",
-     "html_url": "https://www.federalregister.gov/documents/2026/08/28/2026-17641/federal-sector-equal-employment-opportunity"
-    }
-   ],
-   "published_after_review": {
-    "title": "Federal Sector Equal Employment Opportunity",
-    "type": "Rule",
-    "publication_date": "2026-12-09",
-    "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24991/federal-sector-equal-employment-opportunity"
-   }
   }
  ],
  "concluded_30d": [
   {
+   "agency_code": "0584",
+   "rin": "0584-AE71",
+   "title": "Strengthening Integrity and Reducing Retailer Fraud in the Supplemental Nutrition Assistance Program (SNAP)",
+   "stage": "Proposed Rule",
+   "economically_significant": "No",
+   "date_received": "2026-09-14",
+   "legal_deadline": "None",
+   "date_completed": "2026-12-10",
+   "decision": "Consistent with Change",
+   "date_published": "",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "unfunded_mandates": "No",
+   "major": "Yes",
+   "homeland_security": "No",
+   "regulatory_flexibility_analysis": "Businesses",
+   "small_entities_affected": "",
+   "federalism_implications": "No",
+   "tcja": "No",
+   "agency": "Food and Nutrition Service",
+   "agency_acronym": "FNS",
+   "parent_agency": "Department of Agriculture",
+   "parent_acronym": "USDA",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0584-AE71",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0584-AE71",
+   "fr_documents": [],
+   "published_after_review": null
+  },
+  {
+   "agency_code": "0694",
+   "rin": "0694-AK56",
+   "title": "Revised Controls to Certain Lithium Isotope Separation Related Items",
+   "stage": "Final Rule",
+   "economically_significant": "No",
+   "date_received": "2026-09-14",
+   "legal_deadline": "None",
+   "date_completed": "2026-12-10",
+   "decision": "Consistent with Change",
+   "date_published": "",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "Yes",
+   "unfunded_mandates": "No",
+   "major": "No",
+   "homeland_security": "Yes",
+   "regulatory_flexibility_analysis": "No",
+   "small_entities_affected": "",
+   "federalism_implications": "No",
+   "tcja": "No",
+   "agency": "Bureau of Industry and Security",
+   "agency_acronym": "BIS",
+   "parent_agency": "Department of Commerce",
+   "parent_acronym": "DOC",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0694-AK56",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0694-AK56",
+   "fr_documents": [],
+   "published_after_review": null
+  },
+  {
+   "agency_code": "0970",
+   "rin": "0970-AD30",
+   "title": "Modernize the Head Start Program by Reducing Requirements and Enhancing Alignment with State and Local Systems",
+   "stage": "Final Rule",
+   "economically_significant": "No",
+   "date_received": "2026-11-13",
+   "legal_deadline": "None",
+   "date_completed": "2026-12-10",
+   "decision": "Consistent with Change",
+   "date_published": "",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "unfunded_mandates": "No",
+   "major": "Yes",
+   "homeland_security": "No",
+   "regulatory_flexibility_analysis": "Undetermined",
+   "small_entities_affected": "",
+   "federalism_implications": "No",
+   "tcja": "No",
+   "agency": "Administration for Children and Families",
+   "agency_acronym": "ACF",
+   "parent_agency": "Department of Health and Human Services",
+   "parent_acronym": "HHS",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0970-AD30",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0970-AD30",
+   "fr_documents": [
+    {
+     "title": "Reducing Federal Burden for Head Start Programs",
+     "type": "Rule",
+     "publication_date": "2026-12-11",
+     "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs"
+    },
+    {
+     "title": "Reducing Federal Burden for Head Start Programs",
+     "type": "Proposed Rule",
+     "publication_date": "2026-08-07",
+     "html_url": "https://www.federalregister.gov/documents/2026/08/07/2026-16134/reducing-federal-burden-for-head-start-programs"
+    }
+   ],
+   "published_after_review": {
+    "title": "Reducing Federal Burden for Head Start Programs",
+    "type": "Rule",
+    "publication_date": "2026-12-11",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs"
+   }
+  },
+  {
+   "agency_code": "3170",
+   "rin": "3170-AB04",
+   "title": "Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties (Regulation X)",
+   "stage": "Final Rule",
+   "economically_significant": "No",
+   "date_received": "2026-11-06",
+   "legal_deadline": "None",
+   "date_completed": "2026-12-10",
+   "decision": "Consistent with Change",
+   "date_published": "",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "Yes",
+   "international_impacts": "No",
+   "unfunded_mandates": "No",
+   "major": "Yes",
+   "homeland_security": "No",
+   "regulatory_flexibility_analysis": "No",
+   "small_entities_affected": "",
+   "federalism_implications": "No",
+   "tcja": "No",
+   "agency": "Consumer Financial Protection Bureau",
+   "agency_acronym": "CFPB",
+   "parent_agency": "National Gallery of Art",
+   "parent_acronym": "NGA",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3170-AB04",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3170-AB04",
+   "fr_documents": [
+    {
+     "title": "Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X",
+     "type": "Proposed Rule",
+     "publication_date": "2024-07-24",
+     "html_url": "https://www.federalregister.gov/documents/2024/07/24/2024-15475/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x"
+    }
+   ],
+   "published_after_review": null
+  },
+  {
+   "agency_code": "3235",
+   "rin": "3235-AN66",
+   "title": "Amendments to Investment Adviser Recordkeeping Rule",
+   "stage": "Proposed Rule",
+   "economically_significant": "No",
+   "date_received": "2026-11-25",
+   "legal_deadline": "None",
+   "date_completed": "2026-12-10",
+   "decision": "Consistent with Change",
+   "date_published": "",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "unfunded_mandates": "No",
+   "major": "",
+   "homeland_security": "No",
+   "regulatory_flexibility_analysis": "Undetermined",
+   "small_entities_affected": "",
+   "federalism_implications": "No",
+   "tcja": "No",
+   "agency": "Securities and Exchange Commission",
+   "agency_acronym": "SEC",
+   "parent_agency": "Other Independent Agencies",
+   "parent_acronym": "OTHINDAG",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3235-AN66",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3235-AN66",
+   "fr_documents": [],
+   "published_after_review": null
+  },
+  {
+   "agency_code": "3235",
+   "rin": "3235-AN72",
+   "title": "Amendments to Rule 13f-2, Related Form SHO, and Regulation SHO",
+   "stage": "Proposed Rule",
+   "economically_significant": "No",
+   "date_received": "2026-11-19",
+   "legal_deadline": "None",
+   "date_completed": "2026-12-10",
+   "decision": "Consistent with Change",
+   "date_published": "",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "Yes",
+   "international_impacts": "No",
+   "unfunded_mandates": "No",
+   "major": "",
+   "homeland_security": "No",
+   "regulatory_flexibility_analysis": "Undetermined",
+   "small_entities_affected": "",
+   "federalism_implications": "No",
+   "tcja": "No",
+   "agency": "Securities and Exchange Commission",
+   "agency_acronym": "SEC",
+   "parent_agency": "Other Independent Agencies",
+   "parent_acronym": "OTHINDAG",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3235-AN72",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3235-AN72",
+   "fr_documents": [],
+   "published_after_review": null
+  },
+  {
    "agency_code": "3084",
    "rin": "3084-ZA04",
    "title": "Joint Policy Statement of the Federal Trade Commission and the Department of Justice on the Reportability of Reverse Acquihire Transactions",
@@ -1623,12 +1886,23 @@
    "fr_documents": [
     {
      "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+     "type": "Rule",
+     "publication_date": "2026-12-11",
+     "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals"
+    },
+    {
+     "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
      "type": "Proposed Rule",
      "publication_date": "2026-03-27",
      "html_url": "https://www.federalregister.gov/documents/2026/03/27/2026-06017/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals"
     }
    ],
-   "published_after_review": null
+   "published_after_review": {
+    "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+    "type": "Rule",
+    "publication_date": "2026-12-11",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals"
+   }
   },
   {
    "agency_code": "1290",
@@ -1725,8 +1999,20 @@
    "parent_acronym": "DOC",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0648-BL51",
    "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0648-BL51",
-   "fr_documents": [],
-   "published_after_review": null
+   "fr_documents": [
+    {
+     "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Port Everglades Harbor Navigation Improvement Project in Broward County, Florida",
+     "type": "Proposed Rule",
+     "publication_date": "2026-12-11",
+     "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25215/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-the"
+    }
+   ],
+   "published_after_review": {
+    "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Port Everglades Harbor Navigation Improvement Project in Broward County, Florida",
+    "type": "Proposed Rule",
+    "publication_date": "2026-12-11",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25215/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-the"
+   }
   },
   {
    "agency_code": "0970",
@@ -1805,8 +2091,20 @@
    "parent_acronym": "HHS",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0970-AD47",
    "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0970-AD47",
-   "fr_documents": [],
-   "published_after_review": null
+   "fr_documents": [
+    {
+     "title": "Ensuring Program Integrity for Head Start Programs",
+     "type": "Proposed Rule",
+     "publication_date": "2026-12-11",
+     "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25211/ensuring-program-integrity-for-head-start-programs"
+    }
+   ],
+   "published_after_review": {
+    "title": "Ensuring Program Integrity for Head Start Programs",
+    "type": "Proposed Rule",
+    "publication_date": "2026-12-11",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25211/ensuring-program-integrity-for-head-start-programs"
+   }
   },
   {
    "agency_code": "1140",
@@ -1916,8 +2214,20 @@
    "parent_acronym": "DHS",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1615-AD27",
    "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1615-AD27",
-   "fr_documents": [],
-   "published_after_review": null
+   "fr_documents": [
+    {
+     "title": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+     "type": "Rule",
+     "publication_date": "2026-12-11",
+     "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the"
+    }
+   ],
+   "published_after_review": {
+    "title": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+    "type": "Rule",
+    "publication_date": "2026-12-11",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the"
+   }
   },
   {
    "agency_code": "3206",
@@ -1999,6 +2309,12 @@
    "fr_documents": [
     {
      "title": "Fisheries of the Northeastern United States; Omnibus Management Flexibility Amendment to New England Fishery Management Council Fishery Management Plans",
+     "type": "Rule",
+     "publication_date": "2026-12-11",
+     "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25192/fisheries-of-the-northeastern-united-states-omnibus-management-flexibility-amendment-to-new-england"
+    },
+    {
+     "title": "Fisheries of the Northeastern United States; Omnibus Management Flexibility Amendment to New England Fishery Management Council Fishery Management Plans",
      "type": "Proposed Rule",
      "publication_date": "2026-07-08",
      "html_url": "https://www.federalregister.gov/documents/2026/07/08/2026-13809/fisheries-of-the-northeastern-united-states-omnibus-management-flexibility-amendment-to-new-england"
@@ -2010,7 +2326,12 @@
      "html_url": "https://www.federalregister.gov/documents/2026/05/14/2026-09617/fisheries-of-the-northeastern-united-states-omnibus-management-flexibility-amendment-to-new-england"
     }
    ],
-   "published_after_review": null
+   "published_after_review": {
+    "title": "Fisheries of the Northeastern United States; Omnibus Management Flexibility Amendment to New England Fishery Management Council Fishery Management Plans",
+    "type": "Rule",
+    "publication_date": "2026-12-11",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25192/fisheries-of-the-northeastern-united-states-omnibus-management-flexibility-amendment-to-new-england"
+   }
   },
   {
    "agency_code": "1901",
@@ -2108,21 +2429,7 @@
    "parent_agency": "Executive Office of the President",
    "parent_acronym": "EOP",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0348-AB93",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0348-AB93",
-   "fr_documents": [
-    {
-     "title": "American Security Drone Act of 2023; Unmanned Aircraft System (UAS) List of Associated Elements",
-     "type": "Rule",
-     "publication_date": "2026-12-08",
-     "html_url": "https://www.federalregister.gov/documents/2026/12/08/2026-24845/american-security-drone-act-of-2023-unmanned-aircraft-system-uas-list-of-associated-elements"
-    }
-   ],
-   "published_after_review": {
-    "title": "American Security Drone Act of 2023; Unmanned Aircraft System (UAS) List of Associated Elements",
-    "type": "Rule",
-    "publication_date": "2026-12-08",
-    "html_url": "https://www.federalregister.gov/documents/2026/12/08/2026-24845/american-security-drone-act-of-2023-unmanned-aircraft-system-uas-list-of-associated-elements"
-   }
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0348-AB93"
   },
   {
    "agency_code": "1557",
@@ -2151,16 +2458,7 @@
    "parent_agency": "Department of the Treasury",
    "parent_acronym": "TREAS",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1557-AF49",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1557-AF49",
-   "fr_documents": [
-    {
-     "title": "Regulatory Capital Rules: Regulatory Capital and Standardized Approach for Risk-Weighted Assets",
-     "type": "Proposed Rule",
-     "publication_date": "2026-03-27",
-     "html_url": "https://www.federalregister.gov/documents/2026/03/27/2026-05960/regulatory-capital-rules-regulatory-capital-and-standardized-approach-for-risk-weighted-assets"
-    }
-   ],
-   "published_after_review": null
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1557-AF49"
   },
   {
    "agency_code": "1557",
@@ -2189,16 +2487,7 @@
    "parent_agency": "Department of the Treasury",
    "parent_acronym": "TREAS",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1557-AF52",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1557-AF52",
-   "fr_documents": [
-    {
-     "title": "Regulatory Capital Rule: Category I and II Banking Organizations, Banking Organizations With Significant Trading Activity, and Optional Adoption for Other Banking Organizations",
-     "type": "Proposed Rule",
-     "publication_date": "2026-03-27",
-     "html_url": "https://www.federalregister.gov/documents/2026/03/27/2026-05959/regulatory-capital-rule-category-i-and-ii-banking-organizations-banking-organizations-with"
-    }
-   ],
-   "published_after_review": null
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1557-AF52"
   },
   {
    "agency_code": "2130",
@@ -2227,16 +2516,7 @@
    "parent_agency": "Department of Transportation",
    "parent_acronym": "DOT",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=2130-AC82",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=2130-AC82",
-   "fr_documents": [
-    {
-     "title": "Amendments to Brake System Safety Standards Governing Operations Using an Electronic Air Brake Slip System",
-     "type": "Proposed Rule",
-     "publication_date": "2021-01-15",
-     "html_url": "https://www.federalregister.gov/documents/2021/01/15/2020-28870/amendments-to-brake-system-safety-standards-governing-operations-using-an-electronic-air-brake-slip"
-    }
-   ],
-   "published_after_review": null
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=2130-AC82"
   },
   {
    "agency_code": "3046",
@@ -2263,27 +2543,7 @@
    "agency": "Equal Employment Opportunity Commission",
    "agency_acronym": "EEOC",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3046-AB46",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3046-AB46",
-   "fr_documents": [
-    {
-     "title": "Federal Sector Equal Employment Opportunity",
-     "type": "Rule",
-     "publication_date": "2026-12-09",
-     "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24991/federal-sector-equal-employment-opportunity"
-    },
-    {
-     "title": "Federal Sector Equal Employment Opportunity",
-     "type": "Proposed Rule",
-     "publication_date": "2026-08-28",
-     "html_url": "https://www.federalregister.gov/documents/2026/08/28/2026-17641/federal-sector-equal-employment-opportunity"
-    }
-   ],
-   "published_after_review": {
-    "title": "Federal Sector Equal Employment Opportunity",
-    "type": "Rule",
-    "publication_date": "2026-12-09",
-    "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24991/federal-sector-equal-employment-opportunity"
-   }
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3046-AB46"
   },
   {
    "agency_code": "1004",
@@ -4481,6 +4741,104 @@
  ],
  "under_review": [
   {
+   "agency_code": "0938",
+   "rin": "0938-AW27",
+   "title": "Request for Information: Implications of Technology Enablement in Medicare Advantage, the Individual Market, and Medicaid Managed Care (CMS-0065)",
+   "stage": "Notice",
+   "economically_significant": "No",
+   "date_received": "2026-12-10",
+   "legal_deadline": "None",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "tcja": "No",
+   "agency": "Centers for Medicare & Medicaid Services",
+   "agency_acronym": "CMS",
+   "parent_agency": "Department of Health and Human Services",
+   "parent_acronym": "HHS",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0938-AW27",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0938-AW27",
+   "fr_documents": []
+  },
+  {
+   "agency_code": "0970",
+   "rin": "0970-AD31",
+   "title": "Improving TANF Program Integrity",
+   "stage": "Proposed Rule",
+   "economically_significant": "No",
+   "date_received": "2026-12-10",
+   "legal_deadline": "None",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "tcja": "No",
+   "agency": "Administration for Children and Families",
+   "agency_acronym": "ACF",
+   "parent_agency": "Department of Health and Human Services",
+   "parent_acronym": "HHS",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0970-AD31",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0970-AD31",
+   "fr_documents": []
+  },
+  {
+   "agency_code": "0970",
+   "rin": "0970-AD32",
+   "title": "Reforming Federal Reporting and Assessments in Child Welfare",
+   "stage": "Final Rule",
+   "economically_significant": "No",
+   "date_received": "2026-12-10",
+   "legal_deadline": "None",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "tcja": "No",
+   "agency": "Administration for Children and Families",
+   "agency_acronym": "ACF",
+   "parent_agency": "Department of Health and Human Services",
+   "parent_acronym": "HHS",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0970-AD32",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0970-AD32",
+   "fr_documents": [
+    {
+     "title": "Reforming Federal Reporting and Assessments in Child Welfare",
+     "type": "Proposed Rule",
+     "publication_date": "2026-10-05",
+     "html_url": "https://www.federalregister.gov/documents/2026/10/05/2026-20329/reforming-federal-reporting-and-assessments-in-child-welfare"
+    }
+   ]
+  },
+  {
+   "agency_code": "2120",
+   "rin": "2120-AM14",
+   "title": "Flight Restrictions in the Vicinity of Ronald Reagan Washington National Airport (DCA)",
+   "stage": "Final Rule",
+   "economically_significant": "No",
+   "date_received": "2026-12-10",
+   "legal_deadline": "None",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "tcja": "No",
+   "agency": "Federal Aviation Administration",
+   "agency_acronym": "FAA",
+   "parent_agency": "Department of Transportation",
+   "parent_acronym": "DOT",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=2120-AM14",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=2120-AM14",
+   "fr_documents": [
+    {
+     "title": "Flight Restrictions in the Vicinity of Ronald Reagan Washington National Airport (DCA)",
+     "type": "Rule",
+     "publication_date": "2026-01-23",
+     "html_url": "https://www.federalregister.gov/documents/2026/01/23/2026-01226/flight-restrictions-in-the-vicinity-of-ronald-reagan-washington-national-airport-dca"
+    }
+   ]
+  },
+  {
    "agency_code": "0906",
    "rin": "0906-ZA26",
    "title": "340B Drug Pricing Program: Interpretation of Section 340B(a)(4)(K) of the Public Health Service Act Regarding Certain Sexually Transmitted Disease and Tuberculosis Clinics; Request for Comments",
@@ -4541,6 +4899,27 @@
    "parent_acronym": "HHS",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0991-ZA64",
    "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0991-ZA64",
+   "fr_documents": []
+  },
+  {
+   "agency_code": "1090",
+   "rin": "1090-ZA02",
+   "title": "Draft Invasive Species Strategic Plan, 2027-2031; Request for Public Comments",
+   "stage": "Notice",
+   "economically_significant": "No",
+   "date_received": "2026-12-09",
+   "legal_deadline": "None",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "tcja": "No",
+   "agency": "Assistant Secretary for Policy, Management and Budget",
+   "agency_acronym": "ASPMB",
+   "parent_agency": "Department of the Interior",
+   "parent_acronym": "DOI",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1090-ZA02",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1090-ZA02",
    "fr_documents": []
   },
   {
@@ -5194,21 +5573,7 @@
    "parent_agency": "Department of Commerce",
    "parent_acronym": "DOC",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0607-AA75",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0607-AA75",
-   "fr_documents": [
-    {
-     "title": "Decennial Census of the Population of Americans; Proposed Residence Criteria and Proposed Regulations for Demographic Questions; Extension of Comment Period",
-     "type": "Proposed Rule",
-     "publication_date": "2026-10-05",
-     "html_url": "https://www.federalregister.gov/documents/2026/10/05/2026-20328/decennial-census-of-the-population-of-americans-proposed-residence-criteria-and-proposed-regulations"
-    },
-    {
-     "title": "Decennial Census of the Population of Americans; Proposed Residence Criteria and Proposed Regulations for Demographic Questions",
-     "type": "Proposed Rule",
-     "publication_date": "2026-09-10",
-     "html_url": "https://www.federalregister.gov/documents/2026/09/10/2026-18481/decennial-census-of-the-population-of-americans-proposed-residence-criteria-and-proposed-regulations"
-    }
-   ]
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0607-AA75"
   },
   {
    "agency_code": "0607",
@@ -5228,8 +5593,7 @@
    "parent_agency": "Department of Commerce",
    "parent_acronym": "DOC",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0607-AA76",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0607-AA76",
-   "fr_documents": []
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0607-AA76"
   },
   {
    "agency_code": "1545",
@@ -5249,15 +5613,7 @@
    "parent_agency": "Department of the Treasury",
    "parent_acronym": "TREAS",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1545-BR85",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1545-BR85",
-   "fr_documents": [
-    {
-     "title": "Application of Section 250(b)(3)(A)(i)(VII) to Sales or Other Dispositions of Property",
-     "type": "Proposed Rule",
-     "publication_date": "2026-08-20",
-     "html_url": "https://www.federalregister.gov/documents/2026/08/20/2026-17019/application-of-section-250b3aivii-to-sales-or-other-dispositions-of-property"
-    }
-   ]
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1545-BR85"
   },
   {
    "agency_code": "1545",
@@ -5277,15 +5633,7 @@
    "parent_agency": "Department of the Treasury",
    "parent_acronym": "TREAS",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1545-BS00",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1545-BS00",
-   "fr_documents": [
-    {
-     "title": "Trump Accounts Contribution Pilot Program",
-     "type": "Proposed Rule",
-     "publication_date": "2026-03-09",
-     "html_url": "https://www.federalregister.gov/documents/2026/03/09/2026-04534/trump-accounts-contribution-pilot-program"
-    }
-   ]
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1545-BS00"
   },
   {
    "agency_code": "3150",
@@ -5305,8 +5653,7 @@
    "parent_agency": "National Gallery of Art",
    "parent_acronym": "NGA",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3150-ZA36",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3150-ZA36",
-   "fr_documents": []
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3150-ZA36"
   },
   {
    "agency_code": "0648",
@@ -5821,26 +6168,6 @@
    "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3150-AL53"
   },
   {
-   "agency_code": "3235",
-   "rin": "3235-AN66",
-   "title": "Amendments to Investment Adviser Recordkeeping Rule",
-   "stage": "Proposed Rule",
-   "economically_significant": "No",
-   "date_received": "2026-11-25",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "tcja": "No",
-   "agency": "Securities and Exchange Commission",
-   "agency_acronym": "SEC",
-   "parent_agency": "Other Independent Agencies",
-   "parent_acronym": "OTHINDAG",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3235-AN66",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3235-AN66"
-  },
-  {
    "agency_code": "0581",
    "rin": "0581-ZA35",
    "title": "National Bioengineered Food Disclosure Standard; Annual Review of the List of Bioengineered Foods",
@@ -6290,26 +6617,6 @@
   },
   {
    "agency_code": "3235",
-   "rin": "3235-AN72",
-   "title": "Amendments to Rule 13f-2, Related Form SHO, and Regulation SHO",
-   "stage": "Proposed Rule",
-   "economically_significant": "No",
-   "date_received": "2026-11-19",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "Yes",
-   "international_impacts": "No",
-   "tcja": "No",
-   "agency": "Securities and Exchange Commission",
-   "agency_acronym": "SEC",
-   "parent_agency": "Other Independent Agencies",
-   "parent_acronym": "OTHINDAG",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3235-AN72",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3235-AN72"
-  },
-  {
-   "agency_code": "3235",
    "rin": "3235-AN73",
    "title": "Amendments to Rule 10c-1a",
    "stage": "Proposed Rule",
@@ -6563,26 +6870,6 @@
    "parent_acronym": "ED",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1810-AB71",
    "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1810-AB71"
-  },
-  {
-   "agency_code": "0970",
-   "rin": "0970-AD30",
-   "title": "Modernize the Head Start Program by Reducing Requirements and Enhancing Alignment with State and Local Systems",
-   "stage": "Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-11-13",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "tcja": "No",
-   "agency": "Administration for Children and Families",
-   "agency_acronym": "ACF",
-   "parent_agency": "Department of Health and Human Services",
-   "parent_acronym": "HHS",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0970-AD30",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0970-AD30"
   },
   {
    "agency_code": "1004",
@@ -6881,26 +7168,6 @@
    "agency_acronym": "NASA",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=2700-AE79",
    "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=2700-AE79"
-  },
-  {
-   "agency_code": "3170",
-   "rin": "3170-AB04",
-   "title": "Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties (Regulation X)",
-   "stage": "Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-11-06",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "Yes",
-   "international_impacts": "No",
-   "tcja": "No",
-   "agency": "Consumer Financial Protection Bureau",
-   "agency_acronym": "CFPB",
-   "parent_agency": "National Gallery of Art",
-   "parent_acronym": "NGA",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3170-AB04",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3170-AB04"
   },
   {
    "agency_code": "0584",
@@ -7665,46 +7932,6 @@
    "parent_acronym": "USDA",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0581-AE47",
    "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0581-AE47"
-  },
-  {
-   "agency_code": "0584",
-   "rin": "0584-AE71",
-   "title": "Strengthening Integrity and Reducing Retailer Fraud in the Supplemental Nutrition Assistance Program (SNAP)",
-   "stage": "Proposed Rule",
-   "economically_significant": "No",
-   "date_received": "2026-09-14",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "tcja": "No",
-   "agency": "Food and Nutrition Service",
-   "agency_acronym": "FNS",
-   "parent_agency": "Department of Agriculture",
-   "parent_acronym": "USDA",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0584-AE71",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0584-AE71"
-  },
-  {
-   "agency_code": "0694",
-   "rin": "0694-AK56",
-   "title": "Revised Controls to Certain Lithium Isotope Separation Related Items",
-   "stage": "Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-09-14",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "tcja": "No",
-   "agency": "Bureau of Industry and Security",
-   "agency_acronym": "BIS",
-   "parent_agency": "Department of Commerce",
-   "parent_acronym": "DOC",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0694-AK56",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0694-AK56"
   },
   {
    "agency_code": "1210",
