@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Demo Engineering Blog</title><link>https://blog.example.com/</link><description>Demo feed for FreshRSS Sync screenshots</description>
+<item><title>Why small tools last longer</title><link>https://blog.example.com/small-tools</link><guid>demo-1</guid><pubDate>Mon, 07 Dec 2026 09:00:00 GMT</pubDate><author>demo@example.com (Ada Demo)</author>
+<description><![CDATA[<p>Small tools survive because they do one job and get out of the way.</p><h2>Three habits</h2><ul><li>Plain files you can read without the tool</li><li>A short settings page</li><li>No account needed</li></ul><blockquote>The best tool is the one you forget you are using.</blockquote><p>This is a demo article written for the FreshRSS Sync screenshots.</p>]]></description></item>
+<item><title>Notes on reading slowly</title><link>https://blog.example.com/reading-slowly</link><guid>demo-2</guid><pubDate>Thu, 10 Dec 2026 09:00:00 GMT</pubDate><author>demo@example.com (Ada Demo)</author><description><![CDATA[<p>A demo article you labelled for later.</p>]]></description></item>
+<item><title>A field guide to RSS</title><link>https://blog.example.com/rss-guide</link><guid>demo-3</guid><pubDate>Sat, 12 Dec 2026 09:00:00 GMT</pubDate><author>demo@example.com (Ada Demo)</author><description><![CDATA[<p>Another demo article, starred.</p>]]></description></item>
+</channel></rss>
