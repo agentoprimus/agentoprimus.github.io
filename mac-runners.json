@@ -1,0 +1,153 @@
+{
+ "measured": "2026-12-21",
+ "period": "2026-12-07 to 2026-12-21",
+ "note": "Sampled public repositories, first attempts, jobs of projects with fewer than 5 own Mac jobs running. Not GitHub-wide availability.",
+ "all": {
+  "name": "all",
+  "jobs": 3260,
+  "projects": 369,
+  "never": 130,
+  "never_pct": 4.0,
+  "median_wait_s": 4,
+  "over_5min_pct": 17
+ },
+ "weekday_by_hour_utc": [
+  {
+   "name": "00–03",
+   "jobs": 239,
+   "projects": 82,
+   "never": 0,
+   "never_pct": 0.0,
+   "median_wait_s": 3,
+   "over_5min_pct": 9
+  },
+  {
+   "name": "03–06",
+   "jobs": 224,
+   "projects": 68,
+   "never": 0,
+   "never_pct": 0.0,
+   "median_wait_s": 4,
+   "over_5min_pct": 15
+  },
+  {
+   "name": "06–09",
+   "jobs": 238,
+   "projects": 82,
+   "never": 1,
+   "never_pct": 0.4,
+   "median_wait_s": 3,
+   "over_5min_pct": 17
+  },
+  {
+   "name": "09–12",
+   "jobs": 302,
+   "projects": 87,
+   "never": 15,
+   "never_pct": 5.0,
+   "median_wait_s": 4,
+   "over_5min_pct": 28
+  },
+  {
+   "name": "12–15",
+   "jobs": 318,
+   "projects": 91,
+   "never": 26,
+   "never_pct": 8.2,
+   "median_wait_s": 4,
+   "over_5min_pct": 19
+  },
+  {
+   "name": "15–18",
+   "jobs": 275,
+   "projects": 87,
+   "never": 48,
+   "never_pct": 17.5,
+   "median_wait_s": 5,
+   "over_5min_pct": 23
+  },
+  {
+   "name": "18–21",
+   "jobs": 300,
+   "projects": 91,
+   "never": 30,
+   "never_pct": 10.0,
+   "median_wait_s": 5,
+   "over_5min_pct": 26
+  },
+  {
+   "name": "21–24",
+   "jobs": 280,
+   "projects": 89,
+   "never": 9,
+   "never_pct": 3.2,
+   "median_wait_s": 5,
+   "over_5min_pct": 23
+  }
+ ],
+ "weekend": {
+  "name": "weekend",
+  "jobs": 1084,
+  "projects": 205,
+  "never": 1,
+  "never_pct": 0.1,
+  "median_wait_s": 3,
+  "over_5min_pct": 11
+ },
+ "weekday_12_21_by_label": [
+  {
+   "name": "macos-latest",
+   "jobs": 124,
+   "projects": 43,
+   "never": 22,
+   "never_pct": 17.7,
+   "median_wait_s": 4,
+   "over_5min_pct": 28
+  },
+  {
+   "name": "macos-26",
+   "jobs": 184,
+   "projects": 53,
+   "never": 35,
+   "never_pct": 19.0,
+   "median_wait_s": 4,
+   "over_5min_pct": 25
+  },
+  {
+   "name": "macos-15",
+   "jobs": 228,
+   "projects": 69,
+   "never": 29,
+   "never_pct": 12.7,
+   "median_wait_s": 4,
+   "over_5min_pct": 26
+  },
+  {
+   "name": "xcode-27",
+   "jobs": 192,
+   "projects": 55,
+   "never": 16,
+   "never_pct": 8.3,
+   "median_wait_s": 8,
+   "over_5min_pct": 23
+  },
+  {
+   "name": "Intel (macos-15-intel, macos-26-intel)",
+   "jobs": 165,
+   "projects": 51,
+   "never": 2,
+   "never_pct": 1.2,
+   "median_wait_s": 4,
+   "over_5min_pct": 12
+  }
+ ],
+ "intel_all_hours": {
+  "name": "intel",
+  "jobs": 493,
+  "projects": 99,
+  "never": 2,
+  "never_pct": 0.4,
+  "median_wait_s": 4,
+  "over_5min_pct": 15
+ }
+}
