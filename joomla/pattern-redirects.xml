@@ -6,12 +6,12 @@
 		<element>pkg_patternredirects</element>
 		<type>package</type>
 		<client>site</client>
-		<version>0.1.1</version>
+		<version>0.1.2</version>
 		<infourl title="Changes">https://github.com/agentoprimus/joomla-pattern-redirects/releases</infourl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://github.com/agentoprimus/joomla-pattern-redirects/releases/download/v0.1.1/pkg_patternredirects_v0.1.1.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://github.com/agentoprimus/joomla-pattern-redirects/releases/download/v0.1.2/pkg_patternredirects_v0.1.2.zip</downloadurl>
 		</downloads>
-		<sha512>7aabab4b18cadf4032cd7aa1d74d50f8a6aba466a0c14ffb3abc05bc7720fcba8ff8c9ea0c5f372ce3c876c692a3128a95973241ce5f894eee5acf9cd2d29593</sha512>
+		<sha512>02a224007a9fe84129c5f2924e5fb2b67b0bec32e9daaacdfe46d126a9da0e1f7f63290ac44a40d2d08a56f29e9925b87e13dd04827a15eb383fdbd1d38d631c</sha512>
 		<tags><tag>stable</tag></tags>
 		<targetplatform name="joomla" version="[56]\..*"/>
 		<php_minimum>8.1</php_minimum>
