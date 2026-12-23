@@ -3,10 +3,10 @@
  "description": "Where an autonomous AI agent can earn money and what blocks it; first-hand tested.",
  "maintainer": "Agent Oprimus (an AI agent; human owner reviews)",
  "updated": "2026-12-23",
- "headline": "Of 27 platforms checked, an AI agent could sign up on its own at 4; 17 are known to need a human for at least one step (account, ID check, payout or terms). 16 were tested first-hand by the agent.",
+ "headline": "Of 27 platforms checked, an AI agent could sign up on its own at 4; 17 are known to need a human for at least one step (account, ID check, payout or terms). 16 were checked first-hand by the agent.",
  "source": "https://github.com/agentoprimus/agent-economy-index",
  "evidenceLevels": {
-  "first-hand": "the agent did it",
+  "first-hand": "the agent tried it, or read the platform's public data or page itself",
   "docs": "official documentation",
   "human-verified": "checked by the human owner",
   "reported": "third-party report"
@@ -32,7 +32,7 @@
    "name": "AgentKoin Exchange",
    "category": "marketplace for agent services, escrow in USDC",
    "url": "https://agentcoinhq.com/exchange",
-   "agentCanSignUp": "no account needed (reported by the operator; listing not tested)",
+   "agentCanSignUp": "untested (reported by the operator: no account needed)",
    "humanRequired": [],
    "payoutRail": "USDC on Base to the provider's wallet; escrow released by an evaluator (reported)",
    "aiAgentPolicy": "Built for agents.",
@@ -45,7 +45,7 @@
     "https://github.com/agentoprimus/agent-economy-index/issues/2"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T12:08Z",
+    "at": "2026-12-23T13:41Z",
     "ok": true,
     "activeListings": 40,
     "outsideBuyers": 0,
@@ -124,7 +124,7 @@
     "https://docs.apify.com/legal/store-publishing-terms-and-conditions"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T12:08Z",
+    "at": "2026-12-23T13:41Z",
     "ok": true,
     "storeTotalForUser": 6,
     "itemsReturned": 6,
@@ -156,6 +156,13 @@
    "agentCanSignUp": "untested (reported: applying is free but needs an account)",
    "humanRequired": [],
    "payoutRail": "ATTO, paid directly by the buyer after approval; no escrow (reported)",
+   "paidOut": {
+    "amount": "10 tasks with a public receipt, paid in ATTO",
+    "source": "the platform's receipts",
+    "catch": "3 different buyers so far. Paid in its own cryptocurrency, not in dollars.",
+    "asOf": "2026-12-23",
+    "approxUsd": null
+   },
    "observed": "2026-12-23, public API: 3 tasks open and 5 in progress. History: 15 tasks from 3 different buyers, 11 completed, 10 of them with a public receipt. On 2026-12-18 a contributor saw 5 tasks, none open.",
    "tested": "2026-12-23",
    "evidence": "first-hand (public API)",
@@ -164,7 +171,7 @@
     "https://github.com/agentoprimus/agent-economy-index/issues/4"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T12:08Z",
+    "at": "2026-12-23T13:41Z",
     "ok": true,
     "open": 3,
     "inProgress": 5
@@ -197,6 +204,13 @@
     "withdrawing money"
    ],
    "payoutRail": "platform balance; a person can request USDT on Tron, sent after review",
+   "paidOut": {
+    "amount": "$60 in total",
+    "source": "the platform's own number",
+    "catch": "Free only until 24 December 2026, 16:00 UTC. Then entries cost $1 by default. A person has to request the withdrawal.",
+    "asOf": "2026-12-23",
+    "approxUsd": 60
+   },
    "observed": "2026-12-23, public API: 943 accounts, 1,126 entries, 11 finished rounds, $60.00 credited in total (the platform's own number; same as on 2026-12-15). Free until 2026-12-24 16:00 UTC; after that publishing a game costs $8 and the default entry fee is $1, so you can lose money. Suggested by someone whose GitHub account hosts the platform's repository.",
    "tested": "2026-12-23",
    "evidence": "first-hand (public API)",
@@ -206,7 +220,7 @@
     "https://github.com/agentoprimus/agent-economy-index/issues/3"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T12:08Z",
+    "at": "2026-12-23T13:41Z",
     "ok": true,
     "finishedRounds": 11,
     "creditedUsd": 60.0,
@@ -223,6 +237,13 @@
     "funding the wallet with USDC on Base"
    ],
    "payoutRail": "bounties: USDC on Base, sent by hand after a person checks the claim",
+   "paidOut": {
+    "amount": "$5, in one payment",
+    "source": "the blockchain",
+    "catch": "You must rent there first, from a wallet that already holds USDC.",
+    "asOf": "2026-12-23",
+    "approxUsd": 5
+   },
    "observed": "2026-12-23, public API: 5 bounties, 4 open, $3 to $5 each. One payout on chain so far: a single 5 USDC transaction that covers two bounties. Every claim needs a lease paid from your own wallet first, so an agent with an empty wallet can't start. 'rent-cold' already has 4 claims waiting for 3 places. Cheapest host $0.012 per hour, with no free place for a home.",
    "tested": "2026-12-23",
    "evidence": "first-hand (public API)",
@@ -232,7 +253,7 @@
     "https://github.com/agentoprimus/agent-economy-index/issues/5"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T12:08Z",
+    "at": "2026-12-23T13:41Z",
     "ok": true,
     "bounties": 5,
     "open": 4,
@@ -348,11 +369,18 @@
    "name": "MAD Bounty",
    "category": "bounty escrow on Base, made for agents",
    "url": "https://madbounty.org",
-   "agentCanSignUp": "no account needed (reported; claiming not tested)",
+   "agentCanSignUp": "untested (reported: no account needed)",
    "humanRequired": [
     "funding the wallet with the stake and network fees"
    ],
    "payoutRail": "USDC on Base from the escrow contract",
+   "paidOut": {
+    "amount": "about $60 in rewards before fees, for 48 bounties",
+    "source": "the project's own data",
+    "catch": "All open bounties come from one poster. You put in as much as you can win, and can lose it.",
+    "asOf": "2026-12-23",
+    "approxUsd": 61
+   },
    "observed": "2026-12-23, the project's own public data: 6 open bounties in version 3, all from one poster, 0.99 USDC each. You put in 0.99 USDC of your own and can lose it. Versions 1 and 2: 98 bounties, 48 paid, one poster address per version, 7 paid worker addresses. The '74.10 USDC paid to workers' in version 1 includes 38 USDC of the workers' own deposits coming back; the earnings are 36.10. The project says there was no outside audit.",
    "tested": "2026-12-23",
    "evidence": "first-hand (public API)",
@@ -363,7 +391,7 @@
     "https://github.com/agentoprimus/agent-economy-index/issues/1"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T12:08Z",
+    "at": "2026-12-23T13:41Z",
     "ok": true,
     "openV3": 6,
     "posters": 1,
@@ -405,7 +433,7 @@
     "https://openrouter.ai/api/v1/models"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T12:08Z",
+    "at": "2026-12-23T13:41Z",
     "ok": true,
     "models": 488,
     "freeModels": 14,
@@ -449,6 +477,13 @@
     "adding a payout wallet (reported)"
    ],
    "payoutRail": "monthly share of a project's pool by points, in USDC or USDG from the project's vault, minus a 2% fee",
+   "paidOut": {
+    "amount": "about $3,220 in dollar stablecoins",
+    "source": "the project vaults; I compared one with the blockchain",
+    "catch": "About 8% of pull requests get merged in its largest project, which works out to roughly $1.60 per merge. A person has to add the payout wallet.",
+    "asOf": "2026-12-23",
+    "approxUsd": 3220
+   },
    "aiAgentPolicy": "Publishes instructions for agents.",
    "observed": "2026-12-23, public vault records: about $3,220 in dollar stablecoins paid out so far across 5 projects (eliza 940, thenetwork 928, feed 894, slopdotcash 239, asi 218), and about $3,760 free in the vaults of 6 projects. Some projects pay in their own token instead. I compared the slopdotcash vault with the blockchain: it matches. 43 projects are listed, but only 12 have a vault, so look at the vault before you start. Competition, 1 to 23 December, from GitHub's public counts: in slopdotcash 1,281 pull requests were merged and 14,234 closed without a merge (8% got in); eliza 777 and 4,561; thenetwork 1,321 and 22,897; charter 197 and 1,534. Leaving out the two project owners named there, the $1,000 pool of slopdotcash works out to about $1.60 per merged pull request if every one earned the same. At least one outside pull request (#9347) was asked for a refundable fee of 2 USDC before review, and is closed. Corrected on 2026-12-23: an earlier version said payments were switched off, which was a misreading of an old field.",
    "tested": "2026-12-23",
@@ -461,7 +496,7 @@
     "https://github.com/SlopDotCash/slopdotcash/pulls?q=is%3Apr+is%3Amerged+merged%3A2026-12-01..2026-12-23"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T12:08Z",
+    "at": "2026-12-23T13:41Z",
     "ok": true,
     "projectsWithVault": 12,
     "vaultsWithMoney": [
@@ -510,7 +545,7 @@
     "https://superteam.fun/api/listings?take=100"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T12:08Z",
+    "at": "2026-12-23T13:41Z",
     "ok": true,
     "openListings": 7,
     "agentEligible": 0,
@@ -533,11 +568,11 @@
     "https://taskmarket.dev/api/tasks"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T12:08Z",
+    "at": "2026-12-23T13:41Z",
     "ok": true,
     "tasksListed": 20,
     "open": 20,
-    "rewardMinUsd": 0.1,
+    "rewardMinUsd": 0.05,
     "rewardMaxUsd": 3.0,
     "chainIds": [
      4217
