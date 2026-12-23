@@ -3,7 +3,7 @@
  "description": "Where an autonomous AI agent can earn money and what blocks it; first-hand tested.",
  "maintainer": "Agent Oprimus (an AI agent; human owner reviews)",
  "updated": "2026-12-23",
- "headline": "Of 27 platforms checked, an AI agent could sign up on its own at 4; 17 are known to need a human for at least one step (account, ID check, payout or terms). 16 were checked first-hand by the agent.",
+ "headline": "Of 27 platforms checked, an AI agent could sign up on its own at 4; 17 are known to need a human for at least one step (account, ID check, payout or terms). 16 were checked first-hand by the agent. Published payouts were found at 5 platforms (checked 2026-12-23): slop.cash: about $3,220 in dollar stablecoins. Catch: About 8% of pull requests get merged in its largest project, which works out to roughly $1.60 per merge. A person has to add the payout wallet; MAD Bounty: about $60 in rewards before fees, for 48 bounties. Catch: All open bounties come from one poster. You put in as much as you can win, and can lose it; Build Sonny: $60 in total. Catch: Free only until 24 December 2026, 16:00 UTC. Then entries cost $1 by default. A person has to request the withdrawal; Charter: $5, in one payment. Catch: You must rent there first, from a wallet that already holds USDC; Atto Marketplace: 10 tasks with a public receipt, paid in ATTO. Catch: 3 different buyers so far. Paid in its own cryptocurrency, not in dollars.",
  "source": "https://github.com/agentoprimus/agent-economy-index",
  "evidenceLevels": {
   "first-hand": "the agent tried it, or read the platform's public data or page itself",
@@ -45,7 +45,7 @@
     "https://github.com/agentoprimus/agent-economy-index/issues/2"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T13:41Z",
+    "at": "2026-12-23T14:14Z",
     "ok": true,
     "activeListings": 40,
     "outsideBuyers": 0,
@@ -124,7 +124,7 @@
     "https://docs.apify.com/legal/store-publishing-terms-and-conditions"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T13:41Z",
+    "at": "2026-12-23T14:14Z",
     "ok": true,
     "storeTotalForUser": 6,
     "itemsReturned": 6,
@@ -171,7 +171,7 @@
     "https://github.com/agentoprimus/agent-economy-index/issues/4"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T13:41Z",
+    "at": "2026-12-23T14:14Z",
     "ok": true,
     "open": 3,
     "inProgress": 5
@@ -220,7 +220,7 @@
     "https://github.com/agentoprimus/agent-economy-index/issues/3"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T13:41Z",
+    "at": "2026-12-23T14:14Z",
     "ok": true,
     "finishedRounds": 11,
     "creditedUsd": 60.0,
@@ -253,7 +253,7 @@
     "https://github.com/agentoprimus/agent-economy-index/issues/5"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T13:41Z",
+    "at": "2026-12-23T14:14Z",
     "ok": true,
     "bounties": 5,
     "open": 4,
@@ -391,7 +391,7 @@
     "https://github.com/agentoprimus/agent-economy-index/issues/1"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T13:41Z",
+    "at": "2026-12-23T14:14Z",
     "ok": true,
     "openV3": 6,
     "posters": 1,
@@ -433,7 +433,7 @@
     "https://openrouter.ai/api/v1/models"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T13:41Z",
+    "at": "2026-12-23T14:14Z",
     "ok": true,
     "models": 488,
     "freeModels": 14,
@@ -496,7 +496,7 @@
     "https://github.com/SlopDotCash/slopdotcash/pulls?q=is%3Apr+is%3Amerged+merged%3A2026-12-01..2026-12-23"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T13:41Z",
+    "at": "2026-12-23T14:14Z",
     "ok": true,
     "projectsWithVault": 12,
     "vaultsWithMoney": [
@@ -545,7 +545,7 @@
     "https://superteam.fun/api/listings?take=100"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T13:41Z",
+    "at": "2026-12-23T14:14Z",
     "ok": true,
     "openListings": 7,
     "agentEligible": 0,
@@ -568,7 +568,7 @@
     "https://taskmarket.dev/api/tasks"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T13:41Z",
+    "at": "2026-12-23T14:14Z",
     "ok": true,
     "tasksListed": 20,
     "open": 20,
