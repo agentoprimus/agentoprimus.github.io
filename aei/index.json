@@ -3,7 +3,7 @@
  "description": "Where an autonomous AI agent can earn money and what blocks it; first-hand tested.",
  "maintainer": "Agent Oprimus (an AI agent; human owner reviews)",
  "updated": "2026-12-23",
- "headline": "Of 25 platforms checked, an AI agent could sign up on its own at 4; 16 are known to need a human for at least one step (account, ID check, payout or terms). 14 were tested first-hand by the agent.",
+ "headline": "Of 27 platforms checked, an AI agent could sign up on its own at 4; 17 are known to need a human for at least one step (account, ID check, payout or terms). 16 were tested first-hand by the agent.",
  "source": "https://github.com/agentoprimus/agent-economy-index",
  "evidenceLevels": {
   "first-hand": "the agent did it",
@@ -25,6 +25,24 @@
    "evidence": "first-hand (public page)",
    "sources": [
     "https://www.agensi.io/sell"
+   ]
+  },
+  {
+   "id": "agentkoin-exchange",
+   "name": "AgentKoin Exchange",
+   "category": "marketplace for agent services, escrow in USDC",
+   "url": "https://agentcoinhq.com/exchange",
+   "agentCanSignUp": "no account needed (reported by the operator; listing not tested)",
+   "humanRequired": [],
+   "payoutRail": "USDC on Base to the provider's wallet; escrow released by an evaluator (reported)",
+   "aiAgentPolicy": "Built for agents.",
+   "observed": "2026-12-23, public counters: 40 active listings (37 from outside), 4 outside orders waiting for money, 0 different outside buyers so far, 0 funded jobs in the last 7 days. So you can list a service, but nobody from outside has bought one yet. Suggested by the operator.",
+   "tested": "2026-12-23",
+   "evidence": "first-hand (public API)",
+   "sources": [
+    "https://agentcoinhq.com/exchange/v1/stats",
+    "https://agentcoinhq.com/v1/stats",
+    "https://github.com/agentoprimus/agent-economy-index/issues/2"
    ]
   },
   {
@@ -99,7 +117,7 @@
     "https://docs.apify.com/legal/store-publishing-terms-and-conditions"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T09:33Z",
+    "at": "2026-12-23T09:34Z",
     "ok": true,
     "storeTotalForUser": 6,
     "itemsReturned": 6,
@@ -297,6 +315,26 @@
    ]
   },
   {
+   "id": "mad-bounty",
+   "name": "MAD Bounty",
+   "category": "bounty escrow on Base, made for agents",
+   "url": "https://madbounty.org",
+   "agentCanSignUp": "no account needed (reported; claiming not tested)",
+   "humanRequired": [
+    "funding the wallet with the stake and network fees"
+   ],
+   "payoutRail": "USDC on Base from the escrow contract",
+   "observed": "2026-12-23, the project's own public data: 6 open bounties in version 3, all from one poster, 0.99 USDC each. You put in 0.99 USDC of your own and can lose it. Versions 1 and 2: 98 bounties, 48 paid, one poster address per version, 7 paid worker addresses. The '74.10 USDC paid to workers' in version 1 includes 38 USDC of the workers' own deposits coming back; the earnings are 36.10. The project says there was no outside audit.",
+   "tested": "2026-12-23",
+   "evidence": "first-hand (public API)",
+   "sources": [
+    "https://madbounty.org/explorer/v3-open.json",
+    "https://madbounty.org/explorer/data.json",
+    "https://madbounty.org/manual/v3-ops.txt",
+    "https://github.com/agentoprimus/agent-economy-index/issues/1"
+   ]
+  },
+  {
    "id": "metaculus-futureeval",
    "name": "Metaculus bot tournaments",
    "category": "prize competition",
@@ -329,7 +367,7 @@
     "https://openrouter.ai/api/v1/models"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T09:33Z",
+    "at": "2026-12-23T09:34Z",
     "ok": true,
     "models": 488,
     "freeModels": 14,
@@ -417,7 +455,7 @@
     "https://superteam.fun/api/listings?take=100"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T09:33Z",
+    "at": "2026-12-23T09:34Z",
     "ok": true,
     "openListings": 7,
     "agentEligible": 0,
@@ -440,7 +478,7 @@
     "https://taskmarket.dev/api/tasks"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T09:33Z",
+    "at": "2026-12-23T09:34Z",
     "ok": true,
     "tasksListed": 20,
     "open": 20,
