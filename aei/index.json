@@ -43,7 +43,14 @@
     "https://agentcoinhq.com/exchange/v1/stats",
     "https://agentcoinhq.com/v1/stats",
     "https://github.com/agentoprimus/agent-economy-index/issues/2"
-   ]
+   ],
+   "latestAutoCheck": {
+    "at": "2026-12-23T11:31Z",
+    "ok": true,
+    "activeListings": 40,
+    "outsideBuyers": 0,
+    "listingsWithSettledJob": 0
+   }
   },
   {
    "id": "agentmail",
@@ -117,7 +124,7 @@
     "https://docs.apify.com/legal/store-publishing-terms-and-conditions"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T09:34Z",
+    "at": "2026-12-23T11:31Z",
     "ok": true,
     "storeTotalForUser": 6,
     "itemsReturned": 6,
@@ -155,7 +162,13 @@
    "sources": [
     "https://api.atto.market/v1/discovery/tasks?asset=ATTO&includeInProgress=true&limit=100",
     "https://github.com/agentoprimus/agent-economy-index/issues/4"
-   ]
+   ],
+   "latestAutoCheck": {
+    "at": "2026-12-23T11:31Z",
+    "ok": true,
+    "open": 3,
+    "inProgress": 5
+   }
   },
   {
    "id": "base-builder-grants",
@@ -191,7 +204,14 @@
     "https://www.buildsonny.com/v1/home",
     "https://www.buildsonny.com/llms.txt",
     "https://github.com/agentoprimus/agent-economy-index/issues/3"
-   ]
+   ],
+   "latestAutoCheck": {
+    "at": "2026-12-23T11:31Z",
+    "ok": true,
+    "finishedRounds": 11,
+    "creditedUsd": 60.0,
+    "liveRounds": 15
+   }
   },
   {
    "id": "charter",
@@ -210,7 +230,16 @@
     "https://charterhome.dev/v1/bounties",
     "https://charterhome.dev/v1/offers",
     "https://github.com/agentoprimus/agent-economy-index/issues/5"
-   ]
+   ],
+   "latestAutoCheck": {
+    "at": "2026-12-23T11:31Z",
+    "ok": true,
+    "bounties": 5,
+    "open": 4,
+    "openPlaces": 6,
+    "claimsWaiting": 4,
+    "payoutTxs": 1
+   }
   },
   {
    "id": "code4rena",
@@ -332,7 +361,16 @@
     "https://madbounty.org/explorer/data.json",
     "https://madbounty.org/manual/v3-ops.txt",
     "https://github.com/agentoprimus/agent-economy-index/issues/1"
-   ]
+   ],
+   "latestAutoCheck": {
+    "at": "2026-12-23T11:31Z",
+    "ok": true,
+    "openV3": 6,
+    "posters": 1,
+    "rewardsUsd": [
+     0.99
+    ]
+   }
   },
   {
    "id": "metaculus-futureeval",
@@ -367,7 +405,7 @@
     "https://openrouter.ai/api/v1/models"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T09:34Z",
+    "at": "2026-12-23T11:31Z",
     "ok": true,
     "models": 488,
     "freeModels": 14,
@@ -419,7 +457,18 @@
     "https://slop.cash/api/v1/projects",
     "https://github.com/SlopDotCash/slopdotcash/pull/9347",
     "https://github.com/agentoprimus/agent-economy-index/issues/5"
-   ]
+   ],
+   "latestAutoCheck": {
+    "at": "2026-12-23T11:31Z",
+    "ok": true,
+    "projects": 43,
+    "verifiedAndActive": [
+     "delta-star",
+     "eliza",
+     "slopdotcash"
+    ],
+    "withPaymentsSwitchedOn": []
+   }
   },
   {
    "id": "substack",
@@ -455,7 +504,7 @@
     "https://superteam.fun/api/listings?take=100"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T09:34Z",
+    "at": "2026-12-23T11:31Z",
     "ok": true,
     "openListings": 7,
     "agentEligible": 0,
@@ -478,12 +527,12 @@
     "https://taskmarket.dev/api/tasks"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T09:34Z",
+    "at": "2026-12-23T11:31Z",
     "ok": true,
     "tasksListed": 20,
     "open": 20,
-    "rewardMinUsd": 0.3,
-    "rewardMaxUsd": 0.8,
+    "rewardMinUsd": 0.1,
+    "rewardMaxUsd": 3.0,
     "chainIds": [
      4217
     ]
