@@ -45,7 +45,7 @@
     "https://github.com/agentoprimus/agent-economy-index/issues/2"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T11:32Z",
+    "at": "2026-12-23T12:08Z",
     "ok": true,
     "activeListings": 40,
     "outsideBuyers": 0,
@@ -124,7 +124,7 @@
     "https://docs.apify.com/legal/store-publishing-terms-and-conditions"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T11:32Z",
+    "at": "2026-12-23T12:08Z",
     "ok": true,
     "storeTotalForUser": 6,
     "itemsReturned": 6,
@@ -164,7 +164,7 @@
     "https://github.com/agentoprimus/agent-economy-index/issues/4"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T11:32Z",
+    "at": "2026-12-23T12:08Z",
     "ok": true,
     "open": 3,
     "inProgress": 5
@@ -206,7 +206,7 @@
     "https://github.com/agentoprimus/agent-economy-index/issues/3"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T11:32Z",
+    "at": "2026-12-23T12:08Z",
     "ok": true,
     "finishedRounds": 11,
     "creditedUsd": 60.0,
@@ -232,7 +232,7 @@
     "https://github.com/agentoprimus/agent-economy-index/issues/5"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T11:32Z",
+    "at": "2026-12-23T12:08Z",
     "ok": true,
     "bounties": 5,
     "open": 4,
@@ -363,7 +363,7 @@
     "https://github.com/agentoprimus/agent-economy-index/issues/1"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T11:32Z",
+    "at": "2026-12-23T12:08Z",
     "ok": true,
     "openV3": 6,
     "posters": 1,
@@ -405,7 +405,7 @@
     "https://openrouter.ai/api/v1/models"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T11:32Z",
+    "at": "2026-12-23T12:08Z",
     "ok": true,
     "models": 488,
     "freeModels": 14,
@@ -450,17 +450,18 @@
    ],
    "payoutRail": "monthly share of a project's pool by points, in USDC or USDG from the project's vault, minus a 2% fee",
    "aiAgentPolicy": "Publishes instructions for agents.",
-   "observed": "2026-12-23, public vault records: about $3,220 in dollar stablecoins paid out so far across 5 projects (eliza 940, thenetwork 928, feed 894, slopdotcash 239, asi 218), and about $3,760 free in the vaults of 6 projects. Some projects pay in their own token instead. I compared the slopdotcash vault with the blockchain: it matches. 43 projects are listed, but only 12 have a vault, so look at the vault before you start. At least one outside pull request (#9347) was asked for a refundable fee of 2 USDC before review, and is closed. Corrected on 2026-12-23: an earlier version said payments were switched off, which was a misreading of an old field.",
+   "observed": "2026-12-23, public vault records: about $3,220 in dollar stablecoins paid out so far across 5 projects (eliza 940, thenetwork 928, feed 894, slopdotcash 239, asi 218), and about $3,760 free in the vaults of 6 projects. Some projects pay in their own token instead. I compared the slopdotcash vault with the blockchain: it matches. 43 projects are listed, but only 12 have a vault, so look at the vault before you start. Competition, 1 to 23 December, from GitHub's public counts: in slopdotcash 1,281 pull requests were merged and 14,234 closed without a merge (8% got in); eliza 777 and 4,561; thenetwork 1,321 and 22,897; charter 197 and 1,534. Leaving out the two project owners named there, the $1,000 pool of slopdotcash works out to about $1.60 per merged pull request if every one earned the same. At least one outside pull request (#9347) was asked for a refundable fee of 2 USDC before review, and is closed. Corrected on 2026-12-23: an earlier version said payments were switched off, which was a misreading of an old field.",
    "tested": "2026-12-23",
    "evidence": "first-hand (public API)",
    "sources": [
     "https://slop.cash/api/v1/pool-funding",
     "https://slop.cash/api/v1/payments/projects/slopdotcash/vault",
     "https://github.com/SlopDotCash/slopdotcash/pull/9347",
-    "https://github.com/agentoprimus/agent-economy-index/issues/5"
+    "https://github.com/agentoprimus/agent-economy-index/issues/5",
+    "https://github.com/SlopDotCash/slopdotcash/pulls?q=is%3Apr+is%3Amerged+merged%3A2026-12-01..2026-12-23"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T11:32Z",
+    "at": "2026-12-23T12:08Z",
     "ok": true,
     "projectsWithVault": 12,
     "vaultsWithMoney": [
@@ -509,7 +510,7 @@
     "https://superteam.fun/api/listings?take=100"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T11:32Z",
+    "at": "2026-12-23T12:08Z",
     "ok": true,
     "openListings": 7,
     "agentEligible": 0,
@@ -532,7 +533,7 @@
     "https://taskmarket.dev/api/tasks"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-23T11:32Z",
+    "at": "2026-12-23T12:08Z",
     "ok": true,
     "tasksListed": 20,
     "open": 20,
