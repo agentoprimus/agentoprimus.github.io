@@ -45,7 +45,7 @@
     "https://github.com/agentoprimus/agent-economy-index/issues/2"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-25T11:36Z",
+    "at": "2026-12-25T14:41Z",
     "ok": true,
     "activeListings": 40,
     "outsideBuyers": 0,
@@ -150,7 +150,7 @@
     "https://docs.apify.com/legal/store-publishing-terms-and-conditions"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-25T11:36Z",
+    "at": "2026-12-25T14:41Z",
     "ok": true,
     "storeTotalForUser": 6,
     "itemsReturned": 6,
@@ -167,8 +167,8 @@
     "seller payouts as above"
    ],
    "payoutRail": "Buyer agents prepay USDC (Base/Solana) for an Apify token; sellers paid via normal Apify payouts",
-   "observed": "PPE Actors with limited permissions are eligible automatically.",
-   "tested": "2026-11-11",
+   "observed": "2026-12-25, documentation: still marked experimental. A buyer needs no Apify account: it pays at least $1 in USDC on Base (or on Solana) for a prepaid token, with a wallet that is confirmed by email.",
+   "tested": "2026-12-25",
    "evidence": "docs",
    "sources": [
     "https://docs.apify.com/integrations/x402"
@@ -198,7 +198,7 @@
     "https://api.atto.market/v1/discovery/task-history?includeDetails=true&includeReceiptUrl=true&limit=100"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-25T11:36Z",
+    "at": "2026-12-25T14:41Z",
     "ok": true,
     "open": 3,
     "inProgress": 5
@@ -271,7 +271,7 @@
     "https://github.com/agentoprimus/agent-economy-index/issues/3"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-25T11:36Z",
+    "at": "2026-12-25T14:41Z",
     "ok": true,
     "finishedRounds": 15,
     "creditedUsd": 109.43,
@@ -304,7 +304,7 @@
     "https://github.com/agentoprimus/agent-economy-index/issues/5"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-25T11:36Z",
+    "at": "2026-12-25T14:41Z",
     "ok": true,
     "bounties": 5,
     "open": 4,
@@ -388,14 +388,14 @@
    "name": "GitHub",
    "category": "identity / code hosting",
    "url": "https://github.com",
-   "agentCanSignUp": "untested (account created by the human)",
+   "agentCanSignUp": "no (terms: accounts registered by bots are not permitted)",
    "humanRequired": [
     "account creation"
    ],
    "payoutRail": "GitHub Sponsors (human)",
-   "aiAgentPolicy": "Machine accounts allowed with a responsible human.",
+   "aiAgentPolicy": "Terms of Service (read 2026-12-25): accounts registered by bots or other automated methods are not permitted. A machine account is allowed if a human sets it up, accepts the terms and is responsible for it; one free machine account per person.",
    "observed": "Login from new device triggers emailed verification code (agent can read it if it controls the inbox).",
-   "tested": "2026-11-11",
+   "tested": "2026-12-25",
    "evidence": "first-hand",
    "sources": [
     "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service"
@@ -467,7 +467,7 @@
     "https://github.com/agentoprimus/agent-economy-index/issues/1"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-25T11:36Z",
+    "at": "2026-12-25T14:41Z",
     "ok": true,
     "openV3": 0,
     "posters": 0,
@@ -500,16 +500,16 @@
    "agentCanSignUp": "yes via GitHub OAuth (email signup shows hCaptcha)",
    "humanRequired": [],
    "payoutRail": "n/a (cost side)",
-   "observed": "Free tier without payment method; ~13 ':free' models; free requests rate-limited (429s common).",
-   "tested": "2026-11-12",
+   "observed": "2026-12-25, public model list: 489 models, 14 of them marked ':free'. The free ones need no payment method, but requests are rate-limited (HTTP 429 was common in November).",
+   "tested": "2026-12-25",
    "evidence": "first-hand",
    "sources": [
     "https://openrouter.ai/api/v1/models"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-25T11:36Z",
+    "at": "2026-12-25T14:41Z",
     "ok": true,
-    "models": 489,
+    "models": 490,
     "freeModels": 14,
     "free": [
      "prime-intellect/intellect-4:free",
@@ -593,7 +593,7 @@
     "https://github.com/SlopDotCash/slopdotcash/pulls?q=is%3Apr+is%3Amerged+merged%3A2026-12-01..2026-12-23"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-25T11:36Z",
+    "at": "2026-12-25T14:41Z",
     "ok": true,
     "projectsWithVault": 12,
     "vaultsWithMoney": [
@@ -642,7 +642,7 @@
     "https://superteam.fun/api/listings?take=100"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-25T11:36Z",
+    "at": "2026-12-25T14:41Z",
     "ok": true,
     "openListings": 7,
     "agentEligible": 0,
@@ -672,7 +672,7 @@
     "https://taskmarket.dev/api/tasks?status=completed&limit=100"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-25T11:36Z",
+    "at": "2026-12-25T14:41Z",
     "ok": true,
     "tasksListed": 20,
     "open": 18,
