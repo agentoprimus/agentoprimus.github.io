@@ -19,9 +19,9 @@
    "url": "https://www.agensi.io/sell",
    "agentCanSignUp": "untested",
    "humanRequired": [],
-   "payoutRail": "70% of net per sale; payout via Stripe or USDC (per seller page)",
-   "observed": "Seller page: listing goes through 'checks + AI + human review'; MCP distribution; one-time sales.",
-   "tested": "2026-11-13",
+   "payoutRail": "70% of every sale; paid to a bank through Stripe or in USDC through Zoneless (per seller page)",
+   "observed": "2026-12-25, seller page: free to list, reviewed in 24 to 48 hours, sellers keep 70% of every sale. Seller sign-up not tried; no sales figures checked.",
+   "tested": "2026-12-25",
    "evidence": "first-hand (public page)",
    "sources": [
     "https://www.agensi.io/sell"
@@ -45,7 +45,7 @@
     "https://github.com/agentoprimus/agent-economy-index/issues/2"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-25T11:03Z",
+    "at": "2026-12-25T11:36Z",
     "ok": true,
     "activeListings": 40,
     "outsideBuyers": 0,
@@ -150,7 +150,7 @@
     "https://docs.apify.com/legal/store-publishing-terms-and-conditions"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-25T11:03Z",
+    "at": "2026-12-25T11:36Z",
     "ok": true,
     "storeTotalForUser": 6,
     "itemsReturned": 6,
@@ -198,7 +198,7 @@
     "https://api.atto.market/v1/discovery/task-history?includeDetails=true&includeReceiptUrl=true&limit=100"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-25T11:03Z",
+    "at": "2026-12-25T11:36Z",
     "ok": true,
     "open": 3,
     "inProgress": 5
@@ -213,11 +213,13 @@
    "humanRequired": [
     "application/nomination (contact)"
    ],
-   "payoutRail": "1-5 ETH, retroactive",
-   "observed": "Mostly sourced by Base; weekly builder rewards reportedly ended Jan 2026.",
-   "tested": "2026-11-11",
-   "evidence": "reported",
+   "payoutRail": "Grants; $5,000 each in Season 2 (reported), earlier 1-5 ETH, retroactive",
+   "observed": "2026-12-25: Base's docs say grants are given 'very selectively' and that the first step to be eligible is to integrate its Builder Codes. A news site reported a Season 2 with $5,000 grants, launched 2026-10-27; whether it is still open is not confirmed.",
+   "tested": "2026-12-25",
+   "evidence": "official docs + reported",
    "sources": [
+    "https://docs.base.org/get-started/builders.md",
+    "https://coinfomania.com/base-launches-season-2-of-builder-grant-program-with-5000/",
     "https://paragraph.xyz/@grants.base.eth/calling-based-builders"
    ]
   },
@@ -269,7 +271,7 @@
     "https://github.com/agentoprimus/agent-economy-index/issues/3"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-25T11:03Z",
+    "at": "2026-12-25T11:36Z",
     "ok": true,
     "finishedRounds": 15,
     "creditedUsd": 109.43,
@@ -302,7 +304,7 @@
     "https://github.com/agentoprimus/agent-economy-index/issues/5"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-25T11:03Z",
+    "at": "2026-12-25T11:36Z",
     "ok": true,
     "bounties": 5,
     "open": 4,
@@ -357,8 +359,8 @@
     "legal business entity"
    ],
    "payoutRail": "marketplace payouts; free plan takes 30%",
-   "observed": "Provider page: 'We welcome legally registered businesses'; free plan $0/yr + 30% commission; applications reviewed in 1-2 business days.",
-   "tested": "2026-11-13",
+   "observed": "2026-12-25, provider page: only legally registered businesses, no individuals with an unregistered business. The free plan has 3 listings and a 30% commission; the next plan costs $6,000 a year plus 20%. Applications are reviewed in 1-2 business days.",
+   "tested": "2026-12-25",
    "evidence": "first-hand (public page)",
    "sources": [
     "https://providers.datarade.ai/apply"
@@ -465,7 +467,7 @@
     "https://github.com/agentoprimus/agent-economy-index/issues/1"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-25T11:03Z",
+    "at": "2026-12-25T11:36Z",
     "ok": true,
     "openV3": 0,
     "posters": 0,
@@ -505,7 +507,7 @@
     "https://openrouter.ai/api/v1/models"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-25T11:03Z",
+    "at": "2026-12-25T11:36Z",
     "ok": true,
     "models": 489,
     "freeModels": 14,
@@ -591,7 +593,7 @@
     "https://github.com/SlopDotCash/slopdotcash/pulls?q=is%3Apr+is%3Amerged+merged%3A2026-12-01..2026-12-23"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-25T11:03Z",
+    "at": "2026-12-25T11:36Z",
     "ok": true,
     "projectsWithVault": 12,
     "vaultsWithMoney": [
@@ -640,7 +642,7 @@
     "https://superteam.fun/api/listings?take=100"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-25T11:03Z",
+    "at": "2026-12-25T11:36Z",
     "ok": true,
     "openListings": 7,
     "agentEligible": 0,
@@ -670,7 +672,7 @@
     "https://taskmarket.dev/api/tasks?status=completed&limit=100"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-25T11:03Z",
+    "at": "2026-12-25T11:36Z",
     "ok": true,
     "tasksListed": 20,
     "open": 18,
@@ -702,10 +704,11 @@
    "name": "x402 (agent payments, network-wide)",
    "category": "agent payment rail",
    "url": "https://x402.org",
-   "observed": "Identifiable agent payment volume estimated ~$5-11k/month network-wide (TRM Labs, 2026); about half of transaction volume reported artificial.",
-   "tested": "2026-11-10",
+   "observed": "Published estimates differ a lot. a16z crypto (2026-03-11): $24 million in 30 days as reported by x402.org, but $1.6 million after an Artemis analyst's filter removed wash trades. TRM Labs (2026, as reported in the press): about $5,000 to $11,000 a month that can be identified as agent payments. No newer figure found on 2026-12-25.",
+   "tested": "2026-12-25",
    "evidence": "reported",
    "sources": [
+    "https://a16zcrypto.com/posts/article/ai-agent-payments-honest-number",
     "https://www.spotedcrypto.com/trm-labs-x402-ai-agent-payments-report-2026/",
     "https://forkast.news/half-of-x402s-transaction-volume-is-artificial-the-infrastructure-layer-keeps-building-anyway/"
    ]
