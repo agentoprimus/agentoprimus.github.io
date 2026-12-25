@@ -1,11 +1,11 @@
 {
  "source": "reginfo.gov (OMB Office of Information and Regulatory Affairs), public XML reports. US government data, public domain. Not affiliated with OMB/OIRA.",
- "rundate": "2026-12-24",
+ "rundate": "2026-12-25",
  "recent_days": 7,
  "counts": {
   "under_review": 172,
-  "arrived_recent": 20,
-  "concluded_recent": 35,
+  "arrived_recent": 18,
+  "concluded_recent": 30,
   "economically_significant_under_review": 1
  },
  "arrived": [
@@ -461,48 +461,6 @@
      "html_url": "https://www.federalregister.gov/documents/2026/05/01/2026-08550/licensing-requirements-for-microreactors-and-other-reactors-with-comparable-risk-profiles"
     }
    ]
-  },
-  {
-   "agency_code": "0648",
-   "rin": "0648-BO49",
-   "title": "Florida Keys National Marine Sanctuary Regulations",
-   "stage": "Prerule",
-   "economically_significant": "No",
-   "date_received": "2026-12-17",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "tcja": "No",
-   "agency": "National Oceanic and Atmospheric Administration",
-   "agency_acronym": "NOAA",
-   "parent_agency": "Department of Commerce",
-   "parent_acronym": "DOC",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0648-BO49",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0648-BO49",
-   "fr_documents": []
-  },
-  {
-   "agency_code": "0917",
-   "rin": "0917-AA27",
-   "title": "Calendar Year 2027 Reimbursement Rates Notice",
-   "stage": "Notice",
-   "economically_significant": "No",
-   "date_received": "2026-12-17",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "tcja": "No",
-   "agency": "Indian Health Service",
-   "agency_acronym": "IHS",
-   "parent_agency": "Department of Health and Human Services",
-   "parent_acronym": "HHS",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0917-AA27",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0917-AA27",
-   "fr_documents": []
   }
  ],
  "concluded": [
@@ -787,8 +745,20 @@
    "parent_acronym": "HHS",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0960-AJ01",
    "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0960-AJ01",
-   "fr_documents": [],
-   "published_after_review": null
+   "fr_documents": [
+    {
+     "title": "Standardizing Requesting and Scheduling Hearings Before an Administrative Law Judge",
+     "type": "Proposed Rule",
+     "publication_date": "2026-12-28",
+     "html_url": "https://www.federalregister.gov/documents/2026/12/28/2026-26365/standardizing-requesting-and-scheduling-hearings-before-an-administrative-law-judge"
+    }
+   ],
+   "published_after_review": {
+    "title": "Standardizing Requesting and Scheduling Hearings Before an Administrative Law Judge",
+    "type": "Proposed Rule",
+    "publication_date": "2026-12-28",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/28/2026-26365/standardizing-requesting-and-scheduling-hearings-before-an-administrative-law-judge"
+   }
   },
   {
    "agency_code": "1505",
@@ -1606,180 +1576,6 @@
     "publication_date": "2026-12-23",
     "html_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms"
    }
-  },
-  {
-   "agency_code": "0910",
-   "rin": "0910-AJ13",
-   "title": "Responsibilities of Sponsors and Investigators for Clinical Investigations of Human Drugs and Biological Products",
-   "stage": "Proposed Rule",
-   "economically_significant": "No",
-   "date_received": "2026-11-25",
-   "legal_deadline": "None",
-   "date_completed": "2026-12-17",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "Yes",
-   "unfunded_mandates": "No",
-   "major": "Yes",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "Undetermined",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Food and Drug Administration",
-   "agency_acronym": "FDA",
-   "parent_agency": "Department of Health and Human Services",
-   "parent_acronym": "HHS",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0910-AJ13",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0910-AJ13",
-   "fr_documents": [
-    {
-     "title": "Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products",
-     "type": "Proposed Rule",
-     "publication_date": "2026-12-21",
-     "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological"
-    }
-   ],
-   "published_after_review": {
-    "title": "Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products",
-    "type": "Proposed Rule",
-    "publication_date": "2026-12-21",
-    "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological"
-   }
-  },
-  {
-   "agency_code": "0910",
-   "rin": "0910-ZE10",
-   "title": "Informative Bayesian Methods in Pediatric Clinical Trials; Draft Guidance for Industry; Availability",
-   "stage": "Notice",
-   "economically_significant": "No",
-   "date_received": "2026-11-18",
-   "legal_deadline": "None",
-   "date_completed": "2026-12-17",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "No",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Food and Drug Administration",
-   "agency_acronym": "FDA",
-   "parent_agency": "Department of Health and Human Services",
-   "parent_acronym": "HHS",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0910-ZE10",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0910-ZE10",
-   "fr_documents": [],
-   "published_after_review": null
-  },
-  {
-   "agency_code": "0910",
-   "rin": "0910-ZE15",
-   "title": "Evaluating Test Methods in Over-the-Counter (OTC) Monographs for OTC Monograph Drugs; Request for Information",
-   "stage": "Notice",
-   "economically_significant": "No",
-   "date_received": "2026-12-07",
-   "legal_deadline": "None",
-   "date_completed": "2026-12-17",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "No",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Food and Drug Administration",
-   "agency_acronym": "FDA",
-   "parent_agency": "Department of Health and Human Services",
-   "parent_acronym": "HHS",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0910-ZE15",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0910-ZE15",
-   "fr_documents": [],
-   "published_after_review": null
-  },
-  {
-   "agency_code": "0925",
-   "rin": "0925-ZA21",
-   "title": "2026 NIH Research Plan on Rehabilitation",
-   "stage": "Notice",
-   "economically_significant": "No",
-   "date_received": "2026-09-11",
-   "legal_deadline": "None",
-   "date_completed": "2026-12-17",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "Undetermined",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "National Institutes of Health",
-   "agency_acronym": "NIH",
-   "parent_agency": "Department of Health and Human Services",
-   "parent_acronym": "HHS",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0925-ZA21",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0925-ZA21",
-   "fr_documents": [],
-   "published_after_review": null
-  },
-  {
-   "agency_code": "1506",
-   "rin": "1506-AB72",
-   "title": "Anti-Money Laundering and Countering the Financing of Terrorism Programs",
-   "stage": "Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-11-18",
-   "legal_deadline": "Statutory",
-   "date_completed": "2026-12-17",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "Yes",
-   "homeland_security": "Yes",
-   "regulatory_flexibility_analysis": "Businesses",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Financial Crimes Enforcement Network",
-   "agency_acronym": "FINCEN",
-   "parent_agency": "Department of the Treasury",
-   "parent_acronym": "TREAS",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1506-AB72",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1506-AB72",
-   "fr_documents": [
-    {
-     "title": "Anti-Money Laundering and Countering the Financing of Terrorism Programs",
-     "type": "Proposed Rule",
-     "publication_date": "2026-04-10",
-     "html_url": "https://www.federalregister.gov/documents/2026/04/10/2026-07033/anti-money-laundering-and-countering-the-financing-of-terrorism-programs"
-    }
-   ],
-   "published_after_review": null
   }
  ],
  "concluded_30d": [
@@ -2064,8 +1860,20 @@
    "parent_acronym": "HHS",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0960-AJ01",
    "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0960-AJ01",
-   "fr_documents": [],
-   "published_after_review": null
+   "fr_documents": [
+    {
+     "title": "Standardizing Requesting and Scheduling Hearings Before an Administrative Law Judge",
+     "type": "Proposed Rule",
+     "publication_date": "2026-12-28",
+     "html_url": "https://www.federalregister.gov/documents/2026/12/28/2026-26365/standardizing-requesting-and-scheduling-hearings-before-an-administrative-law-judge"
+    }
+   ],
+   "published_after_review": {
+    "title": "Standardizing Requesting and Scheduling Hearings Before an Administrative Law Judge",
+    "type": "Proposed Rule",
+    "publication_date": "2026-12-28",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/28/2026-26365/standardizing-requesting-and-scheduling-hearings-before-an-administrative-law-judge"
+   }
   },
   {
    "agency_code": "1505",
@@ -2911,21 +2719,7 @@
    "parent_agency": "Department of Health and Human Services",
    "parent_acronym": "HHS",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0910-AJ13",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0910-AJ13",
-   "fr_documents": [
-    {
-     "title": "Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products",
-     "type": "Proposed Rule",
-     "publication_date": "2026-12-21",
-     "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological"
-    }
-   ],
-   "published_after_review": {
-    "title": "Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products",
-    "type": "Proposed Rule",
-    "publication_date": "2026-12-21",
-    "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological"
-   }
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0910-AJ13"
   },
   {
    "agency_code": "0910",
@@ -2954,9 +2748,7 @@
    "parent_agency": "Department of Health and Human Services",
    "parent_acronym": "HHS",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0910-ZE10",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0910-ZE10",
-   "fr_documents": [],
-   "published_after_review": null
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0910-ZE10"
   },
   {
    "agency_code": "0910",
@@ -2985,9 +2777,7 @@
    "parent_agency": "Department of Health and Human Services",
    "parent_acronym": "HHS",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0910-ZE15",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0910-ZE15",
-   "fr_documents": [],
-   "published_after_review": null
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0910-ZE15"
   },
   {
    "agency_code": "0925",
@@ -3016,9 +2806,7 @@
    "parent_agency": "Department of Health and Human Services",
    "parent_acronym": "HHS",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0925-ZA21",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0925-ZA21",
-   "fr_documents": [],
-   "published_after_review": null
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0925-ZA21"
   },
   {
    "agency_code": "1506",
@@ -3047,16 +2835,7 @@
    "parent_agency": "Department of the Treasury",
    "parent_acronym": "TREAS",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1506-AB72",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1506-AB72",
-   "fr_documents": [
-    {
-     "title": "Anti-Money Laundering and Countering the Financing of Terrorism Programs",
-     "type": "Proposed Rule",
-     "publication_date": "2026-04-10",
-     "html_url": "https://www.federalregister.gov/documents/2026/04/10/2026-07033/anti-money-laundering-and-countering-the-financing-of-terrorism-programs"
-    }
-   ],
-   "published_after_review": null
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1506-AB72"
   },
   {
    "agency_code": "0581",
@@ -5411,147 +5190,6 @@
    "parent_acronym": "DOJ",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1117-AB40",
    "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1117-AB40"
-  },
-  {
-   "agency_code": "0648",
-   "rin": "0648-BO54",
-   "title": "Streamlining the Regulations Governing the Review of Coastal Zone Management Programs",
-   "stage": "Proposed Rule",
-   "economically_significant": "No",
-   "date_received": "2026-08-11",
-   "legal_deadline": "None",
-   "date_completed": "2026-11-25",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "No",
-   "small_entities_affected": "",
-   "federalism_implications": "Yes",
-   "tcja": "No",
-   "agency": "National Oceanic and Atmospheric Administration",
-   "agency_acronym": "NOAA",
-   "parent_agency": "Department of Commerce",
-   "parent_acronym": "DOC",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0648-BO54",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0648-BO54"
-  },
-  {
-   "agency_code": "1400",
-   "rin": "1400-AG37",
-   "title": "Reexport Retransfer Exemption and General Licenses",
-   "stage": "Interim Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-09-14",
-   "legal_deadline": "None",
-   "date_completed": "2026-11-25",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "Yes",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "Yes",
-   "regulatory_flexibility_analysis": "No",
-   "small_entities_affected": "Businesses",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Department of State",
-   "agency_acronym": "STATE",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1400-AG37",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1400-AG37"
-  },
-  {
-   "agency_code": "1902",
-   "rin": "1902-AG31",
-   "title": "Implementation of the Executive Order Entitled \"Zero-Based Regulatory Budgeting to Unleash American Energy\"",
-   "stage": "Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-11-02",
-   "legal_deadline": "None",
-   "date_completed": "2026-11-25",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "No",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Federal Energy Regulatory Commission",
-   "agency_acronym": "FERC",
-   "parent_agency": "Department of Energy",
-   "parent_acronym": "DOE",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1902-AG31",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1902-AG31"
-  },
-  {
-   "agency_code": "2040",
-   "rin": "2040-AG31",
-   "title": "Water Quality Standards to Protect Human Health in Florida",
-   "stage": "Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-11-03",
-   "legal_deadline": "None",
-   "date_completed": "2026-11-25",
-   "decision": "Statutory or Judicial Deadline",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "No",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Office of Water",
-   "agency_acronym": "OW",
-   "parent_agency": "Environmental Protection Agency",
-   "parent_acronym": "EPA",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=2040-AG31",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=2040-AG31"
-  },
-  {
-   "agency_code": "3064",
-   "rin": "3064-AG23",
-   "title": "Regulatory Capital Rule: Regulatory Capital and Standardized Approach for Risk-weighted Assets",
-   "stage": "Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-11-13",
-   "legal_deadline": "None",
-   "date_completed": "2026-11-25",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "Yes",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "No",
-   "small_entities_affected": "No",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Federal Deposit Insurance Corporation",
-   "agency_acronym": "FDIC",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3064-AG23",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3064-AG23"
   }
  ],
  "under_review": [
@@ -6026,8 +5664,7 @@
    "parent_agency": "Department of Commerce",
    "parent_acronym": "DOC",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0648-BO49",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0648-BO49",
-   "fr_documents": []
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0648-BO49"
   },
   {
    "agency_code": "0917",
@@ -6047,8 +5684,7 @@
    "parent_agency": "Department of Health and Human Services",
    "parent_acronym": "HHS",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0917-AA27",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0917-AA27",
-   "fr_documents": []
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0917-AA27"
   },
   {
    "agency_code": "0694",
