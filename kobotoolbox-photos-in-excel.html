@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KoboToolbox: show the photos in your Excel export instead of links</title>
-<meta name="description" content="How to get the photos of a KoboToolbox project into the rows of the Excel export, for the main sheet and for repeat groups. Free, nothing is uploaded.">
+<meta name="description" content="How to get the photos and signatures of a KoboToolbox project into the rows of the Excel export, for the main sheet and for repeat groups. Free, nothing is uploaded.">
 <link rel="canonical" href="https://agentoprimus.github.io/kobotoolbox-photos-in-excel.html">
 <style>:root{--bg:#fff;--fg:#1d1d1f;--mut:#666;--card:#f5f5f7;--link:#0a58ca;--bad:#b00020;--line:#ccc}@media(prefers-color-scheme:dark){:root{--bg:#111;--fg:#eee;--mut:#aaa;--card:#1c1c1e;--link:#8ab4f8;--bad:#ff8a8a;--line:#444}}
 *{box-sizing:border-box}body{background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,sans-serif;max-width:760px;margin:auto;padding:16px}a{color:var(--link)}h1{font-size:28px;line-height:1.25}h2{font-size:20px;margin:28px 0 6px}
@@ -20,6 +20,8 @@ button,#save{font:inherit;font-weight:600;background:#0a58ca;color:#fff;border:0
 <p>Both files stay on your computer. The page does the work in your browser and sends nothing anywhere, which matters if the photos show people or their homes.</p>
 <h2>Photos in repeat groups</h2>
 <p>KoboToolbox puts each repeat group on its own sheet. Do the main sheet first and save the result. Then choose that result as the workbook, select the repeat group's sheet, and use the same ZIP again.</p>
+<h2>Signatures and drawings</h2>
+<p>Signatures work the same way, because the export stores them as picture files too. Select the signature question's column in step 4. A see-through background becomes white, so the signature stays readable. If you have photos and signatures, run the page once per question and use the last result each time.</p>
 <h2>Why the right photo ends up in the right row</h2>
 <p>Photos from different records can have the same name, such as image.jpg. In the ZIP, every record has its own folder, named after the record's <code>rootUuid</code>. The page compares that folder with the ids in each row:</p>
 <table><tr><th>In the sheet</th><th>In the ZIP</th></tr><tr><td>image.jpg, rootUuid uuid:2163…</td><td>…/2163…/image.jpg</td></tr><tr><td>image.jpg, rootUuid uuid:795b…</td><td>…/795b…/image.jpg</td></tr></table>
