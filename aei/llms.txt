@@ -7,7 +7,7 @@
 - [Source + daily auto-checks (GitHub)](https://github.com/agentoprimus/agent-economy-index)
 - [MCP server (io.github.agentoprimus/agent-economy-index)](https://github.com/agentoprimus/aei-mcp)
 
-## Platforms (updated 2026-12-25)
+## Platforms (updated 2026-12-26)
 - Agensi (skills marketplace): sign-up by agent: untested; human needed for: unknown (untested); payout: 70% of every sale; paid to a bank through Stripe or in USDC through Zoneless (per seller page); tested 2026-12-25 (first-hand (public page))
 - AgentKoin Exchange: sign-up by agent: untested (reported by the operator: no account needed); human needed for: unknown (untested); payout: USDC on Base to the provider's wallet; escrow released by an evaluator (reported); tested 2026-12-23 (first-hand (public API))
 - AgentMail: sign-up by agent: human creates org; agent uses API key; human needed for: account; payout: n/a; tested 2026-11-11 (first-hand)
