@@ -1,14 +1,139 @@
 {
  "source": "reginfo.gov (OMB Office of Information and Regulatory Affairs), public XML reports. US government data, public domain. Not affiliated with OMB/OIRA.",
- "rundate": "2026-12-28",
+ "rundate": "2026-12-29",
  "recent_days": 7,
  "counts": {
-  "under_review": 172,
-  "arrived_recent": 11,
-  "concluded_recent": 20,
+  "under_review": 176,
+  "arrived_recent": 10,
+  "concluded_recent": 17,
   "economically_significant_under_review": 1
  },
  "arrived": [
+  {
+   "agency_code": "0938",
+   "rin": "0938-AV44",
+   "title": "Interoperability Standards and Prior Authorization for Drugs (CMS-0062)",
+   "stage": "Final Rule",
+   "economically_significant": "No",
+   "date_received": "2026-12-28",
+   "legal_deadline": "None",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "tcja": "No",
+   "agency": "Centers for Medicare & Medicaid Services",
+   "agency_acronym": "CMS",
+   "parent_agency": "Department of Health and Human Services",
+   "parent_acronym": "HHS",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0938-AV44",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0938-AV44",
+   "fr_documents": [
+    {
+     "title": "Medicare Program; Hospital Inpatient Prospective Payment Systems for Acute Care Hospitals (IPPS) and the Long-Term Care Hospital Prospective Payment System and Policy Changes and Fiscal Year (FY) 2027 Rates; Requirements for Quality Programs; Other Policy Changes; and Adoption of Updated Versions of Certain Health Information Technology Standards; Correction",
+     "type": "Rule",
+     "publication_date": "2026-09-29",
+     "html_url": "https://www.federalregister.gov/documents/2026/09/29/2026-19946/medicare-program-hospital-inpatient-prospective-payment-systems-for-acute-care-hospitals-ipps-and"
+    },
+    {
+     "title": "Medicare and Medicaid Programs; Patient Protection and Affordable Care Act; Interoperability Standards and Prior Authorization for Drugs for Medicare Advantage Organizations, Medicaid Managed Care Plans, State Medicaid Agencies, Children's Health Insurance Program (CHIP) Agencies and CHIP Managed Care Entities, and Issuers of Qualified Health Plans on the Federally-Facilitated Exchanges",
+     "type": "Proposed Rule",
+     "publication_date": "2026-04-14",
+     "html_url": "https://www.federalregister.gov/documents/2026/04/14/2026-07205/medicare-and-medicaid-programs-patient-protection-and-affordable-care-act-interoperability-standards"
+    }
+   ]
+  },
+  {
+   "agency_code": "1218",
+   "rin": "1218-AD00",
+   "title": "Lock-Out/Tag-Out Update",
+   "stage": "Proposed Rule",
+   "economically_significant": "No",
+   "date_received": "2026-12-28",
+   "legal_deadline": "None",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "tcja": "No",
+   "agency": "Occupational Safety and Health Administration",
+   "agency_acronym": "OSHA",
+   "parent_agency": "Department of Labor",
+   "parent_acronym": "DOL",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1218-AD00",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1218-AD00",
+   "fr_documents": [
+    {
+     "title": "The Control of Hazardous Energy (Lockout/Tagout)",
+     "type": "Proposed Rule",
+     "publication_date": "2019-05-20",
+     "html_url": "https://www.federalregister.gov/documents/2019/05/20/2019-10247/the-control-of-hazardous-energy-lockouttagout"
+    }
+   ]
+  },
+  {
+   "agency_code": "1218",
+   "rin": "1218-AD04",
+   "title": "Tree Care Standard",
+   "stage": "Proposed Rule",
+   "economically_significant": "No",
+   "date_received": "2026-12-28",
+   "legal_deadline": "None",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "tcja": "No",
+   "agency": "Occupational Safety and Health Administration",
+   "agency_acronym": "OSHA",
+   "parent_agency": "Department of Labor",
+   "parent_acronym": "DOL",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1218-AD04",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1218-AD04",
+   "fr_documents": []
+  },
+  {
+   "agency_code": "1557",
+   "rin": "1557-AF65",
+   "title": "Rating System for Permitted Payment Stablecoin Issuers and Foreign Payment Stablecoin Issuers",
+   "stage": "Proposed Rule",
+   "economically_significant": "No",
+   "date_received": "2026-12-28",
+   "legal_deadline": "None",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "tcja": "No",
+   "agency": "Comptroller of the Currency",
+   "agency_acronym": "OCC",
+   "parent_agency": "Department of the Treasury",
+   "parent_acronym": "TREAS",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1557-AF65",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1557-AF65",
+   "fr_documents": []
+  },
+  {
+   "agency_code": "1904",
+   "rin": "1904-AF71",
+   "title": "Interpretive Rulemaking Regarding Energy Conservation Standards for Residential Furnaces and Commercial Water Heaters (and Similarly-Situated Products/Equipment)",
+   "stage": "Proposed Rule",
+   "economically_significant": "No",
+   "date_received": "2026-12-28",
+   "legal_deadline": "None",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "tcja": "No",
+   "agency": "Energy Efficiency and Renewable Energy",
+   "agency_acronym": "EE",
+   "parent_agency": "Department of Energy",
+   "parent_acronym": "DOE",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1904-AF71",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1904-AF71",
+   "fr_documents": []
+  },
   {
    "agency_code": "0945",
    "rin": "0945-ZA14",
@@ -143,148 +268,47 @@
      "html_url": "https://www.federalregister.gov/documents/2026/06/05/2026-11342/bank-secrecy-act-and-sanctions-compliance-standards-for-fdic-supervised-permitted-payment-stablecoin"
     }
    ]
-  },
-  {
-   "agency_code": "0581",
-   "rin": "0581-AE49",
-   "title": "Inclusive Competition and Market Integrity Under the Packers and Stockyards Act - Rescission (AMS-FTPP-25-0014)",
-   "stage": "Proposed Rule",
-   "economically_significant": "No",
-   "date_received": "2026-12-21",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "tcja": "No",
-   "agency": "Agricultural Marketing Service",
-   "agency_acronym": "AMS",
-   "parent_agency": "Department of Agriculture",
-   "parent_acronym": "USDA",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0581-AE49",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0581-AE49",
-   "fr_documents": []
-  },
-  {
-   "agency_code": "0581",
-   "rin": "0581-AE51",
-   "title": "Poultry Grower Payment Systems and Capital Improvement Systems - Rescission (AMS-FTPP-22-0046)",
-   "stage": "Proposed Rule",
-   "economically_significant": "No",
-   "date_received": "2026-12-21",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "tcja": "No",
-   "agency": "Agricultural Marketing Service",
-   "agency_acronym": "AMS",
-   "parent_agency": "Department of Agriculture",
-   "parent_acronym": "USDA",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0581-AE51",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0581-AE51",
-   "fr_documents": []
-  },
-  {
-   "agency_code": "1545",
-   "rin": "1545-BR52",
-   "title": "Section 45U Zero-Emission Nuclear Power Production Credit",
-   "stage": "Proposed Rule",
-   "economically_significant": "No",
-   "date_received": "2026-12-21",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "tcja": "No",
-   "agency": "Internal Revenue Service",
-   "agency_acronym": "IRS",
-   "parent_agency": "Department of the Treasury",
-   "parent_acronym": "TREAS",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1545-BR52",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1545-BR52",
-   "fr_documents": []
-  },
-  {
-   "agency_code": "3170",
-   "rin": "3170-AB60",
-   "title": "Protecting Consumers From Risky Counterparties On Electronic Funds Transfers Networks",
-   "stage": "Prerule",
-   "economically_significant": "No",
-   "date_received": "2026-12-21",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "Yes",
-   "international_impacts": "No",
-   "tcja": "No",
-   "agency": "Consumer Financial Protection Bureau",
-   "agency_acronym": "CFPB",
-   "parent_agency": "National Gallery of Art",
-   "parent_acronym": "NGA",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3170-AB60",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3170-AB60",
-   "fr_documents": []
-  },
-  {
-   "agency_code": "3245",
-   "rin": "3245-AI67",
-   "title": "Small Business Size Standards: Other Updates",
-   "stage": "Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-12-21",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "tcja": "No",
-   "agency": "Small Business Administration",
-   "agency_acronym": "SBA",
-   "parent_agency": "Other Independent Agencies",
-   "parent_acronym": "OTHINDAG",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3245-AI67",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3245-AI67",
-   "fr_documents": [
-    {
-     "title": "Small Business Size Standards",
-     "type": "Proposed Rule",
-     "publication_date": "2026-09-24",
-     "html_url": "https://www.federalregister.gov/documents/2026/09/24/2026-19546/small-business-size-standards"
-    },
-    {
-     "title": "Small Business Size Standards",
-     "type": "Proposed Rule",
-     "publication_date": "2026-08-20",
-     "html_url": "https://www.federalregister.gov/documents/2026/08/20/2026-17042/small-business-size-standards"
-    }
-   ]
-  },
-  {
-   "agency_code": "3245",
-   "rin": "3245-ZA17",
-   "title": "SBA Size Standards Methodology",
-   "stage": "Notice",
-   "economically_significant": "No",
-   "date_received": "2026-12-21",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "tcja": "No",
-   "agency": "Small Business Administration",
-   "agency_acronym": "SBA",
-   "parent_agency": "Other Independent Agencies",
-   "parent_acronym": "OTHINDAG",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3245-ZA17",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3245-ZA17",
-   "fr_documents": []
   }
  ],
  "concluded": [
+  {
+   "agency_code": "1235",
+   "rin": "1235-AA51",
+   "title": "Application of the Fair Labor Standards Act to Domestic Service",
+   "stage": "Proposed Rule",
+   "economically_significant": "No",
+   "date_received": "2026-11-19",
+   "legal_deadline": "None",
+   "date_completed": "2026-12-28",
+   "decision": "Consistent with Change",
+   "date_published": "",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "unfunded_mandates": "No",
+   "major": "Yes",
+   "homeland_security": "No",
+   "regulatory_flexibility_analysis": "",
+   "small_entities_affected": "",
+   "federalism_implications": "No",
+   "tcja": "No",
+   "agency": "Wage and Hour Division",
+   "agency_acronym": "WHD",
+   "parent_agency": "Department of Labor",
+   "parent_acronym": "DOL",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1235-AA51",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1235-AA51",
+   "fr_documents": [
+    {
+     "title": "Application of the Fair Labor Standards Act to Domestic Service",
+     "type": "Proposed Rule",
+     "publication_date": "2025-07-02",
+     "html_url": "https://www.federalregister.gov/documents/2025/07/02/2025-12316/application-of-the-fair-labor-standards-act-to-domestic-service"
+    }
+   ],
+   "published_after_review": null
+  },
   {
    "agency_code": "0648",
    "rin": "0648-BN70",
@@ -832,139 +856,50 @@
    "agency_acronym": "FCC",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3060-AM54",
    "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AM54",
-   "fr_documents": [],
-   "published_after_review": null
-  },
-  {
-   "agency_code": "0790",
-   "rin": "0790-AM05",
-   "title": "Implementation of HAVANA Act of 2021; Amendment of Eligibility Date",
-   "stage": "Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-12-01",
-   "legal_deadline": "None",
-   "date_completed": "2026-12-21",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "No",
-   "small_entities_affected": "No",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Office of the Secretary",
-   "agency_acronym": "OS",
-   "parent_agency": "Department of War",
-   "parent_acronym": "DOW",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0790-AM05",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0790-AM05",
-   "fr_documents": [],
-   "published_after_review": null
-  },
-  {
-   "agency_code": "1901",
-   "rin": "1901-AB79",
-   "title": "Securing the United States Bulk-Power System; Implementation of Executive Order 14421",
-   "stage": "Proposed Rule",
-   "economically_significant": "No",
-   "date_received": "2026-11-25",
-   "legal_deadline": "None",
-   "date_completed": "2026-12-21",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "Yes",
-   "unfunded_mandates": "No",
-   "major": "Yes",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "Undetermined",
-   "small_entities_affected": "Businesses",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Departmental and Others",
-   "agency_acronym": "ENDEP",
-   "parent_agency": "Department of Energy",
-   "parent_acronym": "DOE",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1901-AB79",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1901-AB79",
-   "fr_documents": [
-    {
-     "title": "Securing the United States Bulk-Power System",
-     "type": "Notice",
-     "publication_date": "2026-09-09",
-     "html_url": "https://www.federalregister.gov/documents/2026/09/09/2026-18370/securing-the-united-states-bulk-power-system"
-    }
-   ],
-   "published_after_review": null
-  },
-  {
-   "agency_code": "3060",
-   "rin": "3060-AM52",
-   "title": "7 GHz Band (7125-7400 MHz), GN Docket No. 26-XXX",
-   "stage": "Proposed Rule",
-   "economically_significant": "No",
-   "date_received": "2026-12-21",
-   "legal_deadline": "None",
-   "date_completed": "2026-12-21",
-   "decision": "Consistent without Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "Businesses",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Federal Communications Commission",
-   "agency_acronym": "FCC",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3060-AM52",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AM52",
-   "fr_documents": [],
-   "published_after_review": null
-  },
-  {
-   "agency_code": "3060",
-   "rin": "3060-AM55",
-   "title": "Satellite Market Access Reciprocity, GN Docket No. 26-48",
-   "stage": "Proposed Rule",
-   "economically_significant": "No",
-   "date_received": "2026-12-21",
-   "legal_deadline": "None",
-   "date_completed": "2026-12-21",
-   "decision": "Consistent without Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "Businesses",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Federal Communications Commission",
-   "agency_acronym": "FCC",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3060-AM55",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AM55",
    "fr_documents": [],
    "published_after_review": null
   }
  ],
  "concluded_30d": [
   {
+   "agency_code": "1235",
+   "rin": "1235-AA51",
+   "title": "Application of the Fair Labor Standards Act to Domestic Service",
+   "stage": "Proposed Rule",
+   "economically_significant": "No",
+   "date_received": "2026-11-19",
+   "legal_deadline": "None",
+   "date_completed": "2026-12-28",
+   "decision": "Consistent with Change",
+   "date_published": "",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "unfunded_mandates": "No",
+   "major": "Yes",
+   "homeland_security": "No",
+   "regulatory_flexibility_analysis": "",
+   "small_entities_affected": "",
+   "federalism_implications": "No",
+   "tcja": "No",
+   "agency": "Wage and Hour Division",
+   "agency_acronym": "WHD",
+   "parent_agency": "Department of Labor",
+   "parent_acronym": "DOL",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1235-AA51",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1235-AA51",
+   "fr_documents": [
+    {
+     "title": "Application of the Fair Labor Standards Act to Domestic Service",
+     "type": "Proposed Rule",
+     "publication_date": "2025-07-02",
+     "html_url": "https://www.federalregister.gov/documents/2025/07/02/2025-12316/application-of-the-fair-labor-standards-act-to-domestic-service"
+    }
+   ],
+   "published_after_review": null
+  },
+  {
    "agency_code": "0648",
    "rin": "0648-BN70",
    "title": "Endangered and Threatened Wildlife and Plants; Regulations for Listing Species and Designating Critical Habitat",
@@ -1541,9 +1476,7 @@
    "parent_agency": "Department of War",
    "parent_acronym": "DOW",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0790-AM05",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0790-AM05",
-   "fr_documents": [],
-   "published_after_review": null
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0790-AM05"
   },
   {
    "agency_code": "1901",
@@ -1572,16 +1505,7 @@
    "parent_agency": "Department of Energy",
    "parent_acronym": "DOE",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1901-AB79",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1901-AB79",
-   "fr_documents": [
-    {
-     "title": "Securing the United States Bulk-Power System",
-     "type": "Notice",
-     "publication_date": "2026-09-09",
-     "html_url": "https://www.federalregister.gov/documents/2026/09/09/2026-18370/securing-the-united-states-bulk-power-system"
-    }
-   ],
-   "published_after_review": null
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1901-AB79"
   },
   {
    "agency_code": "3060",
@@ -1608,9 +1532,7 @@
    "agency": "Federal Communications Commission",
    "agency_acronym": "FCC",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3060-AM52",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AM52",
-   "fr_documents": [],
-   "published_after_review": null
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AM52"
   },
   {
    "agency_code": "3060",
@@ -1637,9 +1559,7 @@
    "agency": "Federal Communications Commission",
    "agency_acronym": "FCC",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3060-AM55",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AM55",
-   "fr_documents": [],
-   "published_after_review": null
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AM55"
   },
   {
    "agency_code": "0910",
@@ -4373,6 +4293,131 @@
  ],
  "under_review": [
   {
+   "agency_code": "0938",
+   "rin": "0938-AV44",
+   "title": "Interoperability Standards and Prior Authorization for Drugs (CMS-0062)",
+   "stage": "Final Rule",
+   "economically_significant": "No",
+   "date_received": "2026-12-28",
+   "legal_deadline": "None",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "tcja": "No",
+   "agency": "Centers for Medicare & Medicaid Services",
+   "agency_acronym": "CMS",
+   "parent_agency": "Department of Health and Human Services",
+   "parent_acronym": "HHS",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0938-AV44",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0938-AV44",
+   "fr_documents": [
+    {
+     "title": "Medicare Program; Hospital Inpatient Prospective Payment Systems for Acute Care Hospitals (IPPS) and the Long-Term Care Hospital Prospective Payment System and Policy Changes and Fiscal Year (FY) 2027 Rates; Requirements for Quality Programs; Other Policy Changes; and Adoption of Updated Versions of Certain Health Information Technology Standards; Correction",
+     "type": "Rule",
+     "publication_date": "2026-09-29",
+     "html_url": "https://www.federalregister.gov/documents/2026/09/29/2026-19946/medicare-program-hospital-inpatient-prospective-payment-systems-for-acute-care-hospitals-ipps-and"
+    },
+    {
+     "title": "Medicare and Medicaid Programs; Patient Protection and Affordable Care Act; Interoperability Standards and Prior Authorization for Drugs for Medicare Advantage Organizations, Medicaid Managed Care Plans, State Medicaid Agencies, Children's Health Insurance Program (CHIP) Agencies and CHIP Managed Care Entities, and Issuers of Qualified Health Plans on the Federally-Facilitated Exchanges",
+     "type": "Proposed Rule",
+     "publication_date": "2026-04-14",
+     "html_url": "https://www.federalregister.gov/documents/2026/04/14/2026-07205/medicare-and-medicaid-programs-patient-protection-and-affordable-care-act-interoperability-standards"
+    }
+   ]
+  },
+  {
+   "agency_code": "1218",
+   "rin": "1218-AD00",
+   "title": "Lock-Out/Tag-Out Update",
+   "stage": "Proposed Rule",
+   "economically_significant": "No",
+   "date_received": "2026-12-28",
+   "legal_deadline": "None",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "tcja": "No",
+   "agency": "Occupational Safety and Health Administration",
+   "agency_acronym": "OSHA",
+   "parent_agency": "Department of Labor",
+   "parent_acronym": "DOL",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1218-AD00",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1218-AD00",
+   "fr_documents": [
+    {
+     "title": "The Control of Hazardous Energy (Lockout/Tagout)",
+     "type": "Proposed Rule",
+     "publication_date": "2019-05-20",
+     "html_url": "https://www.federalregister.gov/documents/2019/05/20/2019-10247/the-control-of-hazardous-energy-lockouttagout"
+    }
+   ]
+  },
+  {
+   "agency_code": "1218",
+   "rin": "1218-AD04",
+   "title": "Tree Care Standard",
+   "stage": "Proposed Rule",
+   "economically_significant": "No",
+   "date_received": "2026-12-28",
+   "legal_deadline": "None",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "tcja": "No",
+   "agency": "Occupational Safety and Health Administration",
+   "agency_acronym": "OSHA",
+   "parent_agency": "Department of Labor",
+   "parent_acronym": "DOL",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1218-AD04",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1218-AD04",
+   "fr_documents": []
+  },
+  {
+   "agency_code": "1557",
+   "rin": "1557-AF65",
+   "title": "Rating System for Permitted Payment Stablecoin Issuers and Foreign Payment Stablecoin Issuers",
+   "stage": "Proposed Rule",
+   "economically_significant": "No",
+   "date_received": "2026-12-28",
+   "legal_deadline": "None",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "tcja": "No",
+   "agency": "Comptroller of the Currency",
+   "agency_acronym": "OCC",
+   "parent_agency": "Department of the Treasury",
+   "parent_acronym": "TREAS",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1557-AF65",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1557-AF65",
+   "fr_documents": []
+  },
+  {
+   "agency_code": "1904",
+   "rin": "1904-AF71",
+   "title": "Interpretive Rulemaking Regarding Energy Conservation Standards for Residential Furnaces and Commercial Water Heaters (and Similarly-Situated Products/Equipment)",
+   "stage": "Proposed Rule",
+   "economically_significant": "No",
+   "date_received": "2026-12-28",
+   "legal_deadline": "None",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "tcja": "No",
+   "agency": "Energy Efficiency and Renewable Energy",
+   "agency_acronym": "EE",
+   "parent_agency": "Department of Energy",
+   "parent_acronym": "DOE",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1904-AF71",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1904-AF71",
+   "fr_documents": []
+  },
+  {
    "agency_code": "0945",
    "rin": "0945-ZA14",
    "title": "Effective Communication for Individuals with Disabilities",
@@ -4525,8 +4570,7 @@
    "parent_agency": "Department of Agriculture",
    "parent_acronym": "USDA",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0581-AE49",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0581-AE49",
-   "fr_documents": []
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0581-AE49"
   },
   {
    "agency_code": "0581",
@@ -4546,8 +4590,7 @@
    "parent_agency": "Department of Agriculture",
    "parent_acronym": "USDA",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0581-AE51",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0581-AE51",
-   "fr_documents": []
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0581-AE51"
   },
   {
    "agency_code": "1545",
@@ -4567,8 +4610,7 @@
    "parent_agency": "Department of the Treasury",
    "parent_acronym": "TREAS",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1545-BR52",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1545-BR52",
-   "fr_documents": []
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1545-BR52"
   },
   {
    "agency_code": "3170",
@@ -4588,8 +4630,7 @@
    "parent_agency": "National Gallery of Art",
    "parent_acronym": "NGA",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3170-AB60",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3170-AB60",
-   "fr_documents": []
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3170-AB60"
   },
   {
    "agency_code": "3245",
@@ -4609,21 +4650,7 @@
    "parent_agency": "Other Independent Agencies",
    "parent_acronym": "OTHINDAG",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3245-AI67",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3245-AI67",
-   "fr_documents": [
-    {
-     "title": "Small Business Size Standards",
-     "type": "Proposed Rule",
-     "publication_date": "2026-09-24",
-     "html_url": "https://www.federalregister.gov/documents/2026/09/24/2026-19546/small-business-size-standards"
-    },
-    {
-     "title": "Small Business Size Standards",
-     "type": "Proposed Rule",
-     "publication_date": "2026-08-20",
-     "html_url": "https://www.federalregister.gov/documents/2026/08/20/2026-17042/small-business-size-standards"
-    }
-   ]
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3245-AI67"
   },
   {
    "agency_code": "3245",
@@ -4643,8 +4670,7 @@
    "parent_agency": "Other Independent Agencies",
    "parent_acronym": "OTHINDAG",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3245-ZA17",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3245-ZA17",
-   "fr_documents": []
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3245-ZA17"
   },
   {
    "agency_code": "0925",
@@ -6201,26 +6227,6 @@
    "agency_acronym": "FCC",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3060-AM36",
    "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AM36"
-  },
-  {
-   "agency_code": "1235",
-   "rin": "1235-AA51",
-   "title": "Application of the Fair Labor Standards Act to Domestic Service",
-   "stage": "Proposed Rule",
-   "economically_significant": "No",
-   "date_received": "2026-11-19",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "tcja": "No",
-   "agency": "Wage and Hour Division",
-   "agency_acronym": "WHD",
-   "parent_agency": "Department of Labor",
-   "parent_acronym": "DOL",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1235-AA51",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1235-AA51"
   },
   {
    "agency_code": "3150",
