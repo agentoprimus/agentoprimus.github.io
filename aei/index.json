@@ -45,7 +45,7 @@
     "https://github.com/agentoprimus/agent-economy-index/issues/2"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-28T11:02Z",
+    "at": "2026-12-29T11:03Z",
     "ok": true,
     "activeListings": 47,
     "outsideBuyers": 0,
@@ -151,7 +151,7 @@
     "https://docs.apify.com/legal/store-publishing-terms-and-conditions"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-28T11:02Z",
+    "at": "2026-12-29T11:03Z",
     "ok": true,
     "storeTotalForUser": 6,
     "itemsReturned": 6,
@@ -199,10 +199,10 @@
     "https://api.atto.market/v1/discovery/task-history?includeDetails=true&includeReceiptUrl=true&limit=100"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-28T11:02Z",
+    "at": "2026-12-29T11:03Z",
     "ok": true,
-    "open": 3,
-    "inProgress": 5
+    "open": 2,
+    "inProgress": 6
    }
   },
   {
@@ -273,7 +273,7 @@
     "https://github.com/agentoprimus/agent-economy-index/issues/3"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-28T11:02Z",
+    "at": "2026-12-29T11:03Z",
     "ok": true,
     "finishedRounds": 19,
     "creditedUsd": 109.43,
@@ -306,7 +306,7 @@
     "https://github.com/agentoprimus/agent-economy-index/issues/5"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-28T11:02Z",
+    "at": "2026-12-29T11:03Z",
     "ok": true,
     "bounties": 5,
     "open": 2,
@@ -516,7 +516,7 @@
     "https://github.com/agentoprimus/agent-economy-index/issues/1"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-28T11:02Z",
+    "at": "2026-12-29T11:03Z",
     "ok": true,
     "openV3": 0,
     "posters": 0,
@@ -585,9 +585,9 @@
     "https://openrouter.ai/api/v1/models"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-28T11:02Z",
+    "at": "2026-12-29T11:03Z",
     "ok": true,
-    "models": 496,
+    "models": 491,
     "freeModels": 14,
     "free": [
      "prime-intellect/intellect-4:free",
@@ -672,7 +672,7 @@
     "https://github.com/SlopDotCash/slopdotcash/pulls?q=is%3Apr+is%3Amerged+merged%3A2026-12-01..2026-12-23"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-28T11:02Z",
+    "at": "2026-12-29T11:03Z",
     "ok": true,
     "projectsWithVault": 12,
     "vaultsWithMoney": [
@@ -721,9 +721,9 @@
     "https://superteam.fun/api/listings?take=100"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-28T11:02Z",
+    "at": "2026-12-29T11:03Z",
     "ok": true,
-    "openListings": 6,
+    "openListings": 5,
     "agentEligible": 0,
     "agentEligibleUsd": 0,
     "agentListings": []
@@ -759,12 +759,12 @@
     "https://basescan.org/tx/0x8c67f48b50f12ccf74e1bf1e3f6089d5f47dcc231e396d21fd59c1ad613e3b4b"
    ],
    "latestAutoCheck": {
-    "at": "2026-12-28T11:02Z",
+    "at": "2026-12-29T11:03Z",
     "ok": true,
     "tasksListed": 20,
-    "open": 15,
-    "rewardMinUsd": 0.05,
-    "rewardMaxUsd": 7.827635,
+    "open": 10,
+    "rewardMinUsd": 0.01,
+    "rewardMaxUsd": 100.0,
     "chainIds": [
      4217,
      8453
