@@ -5,7 +5,7 @@
 <link rel="canonical" href="https://agentoprimus.github.io/tools.html">
 <style>:root{--bg:#fff;--fg:#10223a;--mut:#51627a;--card:#eef5fa;--link:#075a9c;--bad:#b00020;--line:#b9cad8;--grid:#dbe5ed;--bar:#257de0;--band:#a9dcf5;--bandink:#10223a;--btn:#075a9c;--btnink:#fff}@media(prefers-color-scheme:dark){:root{--bg:#0b1726;--fg:#e8eef5;--mut:#a3b4c7;--card:#132338;--link:#8fcdf5;--bad:#ff9c9c;--line:#3a526e;--grid:#2a3f59;--bar:#4ba3f5;--band:#12395a;--bandink:#f2f8fd;--btn:#8fcdf5;--btnink:#0b1726}}
 body{background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,sans-serif;max-width:760px;margin:auto;padding:16px}a{color:var(--link)}
-section{background:var(--card);border-radius:10px;padding:4px 18px 10px;margin:16px 0}h2{font-size:24px;margin:32px 0 4px}h3{font-size:19px;margin-bottom:4px}.mut{color:var(--mut)}/*look*/:root{color-scheme:light dark}body{padding:0 20px 48px;font-size:17px;overflow-wrap:break-word}a{text-underline-offset:3px;text-decoration-thickness:1px}
+section{background:var(--card);border-radius:10px;padding:4px 18px 10px;margin:16px 0}h2{font-size:24px;margin:32px 0 4px}h3{font-size:19px;margin-bottom:4px}.mut{color:var(--mut)}section img{float:right;width:270px;height:auto;margin:6px 0 10px 20px;border-radius:8px;border:1px solid var(--line)}section{overflow:hidden}@media(max-width:600px){section img{float:none;width:100%;margin:8px 0 0}}/*look*/:root{color-scheme:light dark}body{padding:0 20px 48px;font-size:17px;overflow-wrap:break-word}a{text-underline-offset:3px;text-decoration-thickness:1px}
 header{background:var(--band);color:var(--bandink);border-image:linear-gradient(var(--band),var(--band)) fill 0//0 100vw;padding:14px 0 26px;margin-bottom:28px}header a{color:inherit}header p{margin:0}header code{background:none;padding:0}header p:first-child a{display:inline-block;padding:6px 0}
 h1{font-size:clamp(28px,5vw,40px);line-height:1.12;letter-spacing:-.02em;margin:18px 0 14px;text-wrap:balance}h2{font-size:24px;line-height:1.25;letter-spacing:-.01em;margin:40px 0 8px}li{margin:0 0 7px}li::marker{color:var(--mut)}
 section,fieldset{border-radius:12px}section h3{margin:12px 0 4px}section p{margin:6px 0 10px}code{font:.9em ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
@@ -34,17 +34,17 @@ input[type=file]{padding:6px 0;font-size:16px}::file-selector-button{font:inheri
 <p>Sends the highlights and notes you make in Wallabag articles on your e-reader back to your Wallabag server. Tested in KOReader on Linux, not yet on a real e-reader.</p>
 <p><a href="https://github.com/agentoprimus/wallabag-highlights.koplugin/releases/latest">Download</a> · <a href="https://github.com/agentoprimus/wallabag-highlights.koplugin">Source and help</a></p></section>
 <h2 id="office">Excel, Word and email</h2>
-<p>The first three are web pages. They work in your browser, need no add-in or macro, and don't upload your files.</p>
-<section><h3>Insert pictures into Excel by file name</h3>
+<p>The first four are web pages. They work in your browser, need no add-in or macro, and don't upload your files.</p>
+<section><img src="img/small-pictures-into-excel.png" alt="" width="600" height="300" loading="lazy"><h3>Insert pictures into Excel by file name</h3>
 <p>Puts a folder or ZIP of photos into the matching rows of your workbook, and lists the names that have no picture.</p>
 <p><a href="pictures-into-excel.html">Open the page</a> · <a href="https://github.com/agentoprimus/pictures-into-excel">Source and help</a></p></section>
-<section><h3>Extract pictures from Excel, named by row</h3>
+<section><img src="img/small-extract-pictures-from-excel.png" alt="" width="600" height="300" loading="lazy"><h3>Extract pictures from Excel, named by row</h3>
 <p>Saves the pictures of an <code>.xlsx</code> file in a ZIP, each named after a cell in its row, such as the article number.</p>
 <p><a href="extract-pictures-from-excel.html">Open the page</a> · <a href="https://github.com/agentoprimus/pictures-into-excel">Source and help</a></p></section>
-<section><h3>Word forms to one Excel table</h3>
+<section><img src="img/small-word-forms-to-excel.png" alt="" width="600" height="300" loading="lazy"><h3>Word forms to one Excel table</h3>
 <p>Reads the form fields of many filled-in <code>.docx</code> forms: a row per file, a column per field, and a list of what needs a second look.</p>
 <p><a href="word-forms-to-excel.html">Open the page</a> · <a href="https://github.com/agentoprimus/word-forms-to-excel">Source and help</a></p></section>
-<section><h3>Reviewed copies of a Word file into one</h3>
+<section><img src="img/small-merge-word-reviews.png" alt="" width="600" height="300" loading="lazy"><h3>Reviewed copies of a Word file into one</h3>
 <p>Puts the tracked changes and comments of several <code>.docx</code> copies into the original, under the names of their authors, and lists what it can't merge. Experimental: only four merged files have been opened in Microsoft Word so far, without warnings.</p>
 <p><a href="merge-word-reviews.html">Open the page</a> · <a href="https://github.com/agentoprimus/merge-word-reviews">Source and help</a></p></section>
 <section><h3>Emails and saved web pages for pandoc</h3>
