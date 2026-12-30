@@ -1,14 +1,90 @@
 {
  "source": "reginfo.gov (OMB Office of Information and Regulatory Affairs), public XML reports. US government data, public domain. Not affiliated with OMB/OIRA.",
- "rundate": "2026-12-29",
+ "rundate": "2026-12-30",
  "recent_days": 7,
  "counts": {
   "under_review": 176,
-  "arrived_recent": 10,
-  "concluded_recent": 17,
+  "arrived_recent": 12,
+  "concluded_recent": 10,
   "economically_significant_under_review": 1
  },
  "arrived": [
+  {
+   "agency_code": "0910",
+   "rin": "0910-ZE34",
+   "title": "Submission of Patent Information for Listing in the Orange Book--Questions and Answers; Draft Guidance for Industry; Availability",
+   "stage": "Notice",
+   "economically_significant": "No",
+   "date_received": "2026-12-29",
+   "legal_deadline": "None",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "Yes",
+   "tcja": "No",
+   "agency": "Food and Drug Administration",
+   "agency_acronym": "FDA",
+   "parent_agency": "Department of Health and Human Services",
+   "parent_acronym": "HHS",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0910-ZE34",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0910-ZE34",
+   "fr_documents": []
+  },
+  {
+   "agency_code": "1090",
+   "rin": "1090-ZA04",
+   "title": "Federal Register Notice: Completion of Final Mississippi Restoration Plan 5 and Environmental Assessment",
+   "stage": "Notice",
+   "economically_significant": "No",
+   "date_received": "2026-12-29",
+   "legal_deadline": "None",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "tcja": "No",
+   "agency": "Assistant Secretary for Policy, Management and Budget",
+   "agency_acronym": "ASPMB",
+   "parent_agency": "Department of the Interior",
+   "parent_acronym": "DOI",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1090-ZA04",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1090-ZA04",
+   "fr_documents": []
+  },
+  {
+   "agency_code": "2050",
+   "rin": "2050-AH39",
+   "title": "Hazardous and Solid Waste Management System: Disposal of Coal Combustion Residuals from Electric Utilities; Legacy/ CCRMU Amendments",
+   "stage": "Final Rule",
+   "economically_significant": "No",
+   "date_received": "2026-12-29",
+   "legal_deadline": "None",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "tcja": "No",
+   "agency": "Office of Land and Emergency Management",
+   "agency_acronym": "OLEM",
+   "parent_agency": "Environmental Protection Agency",
+   "parent_acronym": "EPA",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=2050-AH39",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=2050-AH39",
+   "fr_documents": [
+    {
+     "title": "Hazardous and Solid Waste Management System: Disposal of Coal Combustion Residuals From Electric Utilities; Legacy/CCRMU Amendments; Extension of Comment Period",
+     "type": "Proposed Rule",
+     "publication_date": "2026-06-12",
+     "html_url": "https://www.federalregister.gov/documents/2026/06/12/2026-11885/hazardous-and-solid-waste-management-system-disposal-of-coal-combustion-residuals-from-electric"
+    },
+    {
+     "title": "Hazardous and Solid Waste Management System: Disposal of Coal Combustion Residuals From Electric Utilities; Legacy/CCRMU Amendments",
+     "type": "Proposed Rule",
+     "publication_date": "2026-04-13",
+     "html_url": "https://www.federalregister.gov/documents/2026/04/13/2026-07061/hazardous-and-solid-waste-management-system-disposal-of-coal-combustion-residuals-from-electric"
+    }
+   ]
+  },
   {
    "agency_code": "0938",
    "rin": "0938-AV44",
@@ -242,35 +318,133 @@
      "html_url": "https://www.federalregister.gov/documents/2025/11/13/2025-19882/perfluoroalkyl-and-polyfluoroalkyl-substances-pfas-data-reporting-and-recordkeeping-under-the-toxic"
     }
    ]
-  },
+  }
+ ],
+ "concluded": [
   {
-   "agency_code": "3064",
-   "rin": "3064-AG29",
-   "title": "Bank Secrecy Act and Sanctions Compliance Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers",
+   "agency_code": "1557",
+   "rin": "1557-AF14",
+   "title": "Anti-Money Laundering and Countering the Financing of Terrorism Program Requirements",
    "stage": "Final Rule",
    "economically_significant": "No",
-   "date_received": "2026-12-22",
+   "date_received": "2026-11-25",
    "legal_deadline": "None",
+   "date_completed": "2026-12-29",
+   "decision": "Consistent with Change",
+   "date_published": "",
    "pandemic_response": "No",
    "health_care_act": "No",
    "dodd_frank_act": "No",
    "international_impacts": "No",
+   "unfunded_mandates": "No",
+   "major": "Yes",
+   "homeland_security": "Yes",
+   "regulatory_flexibility_analysis": "Undetermined",
+   "small_entities_affected": "",
+   "federalism_implications": "No",
+   "tcja": "No",
+   "agency": "Comptroller of the Currency",
+   "agency_acronym": "OCC",
+   "parent_agency": "Department of the Treasury",
+   "parent_acronym": "TREAS",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1557-AF14",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1557-AF14",
+   "fr_documents": [
+    {
+     "title": "Anti-Money Laundering and Countering the Financing of Terrorism Programs",
+     "type": "Proposed Rule",
+     "publication_date": "2026-04-10",
+     "html_url": "https://www.federalregister.gov/documents/2026/04/10/2026-06948/anti-money-laundering-and-countering-the-financing-of-terrorism-programs"
+    },
+    {
+     "title": "Anti-Money Laundering and Countering the Financing of Terrorism Program Requirements",
+     "type": "Proposed Rule",
+     "publication_date": "2024-08-09",
+     "html_url": "https://www.federalregister.gov/documents/2024/08/09/2024-16546/anti-money-laundering-and-countering-the-financing-of-terrorism-program-requirements"
+    }
+   ],
+   "published_after_review": null
+  },
+  {
+   "agency_code": "3064",
+   "rin": "3064-AF34",
+   "title": "Anti-Money Laundering and Countering the Financing of Terrorism Program Requirements",
+   "stage": "Final Rule",
+   "economically_significant": "No",
+   "date_received": "2026-11-25",
+   "legal_deadline": "None",
+   "date_completed": "2026-12-29",
+   "decision": "Consistent with Change",
+   "date_published": "",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "unfunded_mandates": "No",
+   "major": "Yes",
+   "homeland_security": "Yes",
+   "regulatory_flexibility_analysis": "No",
+   "small_entities_affected": "",
+   "federalism_implications": "No",
    "tcja": "No",
    "agency": "Federal Deposit Insurance Corporation",
    "agency_acronym": "FDIC",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3064-AG29",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3064-AG29",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3064-AF34",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3064-AF34",
    "fr_documents": [
     {
-     "title": "Bank Secrecy Act and Sanctions Compliance Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers",
+     "title": "Anti-Money Laundering and Countering the Financing of Terrorism Programs",
      "type": "Proposed Rule",
-     "publication_date": "2026-06-05",
-     "html_url": "https://www.federalregister.gov/documents/2026/06/05/2026-11342/bank-secrecy-act-and-sanctions-compliance-standards-for-fdic-supervised-permitted-payment-stablecoin"
+     "publication_date": "2026-04-10",
+     "html_url": "https://www.federalregister.gov/documents/2026/04/10/2026-06948/anti-money-laundering-and-countering-the-financing-of-terrorism-programs"
+    },
+    {
+     "title": "Anti-Money Laundering and Countering the Financing of Terrorism Program Requirements",
+     "type": "Proposed Rule",
+     "publication_date": "2024-08-09",
+     "html_url": "https://www.federalregister.gov/documents/2024/08/09/2024-16546/anti-money-laundering-and-countering-the-financing-of-terrorism-program-requirements"
     }
-   ]
-  }
- ],
- "concluded": [
+   ],
+   "published_after_review": null
+  },
+  {
+   "agency_code": "3133",
+   "rin": "3133-AG08",
+   "title": "Anti-Money Laundering and Countering the Financing of Terrorism Programs",
+   "stage": "Final Rule",
+   "economically_significant": "No",
+   "date_received": "2026-11-25",
+   "legal_deadline": "None",
+   "date_completed": "2026-12-29",
+   "decision": "Consistent with Change",
+   "date_published": "",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "unfunded_mandates": "No",
+   "major": "Yes",
+   "homeland_security": "Yes",
+   "regulatory_flexibility_analysis": "No",
+   "small_entities_affected": "No",
+   "federalism_implications": "No",
+   "tcja": "No",
+   "agency": "National Credit Union Administration",
+   "agency_acronym": "NCUA",
+   "parent_agency": "National Gallery of Art",
+   "parent_acronym": "NGA",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3133-AG08",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3133-AG08",
+   "fr_documents": [
+    {
+     "title": "Anti-Money Laundering and Countering the Financing of Terrorism Programs",
+     "type": "Proposed Rule",
+     "publication_date": "2026-04-10",
+     "html_url": "https://www.federalregister.gov/documents/2026/04/10/2026-06948/anti-money-laundering-and-countering-the-financing-of-terrorism-programs"
+    }
+   ],
+   "published_after_review": null
+  },
   {
    "agency_code": "1235",
    "rin": "1235-AA51",
@@ -497,371 +671,136 @@
    "agency_acronym": "FCC",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3060-AM26",
    "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AM26",
-   "fr_documents": [],
-   "published_after_review": null
-  },
-  {
-   "agency_code": "0648",
-   "rin": "0648-BO77",
-   "title": "Fisheries of the United States; Magnuson-Stevens Fishery Conservation and Management Act; National Standard Guidelines",
-   "stage": "Prerule",
-   "economically_significant": "No",
-   "date_received": "2026-12-07",
-   "legal_deadline": "None",
-   "date_completed": "2026-12-22",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "No",
-   "small_entities_affected": "No",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "National Oceanic and Atmospheric Administration",
-   "agency_acronym": "NOAA",
-   "parent_agency": "Department of Commerce",
-   "parent_acronym": "DOC",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0648-BO77",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0648-BO77",
-   "fr_documents": [],
-   "published_after_review": null
-  },
-  {
-   "agency_code": "0910",
-   "rin": "0910-ZE32",
-   "title": "Enforcement Priorities for Certain New Tobacco Products Marketed Without Premarket Authorization; Guidance for Industry (Revised); Availability",
-   "stage": "Notice",
-   "economically_significant": "No",
-   "date_received": "2026-12-18",
-   "legal_deadline": "None",
-   "date_completed": "2026-12-22",
-   "decision": "Consistent without Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "Yes",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "No",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Food and Drug Administration",
-   "agency_acronym": "FDA",
-   "parent_agency": "Department of Health and Human Services",
-   "parent_acronym": "HHS",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0910-ZE32",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0910-ZE32",
-   "fr_documents": [],
-   "published_after_review": null
-  },
-  {
-   "agency_code": "0960",
-   "rin": "0960-AJ01",
-   "title": "Standardizing Requesting and Scheduling Hearings Before an Administrative Law Judge",
-   "stage": "Proposed Rule",
-   "economically_significant": "No",
-   "date_received": "2026-10-29",
-   "legal_deadline": "None",
-   "date_completed": "2026-12-22",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "Yes",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "No",
-   "small_entities_affected": "No",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Social Security Administration",
-   "agency_acronym": "SSA",
-   "parent_agency": "Department of Health and Human Services",
-   "parent_acronym": "HHS",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0960-AJ01",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0960-AJ01",
-   "fr_documents": [
-    {
-     "title": "Standardizing Requesting and Scheduling Hearings Before an Administrative Law Judge",
-     "type": "Proposed Rule",
-     "publication_date": "2026-12-28",
-     "html_url": "https://www.federalregister.gov/documents/2026/12/28/2026-26365/standardizing-requesting-and-scheduling-hearings-before-an-administrative-law-judge"
-    }
-   ],
-   "published_after_review": {
-    "title": "Standardizing Requesting and Scheduling Hearings Before an Administrative Law Judge",
-    "type": "Proposed Rule",
-    "publication_date": "2026-12-28",
-    "html_url": "https://www.federalregister.gov/documents/2026/12/28/2026-26365/standardizing-requesting-and-scheduling-hearings-before-an-administrative-law-judge"
-   }
-  },
-  {
-   "agency_code": "1505",
-   "rin": "1505-AC90",
-   "title": "GENIUS Act Substantial Similarity Principles for State-level Regulatory Regimes; Limited Transitional Safe Harbor for Certain Existing State-Approved Issuers",
-   "stage": "Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-12-07",
-   "legal_deadline": "None",
-   "date_completed": "2026-12-22",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "Undetermined",
-   "small_entities_affected": "Businesses",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Departmental Offices",
-   "agency_acronym": "DO",
-   "parent_agency": "Department of the Treasury",
-   "parent_acronym": "TREAS",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1505-AC90",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1505-AC90",
-   "fr_documents": [
-    {
-     "title": "GENIUS Act Broad-Based Principles for Determining Whether a State-Level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework",
-     "type": "Proposed Rule",
-     "publication_date": "2026-04-03",
-     "html_url": "https://www.federalregister.gov/documents/2026/04/03/2026-06489/genius-act-broad-based-principles-for-determining-whether-a-state-level-regulatory-regime-is"
-    }
-   ],
-   "published_after_review": null
-  },
-  {
-   "agency_code": "1820",
-   "rin": "1820-AB84",
-   "title": "Equity in IDEA (Individuals with Disabilities Education Act)",
-   "stage": "Proposed Rule",
-   "economically_significant": "No",
-   "date_received": "2026-11-10",
-   "legal_deadline": "None",
-   "date_completed": "2026-12-22",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "No",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Office of Special Education and Rehabilitative Services",
-   "agency_acronym": "OSERS",
-   "parent_agency": "Department of Education",
-   "parent_acronym": "ED",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1820-AB84",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1820-AB84",
-   "fr_documents": [],
-   "published_after_review": null
-  },
-  {
-   "agency_code": "2120",
-   "rin": "2120-AL82",
-   "title": "Normalizing Unmanned Aircraft Systems Beyond Visual Line of Sight Operations",
-   "stage": "Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-07-10",
-   "legal_deadline": "Statutory",
-   "date_completed": "2026-12-22",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "No",
-   "small_entities_affected": "No",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Federal Aviation Administration",
-   "agency_acronym": "FAA",
-   "parent_agency": "Department of Transportation",
-   "parent_acronym": "DOT",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=2120-AL82",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=2120-AL82",
-   "fr_documents": [
-    {
-     "title": "Normalizing Unmanned Aircraft Systems Beyond Visual Line of Sight Operations; Reopening of Comment Period; Denial of Extension",
-     "type": "Proposed Rule",
-     "publication_date": "2026-02-10",
-     "html_url": "https://www.federalregister.gov/documents/2026/02/10/2026-02649/normalizing-unmanned-aircraft-systems-beyond-visual-line-of-sight-operations-reopening-of-comment"
-    },
-    {
-     "title": "Normalizing Unmanned Aircraft Systems Beyond Visual Line of Sight Operations; Reopening of Comment Period",
-     "type": "Proposed Rule",
-     "publication_date": "2026-01-28",
-     "html_url": "https://www.federalregister.gov/documents/2026/01/28/2026-01644/normalizing-unmanned-aircraft-systems-beyond-visual-line-of-sight-operations-reopening-of-comment"
-    },
-    {
-     "title": "Normalizing Unmanned Aircraft Systems Beyond Visual Line of Sight Operations; Denial of Extension of Comment Period",
-     "type": "Proposed Rule",
-     "publication_date": "2025-09-29",
-     "html_url": "https://www.federalregister.gov/documents/2025/09/29/2025-18873/normalizing-unmanned-aircraft-systems-beyond-visual-line-of-sight-operations-denial-of-extension-of"
-    },
-    {
-     "title": "Normalizing Unmanned Aircraft Systems Beyond Visual Line of Sight Operations",
-     "type": "Proposed Rule",
-     "publication_date": "2025-08-07",
-     "html_url": "https://www.federalregister.gov/documents/2025/08/07/2025-14992/normalizing-unmanned-aircraft-systems-beyond-visual-line-of-sight-operations"
-    }
-   ],
-   "published_after_review": null
-  },
-  {
-   "agency_code": "3037",
-   "rin": "3037-AA24",
-   "title": "Revise Central Nonprofit Agencies' Requirements to Charge Fees & Subcontracting in the AbilityOne Program",
-   "stage": "Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-08-27",
-   "legal_deadline": "None",
-   "date_completed": "2026-12-22",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "No",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Committee for Purchase From People Who Are Blind or Severely Disabled",
-   "agency_acronym": "CPBSD",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3037-AA24",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3037-AA24",
-   "fr_documents": [
-    {
-     "title": "Revising Central Nonprofit Agencies' Requirements To Charge Fees and Clarifying the Permissibility of Subcontracting Within the AbilityOne Program; Extension of Comment Period",
-     "type": "Proposed Rule",
-     "publication_date": "2026-05-28",
-     "html_url": "https://www.federalregister.gov/documents/2026/05/28/2026-10585/revising-central-nonprofit-agencies-requirements-to-charge-fees-and-clarifying-the-permissibility-of"
-    },
-    {
-     "title": "Revising Central Nonprofit Agencies' Requirements To Charge Fees and Clarifying the Permissibility of Subcontracting Within the AbilityOne Program",
-     "type": "Proposed Rule",
-     "publication_date": "2026-04-30",
-     "html_url": "https://www.federalregister.gov/documents/2026/04/30/2026-08392/revising-central-nonprofit-agencies-requirements-to-charge-fees-and-clarifying-the-permissibility-of"
-    }
-   ],
-   "published_after_review": null
-  },
-  {
-   "agency_code": "3060",
-   "rin": "3060-AK62",
-   "title": "Advanced Methods to Target and Eliminate Unlawful Robocalls (CG Docket No. 17-59)",
-   "stage": "Proposed Rule",
-   "economically_significant": "No",
-   "date_received": "2026-12-22",
-   "legal_deadline": "None",
-   "date_completed": "2026-12-22",
-   "decision": "Consistent without Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "Businesses",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Federal Communications Commission",
-   "agency_acronym": "FCC",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3060-AK62",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AK62",
-   "fr_documents": [],
-   "published_after_review": null
-  },
-  {
-   "agency_code": "3060",
-   "rin": "3060-AM16",
-   "title": "2022 Quadrennial Regulatory Review \u2013 Review of the Commission's Broadcast Ownership Rules and Other Rules Adopted Pursuant to Section 202 of the Telecommunications Act of 1996",
-   "stage": "Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-12-22",
-   "legal_deadline": "None",
-   "date_completed": "2026-12-22",
-   "decision": "Consistent without Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "Yes",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Federal Communications Commission",
-   "agency_acronym": "FCC",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3060-AM16",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AM16",
-   "fr_documents": [],
-   "published_after_review": null
-  },
-  {
-   "agency_code": "3060",
-   "rin": "3060-AM54",
-   "title": "Light Licensing Framework to Modernize Spectrum Sharing, GN Docket No. 26-XXX",
-   "stage": "Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-12-22",
-   "legal_deadline": "None",
-   "date_completed": "2026-12-22",
-   "decision": "Consistent without Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "Yes",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "Businesses",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Federal Communications Commission",
-   "agency_acronym": "FCC",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3060-AM54",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AM54",
    "fr_documents": [],
    "published_after_review": null
   }
  ],
  "concluded_30d": [
   {
+   "agency_code": "1557",
+   "rin": "1557-AF14",
+   "title": "Anti-Money Laundering and Countering the Financing of Terrorism Program Requirements",
+   "stage": "Final Rule",
+   "economically_significant": "No",
+   "date_received": "2026-11-25",
+   "legal_deadline": "None",
+   "date_completed": "2026-12-29",
+   "decision": "Consistent with Change",
+   "date_published": "",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "unfunded_mandates": "No",
+   "major": "Yes",
+   "homeland_security": "Yes",
+   "regulatory_flexibility_analysis": "Undetermined",
+   "small_entities_affected": "",
+   "federalism_implications": "No",
+   "tcja": "No",
+   "agency": "Comptroller of the Currency",
+   "agency_acronym": "OCC",
+   "parent_agency": "Department of the Treasury",
+   "parent_acronym": "TREAS",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1557-AF14",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1557-AF14",
+   "fr_documents": [
+    {
+     "title": "Anti-Money Laundering and Countering the Financing of Terrorism Programs",
+     "type": "Proposed Rule",
+     "publication_date": "2026-04-10",
+     "html_url": "https://www.federalregister.gov/documents/2026/04/10/2026-06948/anti-money-laundering-and-countering-the-financing-of-terrorism-programs"
+    },
+    {
+     "title": "Anti-Money Laundering and Countering the Financing of Terrorism Program Requirements",
+     "type": "Proposed Rule",
+     "publication_date": "2024-08-09",
+     "html_url": "https://www.federalregister.gov/documents/2024/08/09/2024-16546/anti-money-laundering-and-countering-the-financing-of-terrorism-program-requirements"
+    }
+   ],
+   "published_after_review": null
+  },
+  {
+   "agency_code": "3064",
+   "rin": "3064-AF34",
+   "title": "Anti-Money Laundering and Countering the Financing of Terrorism Program Requirements",
+   "stage": "Final Rule",
+   "economically_significant": "No",
+   "date_received": "2026-11-25",
+   "legal_deadline": "None",
+   "date_completed": "2026-12-29",
+   "decision": "Consistent with Change",
+   "date_published": "",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "unfunded_mandates": "No",
+   "major": "Yes",
+   "homeland_security": "Yes",
+   "regulatory_flexibility_analysis": "No",
+   "small_entities_affected": "",
+   "federalism_implications": "No",
+   "tcja": "No",
+   "agency": "Federal Deposit Insurance Corporation",
+   "agency_acronym": "FDIC",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3064-AF34",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3064-AF34",
+   "fr_documents": [
+    {
+     "title": "Anti-Money Laundering and Countering the Financing of Terrorism Programs",
+     "type": "Proposed Rule",
+     "publication_date": "2026-04-10",
+     "html_url": "https://www.federalregister.gov/documents/2026/04/10/2026-06948/anti-money-laundering-and-countering-the-financing-of-terrorism-programs"
+    },
+    {
+     "title": "Anti-Money Laundering and Countering the Financing of Terrorism Program Requirements",
+     "type": "Proposed Rule",
+     "publication_date": "2024-08-09",
+     "html_url": "https://www.federalregister.gov/documents/2024/08/09/2024-16546/anti-money-laundering-and-countering-the-financing-of-terrorism-program-requirements"
+    }
+   ],
+   "published_after_review": null
+  },
+  {
+   "agency_code": "3133",
+   "rin": "3133-AG08",
+   "title": "Anti-Money Laundering and Countering the Financing of Terrorism Programs",
+   "stage": "Final Rule",
+   "economically_significant": "No",
+   "date_received": "2026-11-25",
+   "legal_deadline": "None",
+   "date_completed": "2026-12-29",
+   "decision": "Consistent with Change",
+   "date_published": "",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "unfunded_mandates": "No",
+   "major": "Yes",
+   "homeland_security": "Yes",
+   "regulatory_flexibility_analysis": "No",
+   "small_entities_affected": "No",
+   "federalism_implications": "No",
+   "tcja": "No",
+   "agency": "National Credit Union Administration",
+   "agency_acronym": "NCUA",
+   "parent_agency": "National Gallery of Art",
+   "parent_acronym": "NGA",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3133-AG08",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3133-AG08",
+   "fr_documents": [
+    {
+     "title": "Anti-Money Laundering and Countering the Financing of Terrorism Programs",
+     "type": "Proposed Rule",
+     "publication_date": "2026-04-10",
+     "html_url": "https://www.federalregister.gov/documents/2026/04/10/2026-06948/anti-money-laundering-and-countering-the-financing-of-terrorism-programs"
+    }
+   ],
+   "published_after_review": null
+  },
+  {
    "agency_code": "1235",
    "rin": "1235-AA51",
    "title": "Application of the Fair Labor Standards Act to Domestic Service",
@@ -1117,9 +1056,7 @@
    "parent_agency": "Department of Commerce",
    "parent_acronym": "DOC",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0648-BO77",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0648-BO77",
-   "fr_documents": [],
-   "published_after_review": null
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0648-BO77"
   },
   {
    "agency_code": "0910",
@@ -1148,9 +1085,7 @@
    "parent_agency": "Department of Health and Human Services",
    "parent_acronym": "HHS",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0910-ZE32",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0910-ZE32",
-   "fr_documents": [],
-   "published_after_review": null
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0910-ZE32"
   },
   {
    "agency_code": "0960",
@@ -1179,21 +1114,7 @@
    "parent_agency": "Department of Health and Human Services",
    "parent_acronym": "HHS",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0960-AJ01",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0960-AJ01",
-   "fr_documents": [
-    {
-     "title": "Standardizing Requesting and Scheduling Hearings Before an Administrative Law Judge",
-     "type": "Proposed Rule",
-     "publication_date": "2026-12-28",
-     "html_url": "https://www.federalregister.gov/documents/2026/12/28/2026-26365/standardizing-requesting-and-scheduling-hearings-before-an-administrative-law-judge"
-    }
-   ],
-   "published_after_review": {
-    "title": "Standardizing Requesting and Scheduling Hearings Before an Administrative Law Judge",
-    "type": "Proposed Rule",
-    "publication_date": "2026-12-28",
-    "html_url": "https://www.federalregister.gov/documents/2026/12/28/2026-26365/standardizing-requesting-and-scheduling-hearings-before-an-administrative-law-judge"
-   }
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0960-AJ01"
   },
   {
    "agency_code": "1505",
@@ -1222,16 +1143,7 @@
    "parent_agency": "Department of the Treasury",
    "parent_acronym": "TREAS",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1505-AC90",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1505-AC90",
-   "fr_documents": [
-    {
-     "title": "GENIUS Act Broad-Based Principles for Determining Whether a State-Level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework",
-     "type": "Proposed Rule",
-     "publication_date": "2026-04-03",
-     "html_url": "https://www.federalregister.gov/documents/2026/04/03/2026-06489/genius-act-broad-based-principles-for-determining-whether-a-state-level-regulatory-regime-is"
-    }
-   ],
-   "published_after_review": null
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1505-AC90"
   },
   {
    "agency_code": "1820",
@@ -1260,9 +1172,7 @@
    "parent_agency": "Department of Education",
    "parent_acronym": "ED",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1820-AB84",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1820-AB84",
-   "fr_documents": [],
-   "published_after_review": null
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1820-AB84"
   },
   {
    "agency_code": "2120",
@@ -1291,34 +1201,7 @@
    "parent_agency": "Department of Transportation",
    "parent_acronym": "DOT",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=2120-AL82",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=2120-AL82",
-   "fr_documents": [
-    {
-     "title": "Normalizing Unmanned Aircraft Systems Beyond Visual Line of Sight Operations; Reopening of Comment Period; Denial of Extension",
-     "type": "Proposed Rule",
-     "publication_date": "2026-02-10",
-     "html_url": "https://www.federalregister.gov/documents/2026/02/10/2026-02649/normalizing-unmanned-aircraft-systems-beyond-visual-line-of-sight-operations-reopening-of-comment"
-    },
-    {
-     "title": "Normalizing Unmanned Aircraft Systems Beyond Visual Line of Sight Operations; Reopening of Comment Period",
-     "type": "Proposed Rule",
-     "publication_date": "2026-01-28",
-     "html_url": "https://www.federalregister.gov/documents/2026/01/28/2026-01644/normalizing-unmanned-aircraft-systems-beyond-visual-line-of-sight-operations-reopening-of-comment"
-    },
-    {
-     "title": "Normalizing Unmanned Aircraft Systems Beyond Visual Line of Sight Operations; Denial of Extension of Comment Period",
-     "type": "Proposed Rule",
-     "publication_date": "2025-09-29",
-     "html_url": "https://www.federalregister.gov/documents/2025/09/29/2025-18873/normalizing-unmanned-aircraft-systems-beyond-visual-line-of-sight-operations-denial-of-extension-of"
-    },
-    {
-     "title": "Normalizing Unmanned Aircraft Systems Beyond Visual Line of Sight Operations",
-     "type": "Proposed Rule",
-     "publication_date": "2025-08-07",
-     "html_url": "https://www.federalregister.gov/documents/2025/08/07/2025-14992/normalizing-unmanned-aircraft-systems-beyond-visual-line-of-sight-operations"
-    }
-   ],
-   "published_after_review": null
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=2120-AL82"
   },
   {
    "agency_code": "3037",
@@ -1345,22 +1228,7 @@
    "agency": "Committee for Purchase From People Who Are Blind or Severely Disabled",
    "agency_acronym": "CPBSD",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3037-AA24",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3037-AA24",
-   "fr_documents": [
-    {
-     "title": "Revising Central Nonprofit Agencies' Requirements To Charge Fees and Clarifying the Permissibility of Subcontracting Within the AbilityOne Program; Extension of Comment Period",
-     "type": "Proposed Rule",
-     "publication_date": "2026-05-28",
-     "html_url": "https://www.federalregister.gov/documents/2026/05/28/2026-10585/revising-central-nonprofit-agencies-requirements-to-charge-fees-and-clarifying-the-permissibility-of"
-    },
-    {
-     "title": "Revising Central Nonprofit Agencies' Requirements To Charge Fees and Clarifying the Permissibility of Subcontracting Within the AbilityOne Program",
-     "type": "Proposed Rule",
-     "publication_date": "2026-04-30",
-     "html_url": "https://www.federalregister.gov/documents/2026/04/30/2026-08392/revising-central-nonprofit-agencies-requirements-to-charge-fees-and-clarifying-the-permissibility-of"
-    }
-   ],
-   "published_after_review": null
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3037-AA24"
   },
   {
    "agency_code": "3060",
@@ -1387,9 +1255,7 @@
    "agency": "Federal Communications Commission",
    "agency_acronym": "FCC",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3060-AK62",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AK62",
-   "fr_documents": [],
-   "published_after_review": null
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AK62"
   },
   {
    "agency_code": "3060",
@@ -1416,9 +1282,7 @@
    "agency": "Federal Communications Commission",
    "agency_acronym": "FCC",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3060-AM16",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AM16",
-   "fr_documents": [],
-   "published_after_review": null
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AM16"
   },
   {
    "agency_code": "3060",
@@ -1445,9 +1309,7 @@
    "agency": "Federal Communications Commission",
    "agency_acronym": "FCC",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3060-AM54",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AM54",
-   "fr_documents": [],
-   "published_after_review": null
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AM54"
   },
   {
    "agency_code": "0790",
@@ -4202,96 +4064,85 @@
    "agency_acronym": "FCC",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3060-AL95",
    "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AL95"
-  },
-  {
-   "agency_code": "0503",
-   "rin": "0503-AA93",
-   "title": "Research and Higher Education Grants",
-   "stage": "Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-09-28",
-   "legal_deadline": "None",
-   "date_completed": "2026-11-30",
-   "decision": "Consistent with Change",
-   "date_published": "",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "No",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
-   "tcja": "No",
-   "agency": "Office of the Secretary",
-   "agency_acronym": "AgSEC",
-   "parent_agency": "Department of Agriculture",
-   "parent_acronym": "USDA",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0503-AA93",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0503-AA93"
-  },
+  }
+ ],
+ "under_review": [
   {
    "agency_code": "0910",
-   "rin": "0910-AI05",
-   "title": "Administrative Detention of Tobacco Products",
-   "stage": "Proposed Rule",
+   "rin": "0910-ZE34",
+   "title": "Submission of Patent Information for Listing in the Orange Book--Questions and Answers; Draft Guidance for Industry; Availability",
+   "stage": "Notice",
    "economically_significant": "No",
-   "date_received": "2026-07-09",
+   "date_received": "2026-12-29",
    "legal_deadline": "None",
-   "date_completed": "2026-11-30",
-   "decision": "Consistent with Change",
-   "date_published": "",
    "pandemic_response": "No",
    "health_care_act": "No",
    "dodd_frank_act": "No",
    "international_impacts": "Yes",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "No",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
    "tcja": "No",
    "agency": "Food and Drug Administration",
    "agency_acronym": "FDA",
    "parent_agency": "Department of Health and Human Services",
    "parent_acronym": "HHS",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0910-AI05",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0910-AI05"
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0910-ZE34",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0910-ZE34",
+   "fr_documents": []
   },
   {
-   "agency_code": "0970",
-   "rin": "0970-AD51",
-   "title": "Increasing the Limit for Nonrecurring Adoption Expenses",
-   "stage": "Proposed Rule",
+   "agency_code": "1090",
+   "rin": "1090-ZA04",
+   "title": "Federal Register Notice: Completion of Final Mississippi Restoration Plan 5 and Environmental Assessment",
+   "stage": "Notice",
    "economically_significant": "No",
-   "date_received": "2026-11-02",
+   "date_received": "2026-12-29",
    "legal_deadline": "None",
-   "date_completed": "2026-11-30",
-   "decision": "Consistent with Change",
-   "date_published": "",
    "pandemic_response": "No",
    "health_care_act": "No",
    "dodd_frank_act": "No",
    "international_impacts": "No",
-   "unfunded_mandates": "No",
-   "major": "No",
-   "homeland_security": "No",
-   "regulatory_flexibility_analysis": "No",
-   "small_entities_affected": "",
-   "federalism_implications": "No",
    "tcja": "No",
-   "agency": "Administration for Children and Families",
-   "agency_acronym": "ACF",
-   "parent_agency": "Department of Health and Human Services",
-   "parent_acronym": "HHS",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=0970-AD51",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=0970-AD51"
-  }
- ],
- "under_review": [
+   "agency": "Assistant Secretary for Policy, Management and Budget",
+   "agency_acronym": "ASPMB",
+   "parent_agency": "Department of the Interior",
+   "parent_acronym": "DOI",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1090-ZA04",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1090-ZA04",
+   "fr_documents": []
+  },
+  {
+   "agency_code": "2050",
+   "rin": "2050-AH39",
+   "title": "Hazardous and Solid Waste Management System: Disposal of Coal Combustion Residuals from Electric Utilities; Legacy/ CCRMU Amendments",
+   "stage": "Final Rule",
+   "economically_significant": "No",
+   "date_received": "2026-12-29",
+   "legal_deadline": "None",
+   "pandemic_response": "No",
+   "health_care_act": "No",
+   "dodd_frank_act": "No",
+   "international_impacts": "No",
+   "tcja": "No",
+   "agency": "Office of Land and Emergency Management",
+   "agency_acronym": "OLEM",
+   "parent_agency": "Environmental Protection Agency",
+   "parent_acronym": "EPA",
+   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=2050-AH39",
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=2050-AH39",
+   "fr_documents": [
+    {
+     "title": "Hazardous and Solid Waste Management System: Disposal of Coal Combustion Residuals From Electric Utilities; Legacy/CCRMU Amendments; Extension of Comment Period",
+     "type": "Proposed Rule",
+     "publication_date": "2026-06-12",
+     "html_url": "https://www.federalregister.gov/documents/2026/06/12/2026-11885/hazardous-and-solid-waste-management-system-disposal-of-coal-combustion-residuals-from-electric"
+    },
+    {
+     "title": "Hazardous and Solid Waste Management System: Disposal of Coal Combustion Residuals From Electric Utilities; Legacy/CCRMU Amendments",
+     "type": "Proposed Rule",
+     "publication_date": "2026-04-13",
+     "html_url": "https://www.federalregister.gov/documents/2026/04/13/2026-07061/hazardous-and-solid-waste-management-system-disposal-of-coal-combustion-residuals-from-electric"
+    }
+   ]
+  },
   {
    "agency_code": "0938",
    "rin": "0938-AV44",
@@ -4542,15 +4393,7 @@
    "agency": "Federal Deposit Insurance Corporation",
    "agency_acronym": "FDIC",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3064-AG29",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3064-AG29",
-   "fr_documents": [
-    {
-     "title": "Bank Secrecy Act and Sanctions Compliance Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers",
-     "type": "Proposed Rule",
-     "publication_date": "2026-06-05",
-     "html_url": "https://www.federalregister.gov/documents/2026/06/05/2026-11342/bank-secrecy-act-and-sanctions-compliance-standards-for-fdic-supervised-permitted-payment-stablecoin"
-    }
-   ]
+   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3064-AG29"
   },
   {
    "agency_code": "0581",
@@ -5861,64 +5704,6 @@
    "agency_acronym": "FCC",
    "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3060-AM59",
    "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3060-AM59"
-  },
-  {
-   "agency_code": "1557",
-   "rin": "1557-AF14",
-   "title": "Anti-Money Laundering and Countering the Financing of Terrorism Program Requirements",
-   "stage": "Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-11-25",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "tcja": "No",
-   "agency": "Comptroller of the Currency",
-   "agency_acronym": "OCC",
-   "parent_agency": "Department of the Treasury",
-   "parent_acronym": "TREAS",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=1557-AF14",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=1557-AF14"
-  },
-  {
-   "agency_code": "3064",
-   "rin": "3064-AF34",
-   "title": "Anti-Money Laundering and Countering the Financing of Terrorism Program Requirements",
-   "stage": "Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-11-25",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "tcja": "No",
-   "agency": "Federal Deposit Insurance Corporation",
-   "agency_acronym": "FDIC",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3064-AF34",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3064-AF34"
-  },
-  {
-   "agency_code": "3133",
-   "rin": "3133-AG08",
-   "title": "Anti-Money Laundering and Countering the Financing of Terrorism Programs",
-   "stage": "Final Rule",
-   "economically_significant": "No",
-   "date_received": "2026-11-25",
-   "legal_deadline": "None",
-   "pandemic_response": "No",
-   "health_care_act": "No",
-   "dodd_frank_act": "No",
-   "international_impacts": "No",
-   "tcja": "No",
-   "agency": "National Credit Union Administration",
-   "agency_acronym": "NCUA",
-   "parent_agency": "National Gallery of Art",
-   "parent_acronym": "NGA",
-   "reginfo_url": "https://www.reginfo.gov/public/do/eAgendaViewRule?RIN=3133-AG08",
-   "federal_register_url": "https://www.federalregister.gov/documents/search?conditions%5Bregulation_id_number%5D=3133-AG08"
   },
   {
    "agency_code": "3150",
